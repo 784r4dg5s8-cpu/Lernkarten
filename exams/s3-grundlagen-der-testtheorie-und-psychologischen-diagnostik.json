@@ -1630,6 +1630,559 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tt-v6-01",
+      "vl": 6,
+      "thema": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4,
+      "frage": "Bitte benennen und erklären Sie die Ihnen bekannten Konstruktionsstrategien der Itemformulierung.",
+      "loesung": "Intuitiv/induktiv: Items aus Erfahrung und Plausibilität // rational/deduktiv: Items aus Theorie bzw. Konstruktdefinition abgeleitet // kriteriumsorientiert/external: Items, die Gruppen bzgl. eines Außenkriteriums trennen // faktorenanalytisch/internal: statistischer Nachweis hoher Korrelationen innerhalb von Itemgruppen und geringer Korrelationen zu anderen.",
+      "kriterien": [
+        {
+          "text": "Intuitive (induktive) Strategie erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "intuitiv",
+            "induktiv"
+          ]
+        },
+        {
+          "text": "Rationale (deduktive) Strategie erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "rational",
+            "deduktiv",
+            "theorie"
+          ]
+        },
+        {
+          "text": "Kriteriumsorientierte (externale) Strategie erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "kriterium",
+            "external"
+          ]
+        },
+        {
+          "text": "Faktorenanalytische (internale) Strategie erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "faktorenanaly",
+            "internal",
+            "korrelation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v6-02",
+      "vl": 6,
+      "thema": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 6,
+      "frage": "Worauf ist bei der Itementwicklung zu achten? Nennen Sie sechs Regeln und verbessern Sie das Item „Ich bin nie unglücklich und habe immer gute Laune.“",
+      "loesung": "Klarheit der Sprache: positiv formulieren/keine Negationen, klare Sätze, keine Fachbegriffe, keine Universalausdrücke, Schwieriges definieren, keine Mehrdeutigkeit, keine verknüpften Aussagen, Sprachniveau der Zielgruppe, Häufigkeit/Zeitspanne passend // Item: Negation, „nie/immer“, zwei Aussagen → z. B. „Ich habe gute Laune.“",
+      "kriterien": [
+        {
+          "text": "Mind. drei Regeln genannt",
+          "punkte": 2,
+          "stichworte": [
+            "negation",
+            "universal",
+            "immer",
+            "fachbegriff",
+            "mehrdeutig",
+            "verknüpf",
+            "sprachniveau",
+            "zeitspanne"
+          ]
+        },
+        {
+          "text": "Mind. drei weitere Regeln genannt",
+          "punkte": 1,
+          "stichworte": [
+            "positiv",
+            "klar",
+            "definieren",
+            "zielgruppe",
+            "häufigkeit"
+          ]
+        },
+        {
+          "text": "Fehler im Beispielitem erkannt (Negation, Universalausdrücke, zwei Aussagen)",
+          "punkte": 2,
+          "stichworte": [
+            "nie",
+            "immer",
+            "zwei aussagen",
+            "verknüpf",
+            "negation"
+          ]
+        },
+        {
+          "text": "Sinnvolle Umformulierung",
+          "punkte": 1,
+          "stichworte": [
+            "gute laune",
+            "umformul"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v6-03",
+      "vl": 6,
+      "thema": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 5,
+      "frage": "Sie entwickeln einen Persönlichkeitsfragebogen. Begründen Sie Anzahl der Antwortstufen und den Umgang mit einer neutralen Mittelkategorie.",
+      "loesung": "5–7 Stufen: beste Reliabilität und Validität, ab > 7 kein Erkenntnisgewinn (Bortz & Döring, 2016); wenige Stufen fördern Extremantworten (Moors et al., 2014) // Mittelkategorie wird als Ausweichoption genutzt (unverständlich, Verweigerung, nicht gewusst, Tendenz zur Mitte) // „Weiß nicht“ separat möglich, kann aber Testergebnis unbrauchbar machen.",
+      "kriterien": [
+        {
+          "text": "5–7 Stufen begründet",
+          "punkte": 2,
+          "stichworte": [
+            "5",
+            "7",
+            "stufen",
+            "reliab"
+          ]
+        },
+        {
+          "text": "Extremantworten bei wenigen Stufen",
+          "punkte": 1,
+          "stichworte": [
+            "extrem"
+          ]
+        },
+        {
+          "text": "Mittelkategorie als Ausweichoption",
+          "punkte": 1,
+          "stichworte": [
+            "ausweich",
+            "mitte",
+            "verweiger"
+          ]
+        },
+        {
+          "text": "„Weiß nicht“-Option mit Vor- und Nachteil",
+          "punkte": 1,
+          "stichworte": [
+            "weiß nicht",
+            "unbrauchbar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v7-01",
+      "vl": 7,
+      "thema": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 7,
+      "frage": "Stellen Sie sich vor, Sie wollen ein neues Persönlichkeitsinventar entwickeln, das Interesse für Psychologie misst. Wie sehen die Konstruktionsstrategien konkret aus, und für welche würden Sie sich entscheiden? Nennen Sie außerdem je ein Item in Selbst- und Fremdbeschreibung.",
+      "loesung": "Rational: Items aus Definition/Theorie des Interesses // intuitiv: plausible Items aus Erfahrung // kriteriumsorientiert: Items, die z. B. Psychologie-Studierende von anderen trennen // faktorenanalytisch: Items statistisch bündeln // Entscheidung begründen (z. B. rational, ergänzt faktorenanalytisch) // Selbst: „Ich lese gern über psychologische Themen.“ Fremd: „Meine Freunde halten mich für psychologisch interessiert.“",
+      "kriterien": [
+        {
+          "text": "Mind. drei Strategien auf das Beispiel angewendet",
+          "punkte": 3,
+          "stichworte": [
+            "rational",
+            "intuitiv",
+            "kriterium",
+            "faktor"
+          ]
+        },
+        {
+          "text": "Begründete Entscheidung",
+          "punkte": 2,
+          "stichworte": [
+            "entscheid",
+            "weil",
+            "begründ"
+          ]
+        },
+        {
+          "text": "Item in Selbstbeschreibung",
+          "punkte": 1,
+          "stichworte": [
+            "ich "
+          ]
+        },
+        {
+          "text": "Item in Fremdbeschreibung",
+          "punkte": 1,
+          "stichworte": [
+            "freunde",
+            "andere",
+            "halten mich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v7-02",
+      "vl": 7,
+      "thema": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 6,
+      "frage": "Sie haben ein neues Verfahren zur Erfassung der Belastbarkeit von Studierenden entwickelt. Wie sieht die Validierungsstrategie aus, um die Gültigkeit des Verfahrens nachzuweisen?",
+      "loesung": "Inhaltsvalidität: Expertenurteil bzw. Prüfung durch andere Gruppe // konvergente Validität: hohe Korrelation mit etabliertem Verfahren zu ähnlichem Konstrukt // diskriminante Validität: geringe Korrelation mit unähnlichem Konstrukt // ggf. Kriteriumsvalidität mit Außenkriterium // Korrelation der Summenscores.",
+      "kriterien": [
+        {
+          "text": "Inhaltsvalidität",
+          "punkte": 1,
+          "stichworte": [
+            "inhalt",
+            "expert"
+          ]
+        },
+        {
+          "text": "Konvergente Validität mit Beispielskala",
+          "punkte": 2,
+          "stichworte": [
+            "konvergent",
+            "ähnlich",
+            "hoch"
+          ]
+        },
+        {
+          "text": "Diskriminante Validität mit Beispielskala",
+          "punkte": 2,
+          "stichworte": [
+            "diskriminant",
+            "unähnlich",
+            "gering"
+          ]
+        },
+        {
+          "text": "Kriteriumsvalidität/Außenkriterium",
+          "punkte": 1,
+          "stichworte": [
+            "kriteri",
+            "außen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v8-01",
+      "vl": 8,
+      "thema": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4,
+      "frage": "Beschreiben Sie, wie Sie einen Online-Fragebogen vor dem Start der Pilotstudie technisch prüfen (Pretest).",
+      "loesung": "Variablen bereitlegen (neue Skala, Validierungsskalen, Soziodemografie) // Reihenfolge, Vollständigkeit, Warnings prüfen // Variablen-Übersicht prüfen // Pretest-Link, Teilnahme über zwei Browser, Eingaben notieren // gespeicherte Daten mit Notizen abgleichen // Testdaten löschen, Zeitraum festlegen, dann starten.",
+      "kriterien": [
+        {
+          "text": "Variablen/Vollständigkeit prüfen",
+          "punkte": 1,
+          "stichworte": [
+            "variabl",
+            "vollständig",
+            "warning"
+          ]
+        },
+        {
+          "text": "Probedurchlauf über verschiedene Browser",
+          "punkte": 1,
+          "stichworte": [
+            "browser",
+            "probelauf",
+            "pretest"
+          ]
+        },
+        {
+          "text": "Abgleich eingegebener und gespeicherter Daten",
+          "punkte": 1,
+          "stichworte": [
+            "abgleich",
+            "daten ansehen",
+            "notier"
+          ]
+        },
+        {
+          "text": "Testdaten löschen vor Start",
+          "punkte": 1,
+          "stichworte": [
+            "testdaten",
+            "lösch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v8-02",
+      "vl": 8,
+      "thema": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 3,
+      "frage": "Warum ist die Überprüfung der Inhaltsvalidität durch eine andere Gruppe vor der Datenerhebung sinnvoll, und was folgt daraus für die finalen Items?",
+      "loesung": "Externe Prüfung, ob die Items das definierte Konstrukt repräsentativ und verständlich abbilden (Augenschein-/Inhaltsvalidität) // eigene Gruppe ist betriebsblind // Folge: Items überarbeiten oder streichen, Entscheidung über finale Items vor der Programmierung.",
+      "kriterien": [
+        {
+          "text": "Items bilden Konstrukt repräsentativ ab",
+          "punkte": 1,
+          "stichworte": [
+            "repräsentativ",
+            "konstrukt",
+            "inhalt"
+          ]
+        },
+        {
+          "text": "Außensicht/Verständlichkeit",
+          "punkte": 1,
+          "stichworte": [
+            "andere",
+            "außen",
+            "verständlich"
+          ]
+        },
+        {
+          "text": "Konsequenz: finale Itemauswahl/Überarbeitung",
+          "punkte": 1,
+          "stichworte": [
+            "final",
+            "überarbeit",
+            "streich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v10-01",
+      "vl": 10,
+      "thema": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 10,
+      "frage": "Berechnen Sie die Schwierigkeit für ein Item, dessen Mittelwert in einer Pilotstudie bei ȳi = 3,9 lag (5-stufige Skala; Si = ȳi/(k−1) × 100) und bewerten Sie sie. Das Item weist eine Trennschärfe von .7 auf. Bewerten Sie die Trennschärfe. Sollte es für die Endversion beibehalten oder eliminiert werden? Warum?",
+      "loesung": "Si = 3,9 / 4 × 100 = 97,5 // sehr leicht: fast alle antworten in Schlüsselrichtung, außerhalb 20–80, kaum Differenzierung (geringe Itemvarianz) // Trennschärfe .7: hoch (ideal > .30) // Entscheidung: wegen extremer Schwierigkeit eher eliminieren/überarbeiten; beibehalten nur, wenn sehr niedrige Ausprägungen erkannt werden sollen.",
+      "kriterien": [
+        {
+          "text": "Korrekte Berechnung 97,5",
+          "punkte": 3,
+          "stichworte": [
+            "97,5",
+            "97.5"
+          ]
+        },
+        {
+          "text": "Bewertung Schwierigkeit (sehr leicht, außerhalb 20–80)",
+          "punkte": 2,
+          "stichworte": [
+            "leicht",
+            "80",
+            "differenz"
+          ]
+        },
+        {
+          "text": "Bewertung Trennschärfe (.7 hoch, > .30)",
+          "punkte": 2,
+          "stichworte": [
+            "hoch",
+            "gut",
+            ".30",
+            "0,3"
+          ]
+        },
+        {
+          "text": "Begründete Entscheidung behalten/eliminieren",
+          "punkte": 3,
+          "stichworte": [
+            "eliminier",
+            "behalt",
+            "überarbeit",
+            "varianz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v10-02",
+      "vl": 10,
+      "thema": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Erklären Sie, was die Trennschärfe eines Items angibt, warum die korrigierte Trennschärfe verwendet wird und welche Werte für die Itemselektion wünschenswert sind.",
+      "loesung": "Korrelation des Items mit dem Summenwert der übrigen Items; trennt Personen mit hohen von solchen mit niedrigen Testwerten; −1 bis +1 // korrigiert (part-whole): Item aus dem Gesamtwert herausgerechnet, sonst Überschätzung // > .30 ideal; nahe 0 oder negativ ausschließen.",
+      "kriterien": [
+        {
+          "text": "Definition als Korrelation mit Gesamtwert",
+          "punkte": 2,
+          "stichworte": [
+            "korrelation",
+            "summe",
+            "gesamt"
+          ]
+        },
+        {
+          "text": "Begründung der Korrektur (Überschätzung)",
+          "punkte": 2,
+          "stichworte": [
+            "überschätz",
+            "herausgerechnet",
+            "part-whole",
+            "korrigiert"
+          ]
+        },
+        {
+          "text": "Grenzwerte (> .30; nahe 0/negativ ausschließen)",
+          "punkte": 1,
+          "stichworte": [
+            ".30",
+            "0,3",
+            "negativ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v10-03",
+      "vl": 10,
+      "thema": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 5,
+      "frage": "In Ihrer Pilotstudie (N = 40) zeigen sich für Item 4 eine Schwierigkeit von 50 und eine korrigierte Trennschärfe von −.15, für Item 7 eine Schwierigkeit von 100. Welche Items behalten Sie? Begründen Sie.",
+      "loesung": "Item 4: ideale Schwierigkeit, aber negative Trennschärfe → misst etwas anderes oder wurde anders verstanden; Polung/Umkodierung prüfen, sonst ausschließen // Item 7: Schwierigkeit 100 → keine Differenzierung zwischen Personen → ausschließen // Itemselektion nach Schwierigkeit und Trennschärfe gemeinsam.",
+      "kriterien": [
+        {
+          "text": "Item 4: Schwierigkeit gut, Trennschärfe problematisch",
+          "punkte": 2,
+          "stichworte": [
+            "negativ",
+            "anders verstanden",
+            "polung",
+            "umkodier"
+          ]
+        },
+        {
+          "text": "Item 7: keine Differenzierung → ausschließen",
+          "punkte": 2,
+          "stichworte": [
+            "100",
+            "differenz",
+            "ausschließ"
+          ]
+        },
+        {
+          "text": "Beide Kennwerte gemeinsam berücksichtigt",
+          "punkte": 1,
+          "stichworte": [
+            "beide",
+            "gemeinsam",
+            "schwierigkeit und trennschärfe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v11-01",
+      "vl": 11,
+      "thema": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 6,
+      "frage": "Sie sollen als Personalverantwortliche entscheiden, ob der LPP oder der 16-PF zur Auswahl künftiger Führungskräfte eingesetzt wird. Ihr Vorgesetzter ist großer Fan des 16-PF, weil er darüber schon viel Gutes gehört hat. Wie argumentieren Sie?",
+      "loesung": "Entscheidung nicht auf Hörensagen, sondern auf geprüfte Güte stützen // beide Verfahren anhand der Bewertungskriterien des Diagnostik- und Testkuratoriums (2023) vergleichen: Objektivität, Reliabilität, Validität (insb. für Führungserfolg), Normierung für die Zielgruppe // Passung zur Fragestellung // Empfehlung für das Verfahren mit besser belegter Güte.",
+      "kriterien": [
+        {
+          "text": "Kritik an Hörensagen/Bekanntheit",
+          "punkte": 1,
+          "stichworte": [
+            "hörensagen",
+            "gehört",
+            "bekannt"
+          ]
+        },
+        {
+          "text": "Bewertung anhand der DTK-Kriterien",
+          "punkte": 2,
+          "stichworte": [
+            "testkuratorium",
+            "dtk",
+            "kriterien"
+          ]
+        },
+        {
+          "text": "Gütekriterien konkret benannt",
+          "punkte": 2,
+          "stichworte": [
+            "reliab",
+            "valid",
+            "objektiv",
+            "norm"
+          ]
+        },
+        {
+          "text": "Begründete Empfehlung",
+          "punkte": 1,
+          "stichworte": [
+            "empfehl",
+            "entscheid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v11-02",
+      "vl": 11,
+      "thema": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 10,
+      "frage": "Als Psychologin werden Sie gebeten, ein neues Verfahren zur Überprüfung der Leistungsmotivation von Studierenden zu bewerten. Wie gehen Sie mit Blick auf die Kriterien des Diagnostik- und Testkuratoriums vor? Worauf achten Sie besonders, was ist weniger wichtig?",
+      "loesung": "Systematische Prüfung entlang der DTK-Kriterien (2023) // besonders: Hauptgütekriterien Objektivität, Reliabilität (z. B. α ≥ .70), Validität (konvergent, diskriminant, Kriterium), Normierung an passender Stichprobe // weniger zentral: Nebengütekriterien wie Ökonomie oder Layout, solange die Güte stimmt // Gesamturteil.",
+      "kriterien": [
+        {
+          "text": "Vorgehen entlang DTK-Kriterien",
+          "punkte": 2,
+          "stichworte": [
+            "testkuratorium",
+            "dtk",
+            "kriterien",
+            "systematisch"
+          ]
+        },
+        {
+          "text": "Hauptgütekriterien als besonders wichtig",
+          "punkte": 3,
+          "stichworte": [
+            "objektiv",
+            "reliab",
+            "valid"
+          ]
+        },
+        {
+          "text": "Normierung/Zielgruppe",
+          "punkte": 2,
+          "stichworte": [
+            "norm",
+            "stichprobe",
+            "zielgruppe"
+          ]
+        },
+        {
+          "text": "Gewichtung: weniger Wichtiges benannt und begründet",
+          "punkte": 3,
+          "stichworte": [
+            "ökonom",
+            "neben",
+            "weniger"
+          ]
+        }
+      ]
     }
   ]
 }

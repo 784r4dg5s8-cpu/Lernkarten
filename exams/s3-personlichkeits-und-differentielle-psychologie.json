@@ -1388,6 +1388,723 @@
           ]
         }
       ]
+    },
+    {
+      "id": "pdp-v6-01",
+      "vl": 6,
+      "thema": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4,
+      "frage": "Erläutern Sie das Eigenschaftsparadigma hinsichtlich Menschenbild, Persönlichkeitskonzept, Methodik sowie Vorzügen und Grenzen.",
+      "loesung": "Menschenbild: stabile Regelmäßigkeiten im Verhalten und Erleben // Persönlichkeitskonzept: Profil vieler Eigenschaften im Vergleich zu einer Referenzpopulation (Big Five) // Methodik: Korrelationsforschung (Stern), Kovariationswürfel (Cattell) // + systematisch beschreib- und vergleichbar // − beschreibt, erklärt nicht.",
+      "kriterien": [
+        {
+          "text": "Menschenbild: stabile Regelmäßigkeiten",
+          "punkte": 1,
+          "stichworte": [
+            "regelmäßig",
+            "stabil"
+          ]
+        },
+        {
+          "text": "Konzept: Eigenschaftsprofil im Vergleich zur Population",
+          "punkte": 1,
+          "stichworte": [
+            "profil",
+            "big five",
+            "referenz",
+            "population"
+          ]
+        },
+        {
+          "text": "Methodik: Korrelationsforschung/Kovariationswürfel",
+          "punkte": 1,
+          "stichworte": [
+            "korrelation",
+            "kovariationswürfel",
+            "cattell",
+            "stern"
+          ]
+        },
+        {
+          "text": "Vorzug und Grenze genannt",
+          "punkte": 1,
+          "stichworte": [
+            "vergleich",
+            "beschreibt",
+            "erklärt nicht",
+            "prozess"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v6-02",
+      "vl": 6,
+      "thema": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 5,
+      "frage": "Ein Studierender hat starke Angst, die Statistikklausur im Zweitversuch nicht zu bestehen; er lenkt sich ab, schläft schlecht, isst wenig. Seine Mutter hat ebenfalls Prüfungsangst. Erklären Sie die Situation aus drei Paradigmen und bewerten Sie die Aussage „Prüfungsangst liegt in den Genen der Familie“.",
+      "loesung": "Z. B. behavioristisch: gelernte Angst nach Misserfolg, Ablenkung als negativ verstärkte Vermeidung, Modelllernen an der Mutter // Eigenschaft: hoher Neurotizismus // neurowissenschaftlich: starkes BIS // dynamisch-interaktionistisch/molekulargenetisch: Familie teilt Gene und Umwelt, viele Allele mit winzigen Effekten, Gen-Umwelt-Interaktion → „in den Genen“ greift zu kurz.",
+      "kriterien": [
+        {
+          "text": "Drei Paradigmen korrekt angewendet",
+          "punkte": 3,
+          "stichworte": [
+            "behavior",
+            "lern",
+            "eigenschaft",
+            "neurot",
+            "bis",
+            "psychodynam",
+            "informationsverarbeitung",
+            "interaktion"
+          ]
+        },
+        {
+          "text": "Bewertung der Gen-Aussage: Gene und Umwelt konfundiert/Interaktion",
+          "punkte": 2,
+          "stichworte": [
+            "umwelt",
+            "interaktion",
+            "modell",
+            "geteilt",
+            "allel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v6-03",
+      "vl": 6,
+      "thema": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 3,
+      "frage": "Nehmen Sie Stellung zu Watsons Zitat „Man gebe mir ein Dutzend gesunder Säuglinge …“ (Watson, 1930) und ordnen Sie es einem Paradigma zu.",
+      "loesung": "Behavioristisches Paradigma: Persönlichkeit als Ergebnis der Lerngeschichte, Mensch als Opfer der Umwelt // Kritik: Anlagen und innere Prozesse ausgeblendet, Lerngeschichte kaum rekonstruierbar // Befunde zu Heritabilität und Gen-Umwelt-Interaktion sprechen dagegen.",
+      "kriterien": [
+        {
+          "text": "Zuordnung behavioristisch",
+          "punkte": 1,
+          "stichworte": [
+            "behavior",
+            "lern"
+          ]
+        },
+        {
+          "text": "Kritik: Anlage/innere Prozesse ausgeblendet",
+          "punkte": 1,
+          "stichworte": [
+            "anlage",
+            "gene",
+            "innere",
+            "ausgeblendet"
+          ]
+        },
+        {
+          "text": "Begründete eigene Stellungnahme",
+          "punkte": 1,
+          "stichworte": [
+            "interaktion",
+            "umwelt und",
+            "gene",
+            "stellung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v8-01",
+      "vl": 8,
+      "thema": "VL 8 · Intelligenz & Kreativität",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 3,
+      "frage": "Wie ermittelten Binet & Simon, Stern und Wechsler Intelligenz?",
+      "loesung": "Binet & Simon (1905): Aufgaben je Altersstufe, Intelligenzalter aus Grundalter plus zusätzlich gelösten Aufgaben // Stern (1912): IQ = Intelligenzalter / Lebensalter // Wechsler: Normierung der Rohwerte an einer Referenzstichprobe (Abweichungs-IQ).",
+      "kriterien": [
+        {
+          "text": "Binet & Simon: Intelligenzalter",
+          "punkte": 1,
+          "stichworte": [
+            "intelligenzalter",
+            "altersstufe",
+            "grundalter"
+          ]
+        },
+        {
+          "text": "Stern: IA/LA",
+          "punkte": 1,
+          "stichworte": [
+            "lebensalter",
+            "quotient",
+            "ia",
+            "la"
+          ]
+        },
+        {
+          "text": "Wechsler: Normierung an Referenzstichprobe",
+          "punkte": 1,
+          "stichworte": [
+            "norm",
+            "referenz",
+            "abweichung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v8-02",
+      "vl": 8,
+      "thema": "VL 8 · Intelligenz & Kreativität",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 4,
+      "frage": "Welche Strukturmodelle der Intelligenz kennen Sie? Vergleichen Sie zwei Modelle hinsichtlich Gemeinsamkeiten und Unterschieden.",
+      "loesung": "Spearman (1904): g + s // Thurstone (1938): 7 Primärfaktoren, korrelierend, kein g // Cattell (1941): fluid vs. kristallisiert // Guilford; Berliner Intelligenzstrukturmodell (Jäger, 1984), in der Eignungsdiagnostik der BA // Gemeinsamkeit: faktorenanalytische Gliederung; Unterschied: Generalfaktor vs. gleichberechtigte Faktoren.",
+      "kriterien": [
+        {
+          "text": "Mind. drei Modelle genannt",
+          "punkte": 1,
+          "stichworte": [
+            "spearman",
+            "thurstone",
+            "cattell",
+            "guilford",
+            "berliner",
+            "jäger"
+          ]
+        },
+        {
+          "text": "Zwei Modelle korrekt beschrieben",
+          "punkte": 2,
+          "stichworte": [
+            "g-faktor",
+            "generalfaktor",
+            "primär",
+            "fluid",
+            "kristall"
+          ]
+        },
+        {
+          "text": "Gemeinsamkeit und Unterschied",
+          "punkte": 1,
+          "stichworte": [
+            "faktor",
+            "gemeinsam",
+            "unterschied",
+            "gleichberechtigt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v8-03",
+      "vl": 8,
+      "thema": "VL 8 · Intelligenz & Kreativität",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 4,
+      "frage": "Wie stabil ist Intelligenz? Erläutern Sie den Flynn-Effekt und zwei Erklärungsansätze.",
+      "loesung": "Seattle-Studien (Schaie): Kohorteneffekte, Abfall von 25 bis 80 in g-Faktor-Tests (induktives Denken, räumliche Orientierung, Wahrnehmungsgeschwindigkeit, verbales Gedächtnis) // Flynn-Effekt: IQ-Anstieg über Generationen (Pietschnig & Voracek, 2015) // Erklärungen: Ernährung, Anregung in Schule/Familie, Technikumgang, mehr Partnerschaften durch Reisen, leichtere Items.",
+      "kriterien": [
+        {
+          "text": "Befund zur Stabilität/Altersverlauf",
+          "punkte": 1,
+          "stichworte": [
+            "schaie",
+            "kohorte",
+            "abfall",
+            "alter"
+          ]
+        },
+        {
+          "text": "Flynn-Effekt definiert",
+          "punkte": 1,
+          "stichworte": [
+            "generation",
+            "anstieg",
+            "steig"
+          ]
+        },
+        {
+          "text": "Zwei Erklärungen",
+          "punkte": 2,
+          "stichworte": [
+            "ernährung",
+            "schul",
+            "anregung",
+            "technik",
+            "reise",
+            "item"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v8-04",
+      "vl": 8,
+      "thema": "VL 8 · Intelligenz & Kreativität",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 4,
+      "frage": "Was verstehen Sie unter Kreativität, und wie hängen Kreativität und Intelligenz zusammen? Beziehen Sie sich auf Preckel et al. (2006).",
+      "loesung": "Guilford (1950): divergentes Denken (Problemsensitivität, Flüssigkeit, Originalität, Flexibilität); Prozess nach Wallas (Vorbereitung, Inkubation, Illumination, Verifikation) // Schwellenmodell: hohe Kreativität braucht mind. durchschnittliche Intelligenz // Preckel et al.: CFT 20 + BIS-Einfallsreichtum; Zusammenhang in beiden Gruppen ähnlich → Zusammenhang ja, Schwellenmodell nein.",
+      "kriterien": [
+        {
+          "text": "Definition Kreativität",
+          "punkte": 1,
+          "stichworte": [
+            "divergent",
+            "guilford",
+            "wallas",
+            "original"
+          ]
+        },
+        {
+          "text": "Schwellenmodell erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "schwelle",
+            "durchschnittlich"
+          ]
+        },
+        {
+          "text": "Befund Preckel: Zusammenhang, aber kein Schwelleneffekt",
+          "punkte": 2,
+          "stichworte": [
+            "ähnlich",
+            "zusammenhang",
+            "nicht",
+            "preckel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v9-01",
+      "vl": 9,
+      "thema": "VL 9 · Geschlechtsunterschiede",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 3,
+      "frage": "Unterscheiden Sie biologisches Geschlecht, psychologisches Geschlecht und Geschlechtsstereotyp und geben Sie je ein Beispiel.",
+      "loesung": "Biologisch: genetisch, hormonell, neuronal (z. B. SRY-Gen) // psychologisch: Unterschiede im Verhalten und Erleben (z. B. mentale Rotation) // Stereotyp: kulturelles Bild von Männlichkeit/Weiblichkeit, übertriebener wahrer Kern (z. B. Rubin et al., 1974: Mädchen kleiner eingeschätzt).",
+      "kriterien": [
+        {
+          "text": "Biologisches Geschlecht",
+          "punkte": 1,
+          "stichworte": [
+            "gen",
+            "hormon",
+            "neuronal",
+            "sry"
+          ]
+        },
+        {
+          "text": "Psychologisches Geschlecht",
+          "punkte": 1,
+          "stichworte": [
+            "verhalten",
+            "erleben"
+          ]
+        },
+        {
+          "text": "Stereotyp mit Beispiel",
+          "punkte": 1,
+          "stichworte": [
+            "stereotyp",
+            "bild",
+            "kultur",
+            "rubin",
+            "kern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v9-02",
+      "vl": 9,
+      "thema": "VL 9 · Geschlechtsunterschiede",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 4,
+      "frage": "Erklären Sie die Effektgröße d und ordnen Sie ein, wie groß Geschlechtsunterschiede laut Zell et al. (2015) insgesamt sind. Nennen Sie einen großen und einen sehr kleinen Unterschied.",
+      "loesung": "d = Mittelwertsdifferenz / Standardabweichung; 0,2 klein, 0,5 mittel, 0,8 groß (Cohen) // Zell et al.: 106 Metaanalysen, d = 0,21, überwiegend klein/sehr klein (Gender-Similarities) // groß: Identität, mentale Rotation 0,94, Interessen 0,93, Aggression 0,74 // sehr klein: verbal 0,11, Mathe −0,05.",
+      "kriterien": [
+        {
+          "text": "Formel und Konvention",
+          "punkte": 2,
+          "stichworte": [
+            "standardabweichung",
+            "differenz",
+            "0,2",
+            "0,5",
+            "0,8",
+            "cohen"
+          ]
+        },
+        {
+          "text": "Gesamtbefund Zell",
+          "punkte": 1,
+          "stichworte": [
+            "0,21",
+            "klein",
+            "similarit"
+          ]
+        },
+        {
+          "text": "Je ein großes und kleines Beispiel",
+          "punkte": 1,
+          "stichworte": [
+            "rotation",
+            "interess",
+            "aggress",
+            "verbal",
+            "mathe",
+            "identität"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v9-03",
+      "vl": 9,
+      "thema": "VL 9 · Geschlechtsunterschiede",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 4,
+      "frage": "Beschreiben Sie das Geschlechteregalitätsparadox und bewerten Sie, was daraus für die Forderung nach Gleichstellung folgt.",
+      "loesung": "Mehr Gleichstellung → größere Unterschiede (Lippa et al., 2010; Stoet & Geary, 2018; Falk & Hermle, 2018) // Erklärungen: mehr Freiheit, relative Stärken auszuleben; evolutionär/biologische Anteile // naturalistischer Fehlschluss: aus Sein folgt nicht Sollen – Befunde rechtfertigen keine Normen.",
+      "kriterien": [
+        {
+          "text": "Paradox korrekt beschrieben mit Beleg",
+          "punkte": 2,
+          "stichworte": [
+            "gleichstellung",
+            "größer",
+            "lippa",
+            "stoet",
+            "pisa",
+            "falk"
+          ]
+        },
+        {
+          "text": "Erklärung genannt",
+          "punkte": 1,
+          "stichworte": [
+            "freiheit",
+            "relative",
+            "stärke",
+            "biolog",
+            "evolution"
+          ]
+        },
+        {
+          "text": "Sein-Sollen/naturalistischer Fehlschluss",
+          "punkte": 1,
+          "stichworte": [
+            "sollen",
+            "fehlschluss",
+            "norm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v10-01",
+      "vl": 10,
+      "thema": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 3,
+      "frage": "Unterscheiden Sie Ich, Mich, Selbstkonzept und Selbstwertgefühl.",
+      "loesung": "Ich: der Wissende // Mich: das Gewusste // Selbstkonzept: dispositionaler Anteil des Mich, stabiles universelles und individualtypisches Wissen über sich // Selbstwertgefühl: Bewertung der eigenen Person.",
+      "kriterien": [
+        {
+          "text": "Ich vs. Mich",
+          "punkte": 1,
+          "stichworte": [
+            "subjekt",
+            "objekt",
+            "weiß",
+            "wissende"
+          ]
+        },
+        {
+          "text": "Selbstkonzept als Wissen",
+          "punkte": 1,
+          "stichworte": [
+            "wissen",
+            "dispositional"
+          ]
+        },
+        {
+          "text": "Selbstwert als Bewertung",
+          "punkte": 1,
+          "stichworte": [
+            "bewertung",
+            "zufrieden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v10-02",
+      "vl": 10,
+      "thema": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 4,
+      "frage": "Nennen Sie die vier Quellen des Selbstwissens und erklären Sie anhand des Big-Fish-Little-Pond-Effekts, warum der Selbstwert nicht allein von der Leistung abhängt.",
+      "loesung": "Selbstwahrnehmung, Selbsterinnerung, soziales Spiegeln, sozialer Vergleich // Selbstwert folgt dem Vergleich mit der Bezugsgruppe: in leistungsstärkerer Gruppe sinkt er bei gleicher Leistung (Marsh & Hau, 2004: in 26 Kulturen).",
+      "kriterien": [
+        {
+          "text": "Vier Quellen",
+          "punkte": 2,
+          "stichworte": [
+            "wahrnehmung",
+            "erinnerung",
+            "spiegel",
+            "vergleich"
+          ]
+        },
+        {
+          "text": "Bezugsgruppeneffekt erklärt",
+          "punkte": 2,
+          "stichworte": [
+            "bezugsgruppe",
+            "vergleich",
+            "teich",
+            "marsh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v10-03",
+      "vl": 10,
+      "thema": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 3.0,
+      "frage": "Erläutern Sie die drei Grundbedürfnisse der Selbstbestimmungstheorie (Ryan & Deci, 2000) und wenden Sie sie auf das Studium an.",
+      "loesung": "Kompetenz, Autonomie, soziale Verbundenheit – angeboren, alle drei nötig // Wohlbefinden schwankt mit täglicher Befriedigung // Beispiele: Kompetenz durch Feedback, Autonomie durch Wahlmöglichkeiten, Verbundenheit durch Lerngruppen.",
+      "kriterien": [
+        {
+          "text": "Drei Bedürfnisse",
+          "punkte": 1.5,
+          "stichworte": [
+            "kompetenz",
+            "autonomie",
+            "verbunden"
+          ]
+        },
+        {
+          "text": "Je ein passendes Studienbeispiel",
+          "punkte": 1.5,
+          "stichworte": [
+            "feedback",
+            "wahl",
+            "lerngruppe",
+            "beispiel",
+            "seminar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v11-01",
+      "vl": 11,
+      "thema": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 3,
+      "frage": "Definieren Sie Motive und unterscheiden Sie implizite von expliziten Motiven, je mit einem Messverfahren.",
+      "loesung": "Motive: stabile Unterschiede, wie stark bestimmte Situationen anspornen (Leistung, Macht, Anschluss, Intimität) // implizit: TAT/Bildgeschichten // explizit: Fragebogen (UMS) // r = .13 (Köllner & Schultheiss, 2014).",
+      "kriterien": [
+        {
+          "text": "Definition Motiv",
+          "punkte": 1,
+          "stichworte": [
+            "situation",
+            "ansporn",
+            "leistung",
+            "macht",
+            "anschluss"
+          ]
+        },
+        {
+          "text": "Implizit + TAT",
+          "punkte": 1,
+          "stichworte": [
+            "tat",
+            "bild",
+            "implizit"
+          ]
+        },
+        {
+          "text": "Explizit + Fragebogen",
+          "punkte": 1,
+          "stichworte": [
+            "fragebogen",
+            "ums",
+            "explizit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v11-02",
+      "vl": 11,
+      "thema": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 4,
+      "frage": "Unterscheiden Sie Mittelwert- und Positionsstabilität und erläutern Sie Befunde zur Veränderung der Big Five zwischen 20 und 40 Jahren.",
+      "loesung": "Mittelwertstabilität: Gruppendurchschnitt bleibt // Positionsstabilität: Rangordnung bleibt (über Jahre r = .50–.70, steigt bis ca. 50; Roberts & DelVecchio, 2000) // 20–40: Neurotizismus ↓, Gewissenhaftigkeit ↑, Verträglichkeit ↑ (Roberts et al., 2006).",
+      "kriterien": [
+        {
+          "text": "Beide Stabilitätsarten korrekt",
+          "punkte": 2,
+          "stichworte": [
+            "mittelwert",
+            "rangordnung",
+            "position",
+            "reihenfolge"
+          ]
+        },
+        {
+          "text": "Befund 20–40",
+          "punkte": 2,
+          "stichworte": [
+            "neurotizismus",
+            "gewissenhaft",
+            "verträglich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v11-03",
+      "vl": 11,
+      "thema": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 4,
+      "frage": "Erläutern Sie Selektions- und Sozialisationseffekte von Lebensereignissen und bewerten Sie damit die Aussage „Die erste Partnerschaft macht emotional stabiler“.",
+      "loesung": "Selektion: Persönlichkeit beeinflusst Ereignisse (Extraversion–positive, Neurotizismus–negative Ereignisse; Magnus et al., 1993) // Sozialisation: Ereignisse verändern Persönlichkeit (Riese et al., 2014) // Verhältnis ca. 2:1 // Neyer & Asendorpf (2001): Neurotizismus sinkt mit erster Partnerschaft, aber natürliches Experiment – Kausalrichtung unsicher.",
+      "kriterien": [
+        {
+          "text": "Selektion erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "selektion",
+            "persönlichkeit beeinflusst",
+            "magnus"
+          ]
+        },
+        {
+          "text": "Sozialisation erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "sozialisation",
+            "ereignis verändert",
+            "riese"
+          ]
+        },
+        {
+          "text": "Bewertung mit Neyer & Asendorpf und Kausalitätsproblem",
+          "punkte": 2,
+          "stichworte": [
+            "neyer",
+            "kausal",
+            "natürliches experiment",
+            "sinkt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v12-01",
+      "vl": 12,
+      "thema": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 3,
+      "frage": "Was ist eine Werthaltung? Grenzen Sie sie von einer Einstellung ab und nennen Sie vier Wertebereiche nach Schwartz (1992).",
+      "loesung": "Maßstab, an dem eigenes und fremdes Verhalten gemessen wird; schließt Motive ein // Einstellung: auf ein Objekt; Werthaltung: breite Klassen // z. B. Macht, Leistung, Hedonismus, Stimulation, Selbstbestimmung, Universalismus, Wohlwollen, Konformität, Traditionalismus, Sicherheit.",
+      "kriterien": [
+        {
+          "text": "Definition Werthaltung",
+          "punkte": 1,
+          "stichworte": [
+            "maßstab",
+            "verhalten"
+          ]
+        },
+        {
+          "text": "Abgrenzung Einstellung",
+          "punkte": 1,
+          "stichworte": [
+            "objekt",
+            "breite",
+            "klasse"
+          ]
+        },
+        {
+          "text": "Vier Wertebereiche",
+          "punkte": 1,
+          "stichworte": [
+            "macht",
+            "leistung",
+            "hedonismus",
+            "stimulation",
+            "selbstbestimmung",
+            "universalismus",
+            "wohlwollen",
+            "konformität",
+            "tradition",
+            "sicherheit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdp-v12-02",
+      "vl": 12,
+      "thema": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 4,
+      "frage": "Wie würden das behavioristische Paradigma und das Eigenschaftsparadigma einen „Stärkenbaum“ (Werte, Signaturstärken, Belege, Ziele) lesen? Nennen Sie jeweils, was das Paradigma übersieht.",
+      "loesung": "Behavioristisch: jede Stärke hat eine Lerngeschichte (Verstärkung) – übersieht innere Prozesse und Anlagen // Eigenschaft: Stärken als stabiles Profil im Vergleich zu anderen (Big Five, Costa & McCrae) – beschreibt, erklärt nicht.",
+      "kriterien": [
+        {
+          "text": "Behavioristische Lesart + Grenze",
+          "punkte": 2,
+          "stichworte": [
+            "lerngeschichte",
+            "verstärk",
+            "innere",
+            "anlage"
+          ]
+        },
+        {
+          "text": "Eigenschaftslesart + Grenze",
+          "punkte": 2,
+          "stichworte": [
+            "profil",
+            "stabil",
+            "vergleich",
+            "erklärt nicht",
+            "beschreibt"
+          ]
+        }
+      ]
     }
   ]
 }

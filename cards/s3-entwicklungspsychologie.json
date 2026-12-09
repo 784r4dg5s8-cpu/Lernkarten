@@ -117,10 +117,676 @@
    "topic": "Lektüre · Zhang et al. (2025): Early Relational Health & Gehirnentwicklung",
    "q": "Fall: Du planst eine Studie, ob ein Feinfühligkeitstraining für Eltern die Gehirnentwicklung verbessert. Welches Design empfehlen Zhang et al. (2025)?",
    "a": "Randomisiert-kontrollierte Studie (Training vs. Kontrollgruppe)\nwiederholte Bildgebung inkl. Baseline mit einheitlicher Methodik\nkausale Mediationsanalyse: wirkt das Gehirn als Mechanismus für Gesundheit/Wohlbefinden?\nBeispiel: Valadez et al. (2020) – Intervention → stärkere Aktivierung auf Bilder der Mutter, weniger Verhaltensprobleme."
+  },
+  {
+   "id": "f7301f17dd",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Was untersucht die Entwicklungspsychologie?",
+   "a": "Veränderungen im Erleben und Verhalten über die gesamte Lebensspanne\nEntwicklung umfasst Gewinne und Verluste\nUnterschiede zwischen und innerhalb von Personen\nEntwicklung entsteht im Zusammenspiel von Anlage und Umwelt\nMethoden: Längs- und Querschnittstudien; Anwendung: Bildung, Beratung, Gesundheit, Arbeitswelt"
+  },
+  {
+   "id": "8491189318",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Wie wird Entwicklung definiert?",
+   "a": "Entwicklung = Veränderung über die Zeit\nrelativ überdauernde Veränderungen im Erleben und Verhalten\ninnerhalb einer Person (intraindividuell)\nVeränderungen hängen miteinander zusammen: frühere Entwicklungen beeinflussen spätere"
+  },
+  {
+   "id": "230893c3d2",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Was versteht man unter Plastizität der Entwicklung?",
+   "a": "Fähigkeit, sich an neue Bedingungen anzupassen; Entwicklung ist veränderbar und formbar (Lernen, Erfahrung, Training)\nbesteht über die gesamte Lebensspanne, ist im frühen Leben besonders groß\nhat aber biologische Grenzen\nBeispiele: neue Sprache lernen, Rehabilitation nach Hirnverletzung, kognitives Training im Alter"
+  },
+  {
+   "id": "8ab42c763b",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Welche drei Gegenstandsbereiche der Entwicklungspsychologie werden unterschieden?",
+   "a": "Intraindividuelle Veränderungen (z. B. Entwicklung der Feinmotorik)\ninterindividuelle Unterschiede (unterschiedlich schnelle/starke Entwicklung)\nEntwicklung im Kontext der Umwelt: Umwelt → Individuum (Erziehung), Individuum → Umwelt (Talent führt zu Musikunterricht), wechselseitig"
+  },
+  {
+   "id": "a1a461ee44",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Welche vier Aufgaben hat die Entwicklungspsychologie?",
+   "a": "Beschreiben von Entwicklungsprozessen\nErklären von Ursachen und Bedingungen\nVorhersagen zukünftiger Entwicklung\nAnwenden und Intervenieren zur Förderung von Entwicklung"
+  },
+  {
+   "id": "9295ec7f6c",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Was ist der heutige Konsens in der Anlage-Umwelt-Debatte?",
+   "a": "Nature: genetische Ausstattung, biologische Grundlagen, Temperament, Intelligenz\nNurture: Familie, Erziehung, Kultur, Erfahrungen, Lernen\nKonsens: Entwicklung entsteht durch Wechselwirkung von Genen und Umwelt\nUmwelt kann Genaktivität beeinflussen (Epigenetik)"
+  },
+  {
+   "id": "a270f6a005",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Was sind endogene und exogene Faktoren der Entwicklungssteuerung?",
+   "a": "Endogen (innengesteuert): genetische Prozesse, biologische Reifung, neuronale Entwicklung\nexogen (außengesteuert): Umweltbedingungen, Lernen und Erfahrungen, soziale Interaktionen\nEntwicklung entsteht durch Zusammenspiel beider"
+  },
+  {
+   "id": "a2065a6725",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Was unterscheidet kontinuierliche und diskontinuierliche Entwicklung?",
+   "a": "Kontinuierlich: schrittweise, quantitative Zunahme, gleichmäßig (z. B. Körpergröße, Wortschatz)\ndiskontinuierlich: qualitative Veränderungen in Stufen/Sprüngen, neue Denk- oder Verhaltensstrukturen (z. B. abstraktes Denken, moralische Urteilsfähigkeit)\nin der Realität oft beides gemeinsam (Springer, 2018)"
+  },
+  {
+   "id": "5e124302f9",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Welche Entwicklungsphasen werden unterschieden?",
+   "a": "Pränatal, Geburt/Neugeborenenphase (bis ca. 6 Monate)\nKindheit 1–10 J. (frühe Kindheit 1–3, Vorschulalter 3–6, Schulalter 6–10)\nAdoleszenz 11–18 J. (früh 11–13, mittel 13–16, spät 16–18), Post-Adoleszenz 18–21\nErwachsenenalter: früh 20–35, mittel 40–60, höher ab 60\nPhasen dienen als Orientierung für typische Entwicklungsaufgaben"
+  },
+  {
+   "id": "4355695e0a",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Welche Entwicklungsbereiche werden betrachtet?",
+   "a": "Kognitiv (Denken, Sprache, Problemlösen)\nemotional (Emotionsregulation, Selbstkonzept)\nsozial (Beziehungen, Freundschaften, Familie)\nmotivational (Ziele, Leistungsmotivation)\nPersönlichkeit (Werte, Identität)\nmoralisch (Normen, moralische Urteile)"
+  },
+  {
+   "id": "d21fc6ee84",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Was gilt organisatorisch für die Prüfung in Entwicklungspsychologie?",
+   "a": "Prüfungsleistung: Klausur, 90 Minuten\nfreiwillige Kurzvorträge (allein/zu zweit) zu Themen/Studien mit Verbindung zur Klausur (8-Punkte-Frage)"
+  },
+  {
+   "id": "38fdd1061e",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Zusammenhang: Wie hängen Plastizität, Anlage-Umwelt-Wechselwirkung und Epigenetik zusammen?",
+   "a": "Gene geben einen Rahmen (biologische Grenzen)\nUmwelt und Erfahrung formen innerhalb dieses Rahmens Gehirn und Verhalten (Plastizität, früh besonders groß)\nEpigenetik zeigt den Mechanismus: Umwelt beeinflusst, welche Gene aktiv sind"
+  },
+  {
+   "id": "41c9a82e7a",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Fall: Eine Kollegin sagt: „Mit 60 lernt man nichts Neues mehr, das Gehirn ist fertig.“ Was entgegnest du aus Sicht der Entwicklungspsychologie?",
+   "a": "Entwicklung umfasst die gesamte Lebensspanne, mit Gewinnen und Verlusten\nPlastizität besteht lebenslang (z. B. Training kognitiver Fähigkeiten im Alter, Rehabilitation)\nsie ist früh größer und hat biologische Grenzen, aber Lernen bleibt möglich"
+  },
+  {
+   "id": "ff88f33940",
+   "topic": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+   "q": "Fall: Ein musikalisch begabtes Kind bekommt Klavierunterricht und übt dadurch noch mehr. Welche Form des Umweltbezugs liegt vor?",
+   "a": "Individuum → Umwelt: Merkmal des Kindes (Talent) wirkt auf die Umwelt (Eltern organisieren Unterricht)\ndaraus entsteht Wechselwirkung: Förderung verstärkt die Entwicklung weiter\nzeigt Anlage-Umwelt-Wechselwirkung statt Entweder-oder"
+  },
+  {
+   "id": "7deb9b4f66",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Welche drei pränatalen Stadien gibt es?",
+   "a": "Zygotenstadium (1.–2. Woche): Verschmelzung Ei- und Samenzelle, Einnistung, Zellteilung, Differenzierung in Embryo, Fruchtblase, Plazenta\nEmbryonalstadium (3.–8. Woche): Spezialisierung, Zellmigration, Apoptose, Entwicklung aller Hauptorgane – kritischste Phase für Teratogene\nFötalstadium (ab 9. Woche): Organreifung, Wachstum, motorische Aktivität, Ausreifung der Sinne, Gehirn wächst am schnellsten",
+   "exam": true
+  },
+  {
+   "id": "04ca5e0e30",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was bedeutet „Timing ist oft wichtiger als Dosis“ bei Teratogenen?",
+   "a": "Wirkung schädigender Einflüsse hängt vom Zeitpunkt der Einwirkung ab (kritische Fenster)\nEmbryonalzeit → strukturelle Schäden (Organe werden angelegt)\nFötalzeit → funktionelle Schäden\nhistorisches Beispiel: Thalidomid (Contergan)",
+   "exam": true
+  },
+  {
+   "id": "fc03c97d9e",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Welche Teratogene nennt die Vorlesung?",
+   "a": "Alkohol: häufigste vermeidbare Ursache geistiger Beeinträchtigung, kein sicherer Grenzwert\nRauchen: geringeres Gewicht, verlangsamtes Wachstum, erhöhtes SIDS-Risiko, ADHS-Assoziation\nmütterlicher Stress: Cortisol durchdringt Plazenta → Programmierung der HPA-Achse → erhöhte Stressreaktivität\nMedikamente (Thalidomid)\nUmweltgifte (Blei, Quecksilber, Pestizide), Effekte oft erst im Schulalter sichtbar"
+  },
+  {
+   "id": "880128de67",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Welche fünf Prozesse der Gehirnentwicklung gibt es, und wann finden sie statt?",
+   "a": "Neurulation (3. SSW): Neuralplatte → Neuralrohr → Gehirn und Rückenmark (4. SSW: drei Hirnknoten)\nProliferation (10.–20. SSW): bis zu 250.000 Neuronen pro Minute\nSynaptogenese (ganze Schwangerschaft): massiver Aufbau von Verbindungen\nPruning: selektiver Abbau ungenutzter Verbindungen („use it or lose it“)\nMyelinisierung (bis ins Erwachsenenalter): Isolierung der Nervenbahnen → schnellere Verarbeitung\nzusätzlich Apoptose: programmierter Zelltod, notwendig für korrekte Organbildung",
+   "exam": true
+  },
+  {
+   "id": "cb273af59e",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was ist Epigenetik, und welche Belege nennt die Vorlesung?",
+   "a": "Veränderung der Genexpression ohne Änderung der DNA-Sequenz – Gene werden an- und abgeschaltet (DNA-Methylierung, Histonmodifikation)\nMeaneys Rattenstudien: viel mütterliche Fürsorge → lebenslang gedämpftere Stressreaktion, epigenetisch nachweisbar\nDutch Hunger Winter 1944/45: Kinder hungernder Mütter lebenslang erhöhtes Risiko für Übergewicht und Diabetes, epigenetisch nachgewiesen 60 Jahre später\n9/11-Studie (Yehuda): Kinder schwangerer PTSD-Mütter mit veränderten Cortisolspiegeln",
+   "exam": true
+  },
+  {
+   "id": "6f4204c610",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was besagt die DOHaD-Hypothese?",
+   "a": "„Developmental Origins of Health and Disease“\npränatale Mangelernährung programmiert das Risiko für Herzerkrankungen im Erwachsenenalter\nGesundheit im Erwachsenenalter beginnt schon pränatal",
+   "exam": true
+  },
+  {
+   "id": "8a3ca8c9ff",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was besagt die Resilienz-Perspektive bei pränataler Belastung?",
+   "a": "Nicht alle pränatal belasteten Kinder entwickeln Probleme\nSchutzfaktoren puffern Risiken ab: sichere Bindung nach der Geburt, stabile Familie, soziale Unterstützung, gezielte frühkindliche Förderung\nTransfer: Mutterschutz, Elternzeit und BGM haben entwicklungspsychologische Grundlage"
+  },
+  {
+   "id": "b79b726542",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was lernt der Fötus schon im Mutterleib (pränatale Sinnesentwicklung)?",
+   "a": "Hören ab 24. SSW: Neugeborene erkennen die Mutterstimme (DeCasper & Fifer, 1980)\nSchmecken/Riechen: Aromen über Fruchtwasser → Geschmackspräferenzen\nTasten ab 8. SSW, ab ca. 15. SSW aktives Berühren des Gesichts, Daumenlutschen\nSehen am wenigsten entwickelt, Augen öffnen sich ab ca. 26. SSW"
+  },
+  {
+   "id": "537f6e5097",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was erfasst der Apgar-Score?",
+   "a": "Check des Neugeborenen mit je 0–2 Punkten\nHautfarbe, Puls, Muskeltonus, Atmung, Reflexe\nNeugeborenes als kompetenter Organismus: Präferenz für Gesichter, erkennt Mutterstimme, intermodale Wahrnehmung; Haut-zu-Haut-Kontakt aktiviert Oxytocin"
+  },
+  {
+   "id": "4f3c76607d",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Mit welchen Methoden erforscht man Säuglinge?",
+   "a": "Präferenzparadigma: zwei Reize, längere Betrachtung = Präferenz (Gesichter vs. Muster)\nHabituation: wiederholter Reiz → Herzrate sinkt; neuer Reiz → Orientierungsreaktion = Unterscheidungsfähigkeit\nErwartungs-Enttäuschungs-Paradigma: unmögliche Ereignisse werden länger betrachtet\nverzögerte Nachahmung: Rückschluss auf Gedächtnis, ab ca. 6 Monaten"
+  },
+  {
+   "id": "799a49aca2",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was zeigt das Experiment zur visuellen Klippe (Gibson & Walk)?",
+   "a": "Kind auf Glasplatte über scheinbarem Abgrund\nnoch nicht krabbelnde Kinder: Herzrate sinkt (Interesse)\nkrabbelnde Kinder: Herzrate steigt, Weigerung (Angst)\nTiefe als Angstauslöser ist nicht angeboren, sondern entwickelt sich mit der Motorik; Emotionen der Bezugsperson spielen mit (Social Referencing)"
+  },
+  {
+   "id": "d05fea6a12",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Wie verläuft die frühe Sprachentwicklung, und was zeigt der Fall Genie?",
+   "a": "0–6 Mon. Schreien, Gurren, Lautspiele\n6–12 Mon. kanonisches Babbling\n12–18 Mon. Einwortphase (Holophrase)\n2 J. Zweiwortphase/Telegrafensprache, ca. 50 Wörter\nLenneberg (1967): Spracherwerb muss bis ca. 12 J. beginnen; Genie (mit 13 aus Isolation befreit) erwarb Wortschatz, aber nie vollständige Grammatik\nfrühe Mehrsprachigkeit ist kein Nachteil"
+  },
+  {
+   "id": "057142ea13",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was sind Schemata, Assimilation, Akkommodation und Äquilibrium (Piaget)?",
+   "a": "Schemata: mentale Einheiten zur Informationsverarbeitung, aus Erfahrung aufgebaut\nAssimilation: neue Information wird in vorhandene Schemata eingeordnet\nAkkommodation: Schemata werden angepasst, wenn Einordnung nicht gelingt\nÄquilibrium: Gleichgewicht zwischen beiden = Motor der Entwicklung",
+   "exam": true
+  },
+  {
+   "id": "2bac5a2a68",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Welche vier Entwicklungsstufen beschreibt Piaget?",
+   "a": "Sensumotorisch (0–2 J.): Objektpermanenz, Übergang zu symbolischem Denken\npräoperational (2–6 J.): Egozentrismus, Zentrierung, statisches Denken\nkonkret-operational (7–11 J.): Perspektivenübernahme, logische Operationen\nformal-operational (ab 12 J.): abstraktes, hypothetisches Denken\nKritik: unterschätzte Kompetenzen von Kindern, Altersangaben nur Orientierung",
+   "exam": true
+  },
+  {
+   "id": "aea6e7c234",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was ist die Zone der nächsten Entwicklung, und was ist Scaffolding (Vygotsky)?",
+   "a": "Vygotsky ergänzt Piaget: soziale Interaktion ist Motor der Entwicklung\nZPD = Bereich zwischen dem, was das Kind allein kann, und dem, was es noch nicht kann – mit Unterstützung erreichbar\nScaffolding: gezielte Hilfestellung, die schrittweise zurückgenommen wird (Transfer: Mentoring, Onboarding)",
+   "exam": true
+  },
+  {
+   "id": "acaa3923a6",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was erklärt Hoch- und Minderbegabung im Entwicklungsverlauf?",
+   "a": "Einflüsse: Gene (ca. 50–80 % Heritabilität), pränatale Einflüsse (Teratogene, Stress, Ernährung), Qualität früher Lernerfahrungen\nHochbegabung: qualitativ anders, überlegene Metakognition; Risiko Underachievement ohne Förderung\nMinderbegabung: Spektrum bis schwere Behinderung; Ursachen genetisch, pränatal (FAS), frühkindlich; Funktionsfähigkeit hängt stark von Umwelt und Unterstützung ab"
+  },
+  {
+   "id": "d35a1db300",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was sind die Grundlagen der Bindungstheorie nach Bowlby?",
+   "a": "Bindung = biologisch verankerter Überlebensmechanismus; Harlow: emotionale Sicherheit ist eigenes Grundbedürfnis, nicht Nahrung\nBindungssystem des Kindes: bei Bedrohung Signalverhalten (Weinen, Lächeln, Blickkontakt) → Nähe\nFürsorgesystem: Feinfühligkeit (wahrnehmen, interpretieren, angemessen und prompt reagieren) als zentraler Prädiktor\nintuitives Elternprogramm (Ammensprache, Wiegen)"
+  },
+  {
+   "id": "cab50d4afd",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Welche neurobiologischen Grundlagen hat Bindung?",
+   "a": "Unsichere/traumatische Bindung → erhöhte Cortisolausschüttung (HPA) → Hippocampus-Schädigung; sichere Bindung puffert Stress lebenslang\nOxytocin bei feinfühligem Körperkontakt dämpft Amygdala → weniger Angst, mehr Vertrauen (bei Kind und Bezugsperson)\nsichere Bindung fördert präfrontalen Kortex (Impulskontrolle, Empathie)\nerste 3 Jahre maximale Plastizität, Neuroplastizität bleibt aber lebenslang"
+  },
+  {
+   "id": "f2fd0c544c",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Welche vier Bindungsmuster unterscheidet Ainsworth (Fremde Situation, 1978)?",
+   "a": "Methode: 12–18 Monate, 8 Episoden, Fokus auf Trennung und Wiedervereinigung\nsicher (60–70 %): Bezugsperson als sichere Basis, Vermissen, Freude bei Rückkehr – feinfühlige BP\nunsicher-vermeidend (15–20 %): indifferent bei Trennung, meidet Nähe – zurückweisende BP\nunsicher-ambivalent (10–15 %): wenig Exploration, Wut und Klammern, kaum zu trösten – inkonsistente BP\ndesorganisiert (5–10 %): widersprüchlich, Einfrieren – Traumatisierung/Misshandlung",
+   "exam": true
+  },
+  {
+   "id": "22e25e95bd",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Wie hängen Bindung und Exploration zusammen?",
+   "a": "Komplementär: Ist das Bindungsverhalten aktiv (Weinen, Klammern), findet keine Erkundung statt\nsind Sicherheitsbedürfnisse befriedigt, wird Exploration möglich; Bezugsperson = sichere Basis\nTransfer: psychologische Sicherheit im Team ermöglicht kreatives Explorieren"
+  },
+  {
+   "id": "ca5fd930aa",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Warum gilt desorganisierte Bindung als Risikofaktor für spätere Psychopathologie?",
+   "a": "Main & Hesse (1990): „frightened or frightening caregiver“ – Bezugsperson ist gleichzeitig Quelle von Bedrohung und Sicherheit → unlösbarer Konflikt\nVerhalten: Einfrieren, Desorientierung, kein kohärentes Bindungssystem\nFolgen: erhöhtes Risiko für Dissoziation und Persönlichkeitsstörungen; Lyons-Ruth (1996): stärkster Prädiktor späterer Psychopathologie\nveränderbar, aber aufwändig (bindungsorientierte Psychotherapie)",
+   "exam": true
+  },
+  {
+   "id": "ce62fa1ddc",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Was ist Bowlbys inneres Arbeitsmodell?",
+   "a": "Bindungserfahrungen werden als mentale Repräsentationen gespeichert\nInhalt: Erwartung, ob Bezugspersonen verfügbar und responsiv sind; Bild von sich (liebenswert?) und anderen (vertrauenswürdig?)\nrelativ stabil, aber durch neue Beziehungserfahrungen (Partnerschaft, Therapie) veränderbar\nwirkt oft unbewusst in allen engen Beziehungen: Partner, Freunde, Führungskräfte, Teams",
+   "exam": true
+  },
+  {
+   "id": "795fc9f978",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Wie wird Bindung im Erwachsenenalter erfasst?",
+   "a": "Adult Attachment Interview (Main, 1985): bewertet die Kohärenz der Erzählung über die Kindheit; 4 Muster: sicher, distanziert, verwickelt, unverarbeitet\nECR-Skala (Brennan et al., 1998): Dimensionen Angst (vor Verlassenwerden) × Vermeidung (von Nähe)\nHazan & Shaver (1987): romantische Bindung als Fortsetzung früher Bindung"
+  },
+  {
+   "id": "668bc59051",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Wie zeigen sich Bindungsstile im Arbeitskontext?",
+   "a": "Sicher: Explorationsbereitschaft, nimmt Feedback an, trägt Konflikte offen aus, kann sichere Basis bieten\nvermeidend: Autarkie-Ideal, emotionale Distanz, meidet enge Kooperation\nängstlich: sucht Bestätigung, hypervigilant, kritikempfindlich, braucht häufiges Feedback\nDavidovitz et al. (2007): sicher gebundene Führungskräfte führen eher transformational"
+  },
+  {
+   "id": "7b15299827",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Zusammenhang: Wie wirken pränatale Risiken, Epigenetik und Bindung zusammen?",
+   "a": "Pränataler Stress/Teratogene schaffen Vulnerabilität (z. B. HPA-Programmierung)\nepigenetische Muster sind nicht fix – Umwelt kann sie verändern (Meaney)\nsichere Bindung und stabile Umwelt nach der Geburt puffern als Schutzfaktoren ab\nKernbotschaft: Risiko, aber kein Schicksal (DOHaD + Resilienz)"
+  },
+  {
+   "id": "b20006736c",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Fall: Leila (29) ist im 6. Monat schwanger, arbeitet unter hohem Druck im Callcenter, hat Konflikte mit dem Chef, schläft schlecht, isst unregelmäßig, raucht wieder und hat kaum Unterstützung. Analysiere den Fall.",
+   "a": "Risikofaktoren: chronischer Stress (Cortisol durchdringt Plazenta → HPA-Programmierung), Rauchen, soziale Isolation\nKonzepte: Teratogene und kritische Fenster (Fötalzeit), DOHaD, epigenetische Programmierung\nmögliche Folgen: erhöhte Stressreaktivität, ADHS-Risiko, geringeres Geburtsgewicht\nPrävention: Mutterschutz, BGM, Arbeitgeberverantwortung, Hebamme spricht Probleme aktiv an",
+   "exam": true
+  },
+  {
+   "id": "503bd38efd",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Fall: Tobias (8) fällt mit Konzentrationsproblemen und Impulsivität auf; die Mutter rauchte in der Schwangerschaft und stand unter Druck, er kam in der 32. SSW zur Welt, hatte wechselnde Bezugspersonen und lebt seit dem 5. Lebensjahr in einer stabilen Pflegefamilie. Wie ordnest du das ein?",
+   "a": "Pränatale Risiken: Rauchen (ADHS-Assoziation), mütterlicher Stress (HPA-Programmierung), Frühgeburt (unreife Myelinisierung)\nADHS nicht monokausal, sondern multifaktoriell; zusätzlich Bindungsprobleme durch wechselnde Bezugspersonen\nPflegefamilie: sichere Bindung als Schutzfaktor, epigenetische Veränderung möglich (Meaney)\nfrüher möglich: Stressreduktion, Rauchstopphilfe, kontinuierliche Bezugspersonen",
+   "exam": true
+  },
+  {
+   "id": "24431415cd",
+   "topic": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+   "q": "Fall: Ein Mitarbeiter wirkt distanziert und reagiert auf Lob gleichgültig. Welches Bindungsmuster könnte dahinterstecken, und wie führst du entwicklungspsychologisch informiert?",
+   "a": "Hinweis auf unsicher-vermeidendes Muster: emotionale Distanz, Autarkie-Ideal, Nähe/Feedback wird eher als Bedrohung erlebt\nFührung: psychologische Sicherheit schaffen, verlässliche Routinen (1:1) statt Druck, Autonomie lassen, konkretes, handlungsbezogenes Feedback\nFührungskraft als „sichere Basis“ (Bowlby im Organisationskontext)",
+   "exam": true
+  },
+  {
+   "id": "da9184e260",
+   "topic": "Lektüre · Zournatzidis et al. (2026): Greek Metera Study",
+   "q": "Was war die Fragestellung der Greek Metera Study (Zournatzidis et al., 2026)?",
+   "a": "Wie stabil ist Bindung von der Kindheit bis ins junge Erwachsenenalter?\nVergleich von Adoptierten mit Heimerfahrung (Institution) und Nicht-Adoptierten\nvorregistrierte Längsschnittstudie"
+  },
+  {
+   "id": "0efebe4acb",
+   "topic": "Lektüre · Zournatzidis et al. (2026): Greek Metera Study",
+   "q": "Mit welchen Instrumenten wurde Bindung in der Metera-Studie über die Zeit gemessen?",
+   "a": "Säuglingsalter: Fremde Situation\nVorschulalter: Attachment Story Completion Task und Attachment Q-Sort\nJugend: Child Attachment Interview\nErwachsenenalter (24 J.): Adult Attachment Interview (AAI)\nMethodenkritik: Wechsel des Instruments zwischen Kindheit und Erwachsenenalter"
+  },
+  {
+   "id": "abfbaf884c",
+   "topic": "Lektüre · Zournatzidis et al. (2026): Greek Metera Study",
+   "q": "Was sind die Kernbefunde der Metera-Studie?",
+   "a": "Mit 24 J. mehr unsichere Bindung bei Adoptierten (60 % vs. 31 %) und geringere Kohärenz im AAI (d = 0.51)\nbelastende Lebensereignisse sagten Unsicherheit im Erwachsenenalter vorher (β = −0.33)\ndesorganisierte Bindung im Säuglingsalter sagte Unsicherheit im Erwachsenenalter nicht vorher\nBindungs-„Catch-up“ nach Adoption bei manchen unvollständig, v. a. nach schweren Belastungen",
+   "exam": true
+  },
+  {
+   "id": "5f4ace6e62",
+   "topic": "Lektüre · Zournatzidis et al. (2026): Greek Metera Study",
+   "q": "Zusammenhang: Was bedeutet die Metera-Studie für die Annahme „Der Bindungsstil steht ab der Kindheit fest“?",
+   "a": "Frühe Desorganisation sagte spätere Unsicherheit nicht vorher → Bindung ist nicht determiniert\nspätere Umwelt (belastende Lebensereignisse) beeinflusst die Bindung im Erwachsenenalter mit\npasst zum inneren Arbeitsmodell: relativ stabil, aber durch Erfahrungen veränderbar"
+  },
+  {
+   "id": "e083708fc2",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was beschreibt Holodynskis Internalisierungsmodell der Emotion?",
+   "a": "Emotionen entstehen durch soziale Interaktion und werden schrittweise von außen nach innen verlagert\nNeugeborenes: Vorläuferemotionen, Bezugsperson interpretiert stellvertretend\nKleinkind (1–2 J.): BP spiegelt und konventionalisiert Ausdruck (natural biofeedback) → voll funktionsfähige Emotionen\nVorschulkind: Regulationsstrategien erst interpersonal, dann intrapersonal\nab 6 J.: Symbolisierung, Internalisierung → Selbstregulation"
+  },
+  {
+   "id": "dd136e8b16",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was sind Vorläuferemotionen, und wie werden daraus funktionale Emotionen?",
+   "a": "Vorläuferemotionen (0–3 Mon.): unorganisiert, diffus, durch physische Reizschwellen ausgelöst (Hunger, Lärm), ohne Bewertung, reflexhaft\nBezugsperson deutet den Ausdruck als Zeichen und handelt stellvertretend; intuitive elterliche Didaktik (Papoušek): schnell reagieren, betont sprechen, Blickkontakt, beruhigen, Ausdruck spiegeln\nerste funktionale Emotionen (3–12 Mon.): soziales Lächeln (~6 Wo.), Fremdenangst (~8 Mon.), Trennungsangst, Emotionsansteckung, Social Referencing",
+   "exam": true
+  },
+  {
+   "id": "9c9a1ba45f",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Wie entstehen selbstbewusste Emotionen im Kleinkindalter?",
+   "a": "Ab ca. 18 Monaten: Stolz, Scham, Schuld, Verlegenheit\nVoraussetzung: Selbsterkenntnis im Spiegel (Rouge-Test)\nEmotionsregulation zunächst durch Bezugsperson (Koregulation als Vorläufer der Selbstregulation)\nab Schuleintritt sinken positive Leistungsemotionen, negative (Ärger, Angst) steigen"
+  },
+  {
+   "id": "81dd4a0699",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche fünf Strategien unterscheidet das Prozessmodell der Emotionsregulation (Gross & Thompson)?",
+   "a": "Antizipatorisch: Situationsselektion, Situationsmodifikation, Aufmerksamkeitslenkung, kognitive Veränderung (Reappraisal)\nreaktiv: Reaktionsveränderung (z. B. Unterdrückung)\njunge Kinder nutzen zuerst reaktive Strategien, antizipatorische ab ca. 4–5 J. (Präfrontalkortex, Sprache)\nReappraisal gilt als effektivste Strategie und ist trainierbar",
+   "exam": true
+  },
+  {
+   "id": "0281254bac",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche Prinzipien beschreibt die Familiensystemtheorie?",
+   "a": "Ganzheitlichkeit (Ganzes > Summe der Teile)\nRegelhaftigkeit (Rituale, Regeln)\nzirkuläre Kausalität (Verhalten ist Ursache und Wirkung zugleich)\nRückkopplung (positiv/veränderungs-, negativ/stabilitätsorientiert)\nÄquifinalität (ein Ziel, viele Wege)\nTransition (Geburt eines Kindes = Krise und Chance)"
+  },
+  {
+   "id": "72e7d6c23e",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche vier Erziehungsstile unterscheidet Baumrind?",
+   "a": "Dimensionen Wärme × Kontrolle\nautoritativ (hoch/hoch): beste Outcomes – Selbstregulation, soziale Kompetenz, Schulerfolg\nautoritär (niedrig/hoch): gehorsam, aber weniger Selbstwirksamkeit, mehr Angst und externalisierende Probleme\npermissiv (hoch/niedrig): kreativ, aber impulsiv, geringe Frustrationstoleranz\nvernachlässigend (niedrig/niedrig): meist schlechteste Outcomes (Bindungsprobleme, geringer Selbstwert)",
+   "exam": true
+  },
+  {
+   "id": "1c2734037c",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche Stufen der Empathieentwicklung beschreibt Hoffman?",
+   "a": "Stufe 1 (bis 1 J.): globale Empathie, Gefühlsansteckung ohne Ich-Andere-Unterscheidung\nStufe 2 (1–2 J.): egozentrische Empathie – Sorge um andere, aber eigenes Kuscheltier zum Trösten\nStufe 3 (2–3 J.): Empathie für die Gefühle anderer, Hilfe orientiert sich an deren Bedürfnissen\nStufe 4 (ab 10 J.): Empathie für Lebensverhältnisse (Armut, Ungerechtigkeit, Gruppen)"
+  },
+  {
+   "id": "34fa5f7a02",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche drei Ebenen der Moralentwicklung unterscheidet Kohlberg?",
+   "a": "Präkonventionell (Stufen 1–2): Strafe vermeiden, eigenes Interesse/Tauschprinzip (Vorschul-/frühes Schulalter)\nkonventionell (Stufen 3–4): soziale Erwartungen, Gruppenregeln, Recht und Ordnung\npostkonventionell (Stufen 5–6): Sozialvertrag, universelle Prinzipien – moralische Autonomie, selten\nKritik/Erweiterung: Gilligan (Fürsorge- vs. Gerechtigkeitsorientierung), Haidt (Moral Foundations Theory: Intuition vor Ratio)",
+   "exam": true
+  },
+  {
+   "id": "02b5f43973",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was unterscheidet die Kohlberg-Stufen 1 und 2?",
+   "a": "Stufe 1 heteronome Moral (ca. 4–7 J.): Regeln befolgen wegen Strafe, Gehorsam als Selbstzweck; Konsequenzdenken (großer Schaden = schlimmer, unabhängig von Absicht); immanente Gerechtigkeit\nStufe 2 Individualismus und Reziprozität (ca. 6–10 J.): Regeln im eigenen Interesse, Tauschgeschäft; Absicht wird zunehmend relevant"
+  },
+  {
+   "id": "a6b4bd6461",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche drei Bereiche unterscheidet die soziale Domänen-Theorie (Turiel)?",
+   "a": "Schon Dreijährige unterscheiden intuitiv\nmoralischer Bereich: universell gültige Regeln unabhängig von Autorität (Schlagen ist falsch)\nsoziale Konventionen: veränderbar, kontext- und autoritätsabhängig (beim Essen sitzen bleiben)\npersönlicher Bereich: eigene Präferenzen (welches Shirt)\nTransfer: Compliance-Regeln wirken als Konvention, daher geringe Bindungskraft"
+  },
+  {
+   "id": "e2fbf8f1dd",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was kennzeichnet einen induktiven Erziehungsstil?",
+   "a": "Ge- und Verbote werden erklärt und mit Folgen begründet („weil das dem anderen wehtut“)\nAufforderung zur Perspektivenübernahme\nEinwände des Kindes werden zugelassen\nunterstützende Haltung ohne Machtgebrauch oder Liebesentzug\nErgebnis: Internalisierung der Norm statt reinem Gehorsam"
+  },
+  {
+   "id": "bfbec9f30b",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was unterscheidet Schuld und Scham?",
+   "a": "Schuld (ab 3–4 J.): richtet sich auf die Tat, motiviert zu Wiedergutmachung und prosozialem Verhalten – konstruktiv\nScham (ab 3–4 J.): richtet sich auf die Person („ich bin schlecht“), führt zu Rückzug und kann Empathie verhindern\nStolz (ab 3 J.): Grundlage der Leistungsmotivation\nFeedback zur konkreten Handlung → Schuld; globale Abwertung der Person → Scham"
+  },
+  {
+   "id": "8a46ca8c17",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche Stufen der Spielentwicklung beschreibt Parten (1932)?",
+   "a": "Einsames Spiel (ca. 2 J.)\nparalleles Spiel (2–3 J.): nebeneinander, unabhängig\nassoziatives Spiel (3–4 J.): Kontakt, wenig Koordination\nkooperatives Spiel (ab 4 J.): geteilte Ziele, Rollen, Regelaushandlung – Vorläufer von Teamarbeit"
+  },
+  {
+   "id": "fa00728a54",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche soziometrischen Statusgruppen gibt es in der Peergruppe?",
+   "a": "Erhoben per soziometrischem Rating (wen magst du, wen nicht) → Soziogramm\nbeliebt: prosozial, geringstes Risiko\nabgelehnt: höchstes Risiko, Lern- und Anpassungsprobleme, feindselige Aggression\nunbeachtet: schüchtern, wenig Einfluss, nicht aggressiv\nkontrovers: beliebt und abgelehnt zugleich, teils aggressiv, häufig informelle Leader"
+  },
+  {
+   "id": "e7cb532bb0",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Wie entwickelt sich Leistungsmotivation in der frühen Kindheit?",
+   "a": "1. Lebensjahr: Handlungsorientierung, große Persistenz\n2. Lebensjahr: Ergebnisorientierung, Gütemaßstäbe beginnen\nbis ca. 5 J.: vollständiger Optimismus, Misserfolge kaum selbstwertbedrohend\nab Schulalter: Trennung von Anstrengung und Fähigkeit, sozialer Vergleich dominant, Misserfolgsangst entsteht"
+  },
+  {
+   "id": "b5414ad2ac",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche drei Grundbedürfnisse nennt die Selbstbestimmungstheorie (Deci & Ryan)?",
+   "a": "Autonomie: Handeln aus sich selbst heraus (Trotzphase als gesunder Ausdruck)\nKompetenz: Dinge wirkungsvoll tun können, Herausforderung passt zu Fähigkeiten\nZugehörigkeit: dazugehören, gemocht werden; Bindung als Basis der Exploration\nuniversell und lebenslang; intrinsische Motivation entsteht, wenn alle drei erfüllt sind",
+   "exam": true
+  },
+  {
+   "id": "fd58b5db1e",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Wie unterscheiden sich erfolgszuversichtliche und misserfolgsängstliche Personen nach Heckhausens Selbstbewertungsmodell?",
+   "a": "Zielsetzung: erfolgszuversichtlich mittelschwere, realistische Aufgaben; misserfolgsängstlich zu schwere oder zu leichte\nAttribution: Erfolgszuversichtliche erklären Erfolg intern (Fähigkeit, Fleiß), Misserfolg variabel (Strategie, Pech); Misserfolgsängstliche Erfolg extern (Glück), Misserfolg stabil (mangelnde Begabung)\nSelbstbewertung: Stolz → Motivation steigt vs. Scham, Resignation → Motivation sinkt\nIntervention: Reattributionstraining",
+   "exam": true
+  },
+  {
+   "id": "5e4cf22490",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was kennzeichnet Piagets konkret-operationale Phase (7–11 J.)?",
+   "a": "Mehrdimensionales Denken → Konservierung von Menge und Zahl\nSeriation und Klassifikation\nPerspektivenwechsel, Abkehr vom Egozentrismus (Drei-Berge-Versuch)\nReversibilität: Handlungen mental rückgängig machen\nGrenze: Denken noch an konkrete Objekte gebunden, kein hypothetisches Schließen",
+   "exam": true
+  },
+  {
+   "id": "7d437a8310",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was ist Theory of Mind, und was misst der Sally-Anne-Test?",
+   "a": "ToM: verstehen, dass andere eigene Gedanken, Überzeugungen, Wünsche haben, die von den eigenen abweichen können\nVorläufer ab 18 Mon. (gemeinsame Aufmerksamkeit, Zeigen, Imitation); erste ToM ab 3–4 J.; Level-2-ToM ab 6–7 J.\nSally-Anne (Wimmer & Perner, 1983): misst Verständnis falscher Überzeugungen; unter 4 J. zeigen Kinder auf die Box, ab 4–5 J. auf den Korb\nneuronale Grundlage: Spiegelneuronensystem, medialer präfrontaler und temporoparietaler Kortex; beeinträchtigt bei Autismus (Baron-Cohen et al., 1985)",
+   "exam": true
+  },
+  {
+   "id": "f34f50fa01",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Wie entwickelt sich das Lügen als kognitive Leistung?",
+   "a": "Protolüge (ab 2 J.): Unwahres ohne Täuschungsabsicht\nTäuschungsabsicht (ab 3–4 J.): mit entstehender ToM\nstrategische Selbstdarstellung (ab 6–7 J.): konsistente Lügen, Impression Management\nVoraussetzungen: ToM, Exekutivfunktionen (Inhibition, Arbeitsgedächtnis, Flexibilität), Sprache"
+  },
+  {
+   "id": "105a4475cb",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche Befunde gibt es zur Zweisprachigkeit als kognitivem Vorteil?",
+   "a": "Bialystok et al.: Bilinguale trainieren Inhibitionskontrolle und Flexibilität; späterer Demenzbeginn (kognitive Reserve)\nPaap et al.: Replikationen finden keinen robusten Vorteil, Effekte variieren stark\nfrühes Aufwachsen (vor 5. Lj.) zeigt stärkere Effekte\nMethodik: Korrelation ≠ Kausalität (Status, Herkunft konfundiert)"
+  },
+  {
+   "id": "c7455a8272",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was revidierten Watts et al. (2018) am Marshmallow-Experiment?",
+   "a": "Mischel (1972): 4-Jährige konnten warten, um zwei Marshmallows zu bekommen; Aufschub galt als stabile Selbstkontrolle\nWatts et al. (2018): Effekt verschwand bei Kontrolle des sozioökonomischen Status\nFolgerung: Selbstregulation ist auch Reaktion auf die Verlässlichkeit der Umwelt, nicht nur Persönlichkeit",
+   "exam": true
+  },
+  {
+   "id": "689a6e12af",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche Stufen der Freundschaftsentwicklung beschreibt Selman (1984)?",
+   "a": "Stufe 0 (3–6 J.): momentane Spielgefährten\nStufe 1 (6–8 J.): einseitige Unterstützung („wer tut, was ich will“)\nStufe 2 (8–10 J.): Gut-Wetter-Kooperation, bei Konflikten fragil\nStufe 3 (10–12 J.): enge, wechselseitige Beziehungen mit Vertrauen und Loyalität\nStufe 4 (ab 12 J.): autonom und interdependent"
+  },
+  {
+   "id": "ec962eab20",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was zeigt die Befundlage zu Smartphone-Nutzung und kindlicher Entwicklung?",
+   "a": "Risiken: passiver Bildschirmkonsum korreliert negativ mit Aufmerksamkeit und Schulleistung (Abid et al., 2024); Bildschirm vor dem Schlaf verzögert Melatonin; weniger Face-to-Face → weniger Empathie- und Emotionserkennung\nChancen: aktive Nutzung neutral bis positiv; elterliche Ko-Nutzung puffert ab (Mixed-Method-Analyse, 2024)\nKontext (Status, Inhalt) wichtiger als reine Dauer"
+  },
+  {
+   "id": "1aab54850e",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was untersuchte die Mixed-Method-Analyse zur Smartphone-Nutzung (Qayyum et al., 2024)?",
+   "a": "Wirkung von Smartphone-Nutzung auf Aufmerksamkeit, Schulleistung und Lernengagement bei 4- bis 8-Jährigen\n100 Kinder mit Eltern/Lehrkräften (Lahore); Befragungen, Interviews, Beobachtungen, standardisierte Tests\nErgebnis: signifikant negative Korrelation von Nutzung mit Aufmerksamkeitsspanne und Schulleistung; Vorliebe für Unterhaltung statt Lerninhalte\nEmpfehlung: ausgewogene Nutzung, Bildschirmzeit begrenzen, Offline-Aktivitäten fördern"
+  },
+  {
+   "id": "ef2836a075",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Wie definiert Wustmann (2004) Resilienz, und warum ist sie kein stabiles Persönlichkeitsmerkmal?",
+   "a": "Psychische Widerstandsfähigkeit gegenüber biologischen, psychologischen und psychosozialen Entwicklungsrisiken\ndynamischer, kontextabhängiger, veränderbarer und erlernbarer Anpassungsprozess\nbereichsspezifisch: schulisch resilient, sozial vulnerabel möglich\nVulnerabilität = erhöhte Risikoempfindlichkeit, Resilienz = Schutz trotz Risiko – beide nicht fix",
+   "exam": true
+  },
+  {
+   "id": "06790f8b3a",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Welche Risiko- und Schutzfaktoren unterscheidet das Vulnerabilitäts-Stress-Modell (Zubin & Spring, 1977; Rutter, 1987)?",
+   "a": "Risiko: Kind (genetische Vulnerabilität, schwieriges Temperament), Familie (psychische Erkrankung, Sucht, Gewalt, Vernachlässigung), Umwelt (Armut, Isolation, Diskriminierung)\nSchutz: Kind (positives Temperament, Selbstwirksamkeit, Problemlösen), Familie (mind. eine stabile Bezugsperson, autoritative Erziehung), Umwelt (soziale Unterstützung, Schule als sicherer Ort)\nSchutzfaktoren wirken interaktiv: ein starker kann mehrere Risiken kompensieren (Rutter, 1987)"
+  },
+  {
+   "id": "d92ba3bb80",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Was zeigt die Kauai-Längsschnittstudie (Werner & Smith)?",
+   "a": "698 Kinder auf Hawaii, von Geburt bis 40 J. begleitet (1955–2005)\n1/3 unter Hochrisikobedingungen; davon entwickelte sich 1/3 trotzdem positiv\nkeine „Schicksalskinder“\nSchutzfaktoren: mind. eine verlässliche Bezugsperson (nicht zwingend Elternteil), Temperament und Problemlösefähigkeit, Selbstwirksamkeit und Sinnerleben, soziale Einbettung (Schule, Verein, Kirche)",
+   "exam": true
+  },
+  {
+   "id": "39e1f13b95",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Zusammenhang: Was bringen Kinder aus der Vorschulzeit in die Schule mit?",
+   "a": "Koregulation → Emotionsregulation und Metakognition über Emotionen\nBindungsstil → Exploration, Vertrauen in Autoritäten, Teamfähigkeit\nEmpathiestufen 1–3 → prosoziales Verhalten, Konfliktfähigkeit\nKohlberg 1–2 + Turiel → Weiterentwicklung zu Stufen 3–5\nüberoptimistisches Selbstkonzept → realistischer Vergleich, Misserfolgsangst\nGrundbedürfnisse → intrinsische Motivation, durch Schule oft gefährdet"
+  },
+  {
+   "id": "c2812588af",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Fall: Teamleiterin Sarah kritisiert Jonas vor dem ganzen Team: „Das ist nicht professionell.“ Jonas zieht sich danach zurück und liefert nur noch das Minimum. Analysiere mit Schuld/Scham, Kohlberg/Turiel und induktiver Erziehung.",
+   "a": "Jonas erlebt Scham: bewertet wird die Person, nicht die Handlung → Rückzug statt Wiedergutmachung\nSarah: Stufe 3/4 (Norm- und Rollendenken) ohne Begründung; Jonas’ Rückzug: Stufe-1-Logik (Strafe vermeiden); öffentliche Bloßstellung verletzt eine moralische Norm (Würde), nicht nur Konvention\ninduktiv: Handlung benennen, Folgen erklären, Perspektive einholen („Was können wir tun, damit das nicht nochmal passiert?“) → Internalisierung statt Scham",
+   "exam": true
+  },
+  {
+   "id": "727b46821c",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Fall: Nina (34, HR) arbeitet allein, bittet kaum um Hilfe, verschweigt nach Kritik einen Planungsfehler („sonst denken alle, ich bin nicht gut genug“) und zieht sich bei Konflikten zurück. Ordne ein.",
+   "a": "Bindung: unsicher-vermeidend (Distanz, Autarkie, Rückzug)\nEmotionsregulation: Situationsselektion/Reaktionsunterdrückung statt Reappraisal\nKohlberg 3–4, Verschweigen schamgetrieben; Heckhausen: misserfolgsängstlich (Misserfolg stabil-intern)\nDeci & Ryan: Autonomie und Kompetenz frustriert; Selman 2–3 (Gut-Wetter-Kooperation)\nMaßnahme: Vier-Augen-Gespräch, Handlung statt Person ansprechen, Entscheidungsfreiheit, kalibrierte Erfolge, verlässliche 1:1-Routinen",
+   "exam": true
+  },
+  {
+   "id": "94b3fe31d0",
+   "topic": "VL 4–5 · Kindheit & Schulalter",
+   "q": "Fall: Ein Kind zeigt im Sally-Anne-Test auf die Box, in die Anne die Murmel gelegt hat. Was schließt du daraus, und wie alt ist es vermutlich?",
+   "a": "Kind hat noch kein Verständnis falscher Überzeugungen (keine ToM): eigene Wahrheit = alle Wahrheit (Egozentrismus nach Piaget)\nvermutlich jünger als 4 Jahre\nab ca. 4–5 Jahren zeigen Kinder auf den Korb (Sallys Überzeugung)"
+  },
+  {
+   "id": "a3b3ece909",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was ist Selbstregulation, und welche Ebenen umfasst sie?",
+   "a": "Zielgerichtete Steuerung eigener Gedanken, Emotionen und Handlungen\nkognitiv: Informationsverarbeitung, Strategieauswahl\nmotivational: Selbstwirksamkeit, Attribution\nmetakognitiv: Planung, Monitoring, Reflexion\nLernstrategien: Primärstrategien (kognitiv, metakognitiv) und Stützstrategien (Anstrengung, Lernumgebung, soziale Unterstützung)"
+  },
+  {
+   "id": "94f47ce461",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche drei Phasen unterscheidet das Prozessmodell der Selbstregulation (Schmitz, 2007)?",
+   "a": "Präaktional: Ziel setzen (SMART), Handlung planen, Strategie wählen, Selbstwirksamkeit\naktional: eigentliche Lernhandlung, volitionale Aufrechterhaltung, Self-Monitoring und Kontrolle\npostaktional: Ergebnis einschätzen, IST-SOLL-Vergleich, Ursachen reflektieren, Konsequenzen ableiten\npostaktionale Reflexion fließt in die präaktionale Phase des nächsten Zyklus ein",
+   "exam": true
+  },
+  {
+   "id": "8054c4f6bc",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche drei Schichten unterscheidet Boekaerts (1999), und warum reicht die kognitive allein nicht?",
+   "a": "Kognitiv (innen): Wahl kognitiver Strategien, Primärstrategien Wiederholung, Organisation, Elaboration\nmetakognitiv (Mitte): Überwachung und Regulation des Strategieeinsatzes\nmotivational (außen): Regulation des Selbst, Ziele, volitionale Aspekte, Ressourcen\nohne metakognitive Steuerung und Motivation bleibt die kognitive Schicht wirkungslos",
+   "exam": true
+  },
+  {
+   "id": "90388066d0",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche drei Komponenten der Metakognition unterscheidet Flavell?",
+   "a": "Metakognitives Wissen über Person, Aufgabe und Strategie („Ich lerne besser mit Karteikarten“)\nMonitoring: laufende Selbstbeobachtung („Ich verstehe diesen Abschnitt nicht“)\nKontrolle: Strategieanpassung („Ich lese langsamer nochmal“)\nerst in der Adoleszenz voll möglich (formal-operational); Metakognition ist stärkerer Prädiktor für Schulleistung als IQ (Hattie) und trainierbar",
+   "exam": true
+  },
+  {
+   "id": "cea739a6ac",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was ist die „Illusion of Knowing“?",
+   "a": "Gefühl, etwas verstanden zu haben, obwohl man es nur oberflächlich kennt\nentsteht oft beim bloßen Lesen ohne Selbsttestung\nMonitoring ist falsch kalibriert: Vertrautheit wird mit Verständnis verwechselt"
+  },
+  {
+   "id": "e14f1650bb",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was kennzeichnet das formal-operationale Denken (ab ca. 12 J.)?",
+   "a": "Hypothetisches Denken: Schlussfolgern aus Wenn-dann-Annahmen ohne reale Objekte\nsystematisches Schlussfolgern, Variablenkontrolle\nkomplexe Argumentation, Gegenargumente antizipieren\nadoleszenter Egozentrismus: imaginäres Publikum („alle beobachten mich“) und persönlicher Mythos („ich bin einzigartig, unverwundbar“)",
+   "exam": true
+  },
+  {
+   "id": "cacca942cc",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Warum zeigen Jugendliche mehr Risikoverhalten?",
+   "a": "Limbisches System (Emotion, Belohnung) ist früh reif, präfrontaler Kortex (Impulskontrolle, Planung) erst mit ca. 25 J.\nEmotionen überwältigen rationale Kontrolle\nAnwesenheit von Peers verstärkt Risikoverhalten deutlich, Belohnungssystem reagiert stärker (Chein et al.)"
+  },
+  {
+   "id": "1843a58d61",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was unterscheidet Kohlberg-Stufe 4 von Stufe 5?",
+   "a": "Stufe 4 (Recht und Ordnung): Gesetze gelten absolut, Moral = Regelgehorsam („Das Gesetz ist das Gesetz“) – Beruf: Compliance\nStufe 5 (Sozialvertrag): Gesetze sind Mittel zum Wohl aller, können ungerecht sein; höhere Werte (Leben) können Ungehorsam gebieten – Beruf: Whistleblowing\nviele erreichen Stufe 5 nie: braucht abstraktes Denken und eine Umgebung, die nicht nur Konformität belohnt\nKritik: Gilligan (Care-Ethik)",
+   "exam": true
+  },
+  {
+   "id": "407ef32ba9",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Wie wirkt sich der Zeitpunkt der Pubertät auf Selbstwert und Körperbild aus?",
+   "a": "Frühreife Mädchen: höheres Risiko für schlechtes Körperbild, Essstörungen, Depression, Isolation, Sexualisierung\nfrühreife Jungen: oft Statusgewinn, aber Risiko durch ältere Peers (Delinquenz, Drogen)\nSpätreife: Jungen oft geringerer Status, Mädchen längerer Schutzraum\nAdoleszenz maximal vulnerabel: sichtbare Veränderung, maximaler sozialer Vergleich, Social Media verstärkt, Emotionsregulation noch unreif",
+   "exam": true
+  },
+  {
+   "id": "5b664d5c60",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was versteht Blos unter Individuation?",
+   "a": "Aktive, normale Loslösung von den Eltern – keine Krise und kein Bruch, sondern Umstrukturierung der Bindung („zweite Individuation“)\nBeziehung wandelt sich von Abhängigkeit zu eher gleichrangiger Beziehung; Eltern bleiben sicherer Hafen\n„Je mehr Druck, desto mehr Widerstand“: Autonomiebedürfnis als Motor\nTransfer: Berufseinstieg als zweite Individuation, Mitarbeitende brauchen sicheren Hafen und Freiheit",
+   "exam": true
+  },
+  {
+   "id": "c081ccaec5",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche Autonomieformen und welche Form elterlicher Kontrolle werden unterschieden?",
+   "a": "Verhaltensautonomie (eigene Entscheidungen), emotionale Autonomie (Eltern als fehlbare Menschen sehen), kognitive Autonomie (eigene Werte)\npsychologische Kontrolle (Barber): Schuldgefühle, Liebesentzug, Beschämung – deutlich schädlicher als Verhaltenskontrolle (Regeln setzen)\nSchweigen aus Trotz ist Reaktanz, keine reife Autonomie"
+  },
+  {
+   "id": "52298da5f3",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche Resilienzmodelle werden für die Adoleszenz genannt?",
+   "a": "Fröhlich-Gildhoff & Rönnau-Böse (2009): 6 Resilienzfaktoren – Selbstwahrnehmung, Selbstwirksamkeit, soziale Kompetenz, Stressbewältigung, Problemlösen, Emotionsregulation; erlern- und förderbar\nLuthar & Cicchetti: kontextabhängig, kein Trait; Kritik ignoriert strukturelle Ungleichheit\nBonanno: 4 Verläufe nach Trauma (Resilienz, Erholung, chronische Dysfunktion, verzögerte Reaktion) – Resilienz ist der häufigste\nneurobiologisch: schnellere Cortisol-Normalisierung, PFC, Amygdala-Regulation, Epigenetik (FKBP5)"
+  },
+  {
+   "id": "b098647092",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche acht psychosozialen Stufen beschreibt Erikson?",
+   "a": "I 0–1 J. Urvertrauen vs. Misstrauen (Hoffnung)\nII 1–3 J. Autonomie vs. Scham/Zweifel (Wille)\nIII 3–6 J. Initiative vs. Schuldgefühl (Zweck)\nIV 6–12 J. Fleiß vs. Minderwertigkeit (Kompetenz)\nV 12–20 J. Identität vs. Rollendiffusion (Treue)\nVI 20–40 J. Intimität vs. Isolation (Liebe)\nVII 40–65 J. Generativität vs. Stagnation (Fürsorge)\nVIII 65+ Ich-Integrität vs. Verzweiflung (Weisheit)"
+  },
+  {
+   "id": "d609699471",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was versteht Erikson unter Identität vs. Rollendiffusion, und was ist Fidelity?",
+   "a": "Zentrale Frage der Adoleszenz: „Wer bin ich?“\nMoratorium: Zeit des Ausprobierens und Suchens – notwendig, kein Versagen\nZiel: Ego-Identität (stabile, kohärente Selbstwahrnehmung); bei Scheitern: Rollendiffusion (widersprüchliches Selbstbild)\nTugend Fidelity: Treue zu sich selbst und zu Werten, Fähigkeit, Verpflichtungen einzugehen",
+   "exam": true
+  },
+  {
+   "id": "ed0b01a76b",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche vier Identitätsstatus unterscheidet Marcia?",
+   "a": "Dimensionen Exploration × Commitment\nerarbeitete Identität (achievement): hohe Exploration, hohes Commitment\nübernommene Identität (foreclosure): wenig Exploration, hohes Commitment – fremde Werte (z. B. Eltern) übernommen\nMoratorium: hohe Exploration, kein Commitment – aktive Suche, typisch für Adoleszenz\nDiffusion: weder Exploration noch Commitment – Gefahr der Stagnation",
+   "exam": true
+  },
+  {
+   "id": "044eda2df2",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche Kritik gibt es an Erikson und Marcia?",
+   "a": "Eurozentrisch, entstanden im westlichen Kontext\nIndividualismus vs. Kollektivismus: ist Identitätssuche universal?\nErikson beschrieb v. a. männliche Entwicklung (Gilligan-Kritik)\nMoratorium heute länger: Emerging Adulthood (Arnett)"
+  },
+  {
+   "id": "feee931c2d",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche Entwicklungsaufgaben der Adoleszenz nennt Havighurst?",
+   "a": "Eigenen Körper akzeptieren\nreife Beziehungen zu Gleichaltrigen\nemotionale Unabhängigkeit von den Eltern\nBerufsvorbereitung und ökonomische Unabhängigkeit\nWertesystem/Ethik erwerben\nsoziale Verantwortung\nVorbereitung auf Partnerschaft und Familie\nGeschlechtsrollenidentität"
+  },
+  {
+   "id": "cb11101761",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was unterscheidet Erikson und Havighurst?",
+   "a": "Erikson: psychosoziale Krise und Bewältigung, psychoanalytisch, 8 Stufen über die Lebensspanne, eine Stufe für die Adoleszenz; Stärke: psychologische Tiefe; Kritik: kultureller Bias, abstrakt\nHavighurst: konkrete Aufgaben, soziologisch-empirisch, je Phase mehrere Aufgaben (8 für Adoleszenz); Stärke: alltagsnah; Kritik: historisch/kulturell gebunden"
+  },
+  {
+   "id": "a8fd9aebdb",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Was besagt die Social Identity Theory (Tajfel & Turner)?",
+   "a": "Soziale Kategorisierung: Einteilung in Ingroup („wir“) und Outgroup\nsoziale Identifikation: Gruppenidentität wird Teil des Selbstbildes\nsozialer Vergleich: Aufwertung der Ingroup, Abwertung der Outgroup → positiver Selbstwert (Ingroup-Bias)\nBeispiele: Peer-Slang, Cliquen; im Beruf Unternehmenskultur, Fachjargon"
+  },
+  {
+   "id": "086188b110",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Wie können Algorithmen und Social Media die Identitätsentwicklung beeinflussen?",
+   "a": "Erikson: Social Media als Moratorium zur Exploration – Filterblasen können es verkürzen oder in der Diffusion halten\nMarcia: passive Nutzung begünstigt Diffusion, dominante Eltern-/Peer-Inhalte Foreclosure, aktive Gestaltung ermöglicht Moratorium\nHavighurst: digitale Souveränität als neue Entwicklungsaufgabe\nAlgorithm Awareness als Schlüsselkompetenz"
+  },
+  {
+   "id": "7732ace59b",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Welche vier psychologischen Grundbedürfnisse („The ABCs in Me“ nach Kip Williams) sind in der Adoleszenz besonders ausgeprägt?",
+   "a": "Acceptance (Akzeptanz): angenommen werden, wie man ist\nBelonging (Zugehörigkeit): Teil einer Gruppe sein – Akzeptanz und Zugehörigkeit überlagern in der Jugend oft andere Bedürfnisse\nControl (Kontrolle): Selbstwirksamkeit, Handlungsfähigkeit, Einfluss aufs eigene Leben als Gegenpol zur Hilflosigkeit\nMeaningful Existence: Lebenssinn, Bedeutung, Verankerung (verknüpft mit Identitätssuche nach Erikson)",
+   "exam": true
+  },
+  {
+   "id": "acd6b56602",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Zusammenhang: Warum kann ein Mangel an echten zwischenmenschlichen Bindungen im Jugendalter psychische Krisen begünstigen?",
+   "a": "Menschen sind biologisch/evolutionär auf Verbundenheit ausgelegt („hard-wired to connect“)\nfehlen tiefgehende Beziehungen (soziale Isolation, übermäßige Ich-Bezogenheit, ausschließliches „Andocken“ an Smartphone/Social Media), werden die Grundbedürfnisse (Akzeptanz, Zugehörigkeit) nicht erfüllt\nFolge: mehr Einsamkeit, Negativität, Depression und Suizidgedanken",
+   "exam": true
+  },
+  {
+   "id": "214974b853",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Zusammenhang: Wie hängen formal-operationales Denken, Metakognition und Selbstregulation im Jugendalter zusammen?",
+   "a": "Formal-operationales Denken erlaubt abstraktes Denken über das eigene Denken → Metakognition (Flavell) wird voll möglich\nMetakognition ist Basis für präaktionale Planung und aktionales Monitoring (Schmitz)\nFlavell beschreibt, WAS reguliert wird, Schmitz, WANN"
+  },
+  {
+   "id": "d9051a214c",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Fall: Jonas (22) schiebt eine Seminararbeit auf, schreibt dann ohne Gliederung drauflos, merkt Abweichungen, macht aber weiter und liest das Feedback nicht. Diagnose nach Schmitz und Boekaerts?",
+   "a": "Schmitz: präaktional kein Ziel/Plan; aktional kein Self-Monitoring trotz bemerkter Abweichung; postaktional keine Reflexion, Feedback ignoriert → Zyklus wiederholt sich\nBoekaerts: metakognitive Schicht fehlt, motivationale schwach (Frustration), kognitive ohne Steuerung wirkungslos\nMaßnahmen: SMART-Ziel und Gliederung, Zwischenchecks, Feedback lesen und Learnings notieren",
+   "exam": true
+  },
+  {
+   "id": "0e2a86ea50",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Fall: Lara (24) ist frisch im Consulting, kopiert erfahrene Kolleg:innen, fragt sich, ob der Job zu ihr passt; Schreiben und Ehrenamt fühlen sich echter an. Ihr Umfeld sagt: „Stell dich nicht so an.“ Welcher Marcia-Status, und was rätst du?",
+   "a": "Moratorium: aktive Suche, noch kein Commitment (alternativ Diffusion, falls sie die Suche aufgibt)\nErikson: Moratorium aushalten, es ist notwendig; Tugend Fidelity – Treue zu sich selbst\nUmfeld übt Konformitätsdruck aus → Gefahr der Foreclosure\nHR: Onboarding mit Identitätsgespräch, Mentoring als sicherer Hafen",
+   "exam": true
+  },
+  {
+   "id": "091620a2ec",
+   "topic": "Block 4 · Jugendalter & Identität",
+   "q": "Fall: Laras (17) Eltern verbieten die Interrail-Reise und sagen: „Wenn du fährst, enttäuschst du uns maßlos nach allem, was wir für dich getan haben.“ Lara bleibt, schweigt aber wütend. Analysiere.",
+   "a": "Verbot selbst = Verhaltenskontrolle (legitim); die emotionale Drohung = psychologische Kontrolle (Barber): Schuldinduktion, impliziter Liebesentzug\nSchweigen ist Reaktanz, keine reife emotionale Autonomie\nLösung im Sinne der Individuation: gemeinsamer Plan (Route, Check-ins), Eltern benennen Sorgen konkret, schrittweiser Vertrauensaufbau"
   }
  ],
- "pruefung": "unbekannt",
- "format": "Prüfungsform noch nicht bekannt",
- "markierung": "kern",
- "quelle": "Noch keine Folien · Lektüre aus Ilias: Zhang et al. (2025), Scoping Review (hochgeladen 25.09.)"
+ "dozent": "Liza Fietz, M.Sc.",
+ "pruefung": "Klausur",
+ "format": "Klausur · 90 Min · freiwilliger Kurzvortrag mit Verbindung zur Klausur (8-Punkte-Frage)",
+ "markierung": "belegt",
+ "quelle": "Reflexionsfragen zur Klausurvorbereitung (Folien Block 2–4) · „Mögliche Klausurfragen“ der Dozentin (Ilias, 04.12.)"
 }

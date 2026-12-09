@@ -190,7 +190,7 @@
    "semester": 3,
    "fach": "Einführung in die Klinische Psychologie und Psychotherapie",
    "kurz": "Klinisch",
-   "count": 136,
+   "count": 305,
    "dozent": "Julianna Gehrig, M. Sc. (VL 1–3, 13) · Cosima Zanker, M. Sc. (VL 4–12)",
    "pruefung": "Klausur",
    "format": "Klausur · 90 Min · 90 Punkte (30 Gehrig, 60 Zanker): ⅓ offene Fragen, ⅓ Multiple Choice, ⅓ Fallvignette",
@@ -201,7 +201,14 @@
     "VL 2 · Verhaltensanalyse, Gesundheitsversorgung & Rahmenbedingungen",
     "VL 3 · Rahmenmodelle & Klassifikationssysteme",
     "VL 4 · Abhängigkeiten & Süchte (psychotrope Substanzen)",
-    "VL 5 · Schizophrenie & andere psychotische Störungen"
+    "VL 5 · Schizophrenie & andere psychotische Störungen",
+    "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+    "VL 7 · Angststörungen",
+    "VL 8 · Zwangsstörungen",
+    "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+    "VL 10 · Somatoforme Störungen",
+    "VL 11 · Essstörungen",
+    "VL 12 · Persönlichkeitsstörungen"
    ],
    "file": "cards/s3-einfuhrung-in-die-klinische-psychologie-und-psychotherapie.json",
    "exam": true
@@ -211,23 +218,29 @@
    "semester": 3,
    "fach": "Entwicklungspsychologie",
    "kurz": "Entwicklung",
-   "count": 19,
-   "pruefung": "unbekannt",
-   "format": "Prüfungsform noch nicht bekannt",
-   "markierung": "kern",
-   "quelle": "Noch keine Folien · Lektüre aus Ilias: Zhang et al. (2025), Scoping Review (hochgeladen 25.09.)",
+   "count": 123,
+   "dozent": "Liza Fietz, M.Sc.",
+   "pruefung": "Klausur",
+   "format": "Klausur · 90 Min · freiwilliger Kurzvortrag mit Verbindung zur Klausur (8-Punkte-Frage)",
+   "markierung": "belegt",
+   "quelle": "Reflexionsfragen zur Klausurvorbereitung (Folien Block 2–4) · „Mögliche Klausurfragen“ der Dozentin (Ilias, 04.12.)",
    "topics": [
-    "Lektüre · Zhang et al. (2025): Early Relational Health & Gehirnentwicklung"
+    "Lektüre · Zhang et al. (2025): Early Relational Health & Gehirnentwicklung",
+    "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+    "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+    "Lektüre · Zournatzidis et al. (2026): Greek Metera Study",
+    "VL 4–5 · Kindheit & Schulalter",
+    "Block 4 · Jugendalter & Identität"
    ],
    "file": "cards/s3-entwicklungspsychologie.json",
-   "exam": false
+   "exam": true
   },
   {
    "id": "s3-grundlagen-der-testtheorie-und-psychologischen-diagnostik",
    "semester": 3,
    "fach": "Grundlagen der Testtheorie und psychologischen Diagnostik",
    "kurz": "Testtheorie",
-   "count": 73,
+   "count": 120,
    "dozent": "Prof. Dr. Bianca Ksienzyk-Kreuziger",
    "pruefung": "Klausur",
    "format": "Klausur · 120 Punkte · Wissens-, Anwendungs- und Analysefragen · 10 Punkte über Skalen-Präsentation anrechenbar",
@@ -238,7 +251,12 @@
     "VL 2 · Modellannahmen, diagnostischer Prozess & Verfahrensarten",
     "VL 3 · Gütekriterien I: Klassische Testtheorie, Objektivität, Reliabilität, Validität",
     "VL 4 · Gütekriterien in der Anwendung: PERMA-Profiler",
-    "VL 5 · Testkonstruktion im Überblick"
+    "VL 5 · Testkonstruktion im Überblick",
+    "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+    "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+    "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+    "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+    "VL 11 · LPP, Typentest & Bewertung von Verfahren"
    ],
    "file": "cards/s3-grundlagen-der-testtheorie-und-psychologischen-diagnostik.json",
    "exam": true
@@ -248,7 +266,7 @@
    "semester": 3,
    "fach": "Persönlichkeits- und Differentielle Psychologie",
    "kurz": "PDP",
-   "count": 86,
+   "count": 206,
    "dozent": "Florian Ragalmuto, M.Sc.",
    "pruefung": "Klausur",
    "format": "Klausur · 120 Min · Wissens-, Anwendungs- und Analysefragen · 12 Punkte über Forschungsinput anrechenbar",
@@ -259,7 +277,13 @@
     "VL 2 · Psychodynamisches & behavioristisches Paradigma",
     "VL 3 · Eigenschaftsparadigma",
     "VL 4 · Informationsverarbeitung & dynamisch-interaktionistisches Paradigma",
-    "VL 5 · Neurowissenschaftliches, molekulargenetisches & evolutionspsychologisches Paradigma"
+    "VL 5 · Neurowissenschaftliches, molekulargenetisches & evolutionspsychologisches Paradigma",
+    "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+    "VL 8 · Intelligenz & Kreativität",
+    "VL 9 · Geschlechtsunterschiede",
+    "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+    "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+    "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum"
    ],
    "file": "cards/s3-personlichkeits-und-differentielle-psychologie.json",
    "exam": true

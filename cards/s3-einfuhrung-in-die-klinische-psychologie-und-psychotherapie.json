@@ -908,6 +908,1138 @@
    "q": "Fall: Erarbeite ein kurzes Soziotherapieprogramm für Herrn H. (bipolar, drohender Wohnungsverlust, misstrauisch, schwankende Adhärenz).",
    "a": "Beziehung: gemeinsame Termine mit Facharzt und Soziotherapeut, Betreuungsplan erstellen\nExistenz sichern: gesetzliche Betreuung beantragen, Vermieter und Amtsgericht kontaktieren, Schulden klären\nAdhärenz: hartnäckiger Kontakt bei Abtauchen, Motivation zur Psychoedukationsgruppe, Medikation mit dem Facharzt optimieren\nKrisenplan: Frühwarnzeichen und Auslöser (z. B. Manie, Schulden) früh erkennen und gegensteuern\nTagesstruktur und Kontakte: soziale Kontakte beleben, Minijob/Tagesstätte\nHilfenetzwerk aufbauen, Betreuung schrittweise ausschleichen.",
    "exam": true
+  },
+  {
+   "id": "c8a154edaf",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Welche zwei Kategorien affektiver Störungen unterscheidet die ICD-10, und welche Formen gehören dazu?",
+   "a": "Depressive (unipolare) Störungen: depressive Episode (F32), rezidivierende depressive Störung (F33), Dysthymia (F34.1)\nbipolare Störungen: manische Episode (F30), bipolare affektive Störung (F31), Zyklothymia (F34.0)\nzur korrekten Einordnung ist eine Verlaufsbeurteilung unbedingt notwendig",
+   "exam": true
+  },
+  {
+   "id": "a8efa0d7de",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "In welchen vier Bereichen zeigen sich Symptome einer Depression (Berking & Radkovsky, 2012)?",
+   "a": "Affektiv: Traurigkeit, Interessen- und Freudlosigkeit, innere Leere, Reizbarkeit\nkognitiv: negative Gedanken über sich und die Zukunft, Grübeln, Hoffnungslosigkeit, Konzentrationsprobleme, Gedanken an den Tod\nmotivational-behavioral: Antriebslosigkeit, sozialer Rückzug, Verlangsamung oder Agitiertheit, Suizidhandlungen\nsomatisch-viszeral: Schlafstörungen, Energieverlust, Appetit-/Gewichtsveränderung, Libidoverlust, Tagesschwankungen"
+  },
+  {
+   "id": "c97cf5750e",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Welche Kern- und Zusatzsymptome hat die depressive Episode nach ICD-10 (F32)?",
+   "a": "Dauer mind. 2 Wochen, keine (hypo)manischen Episoden in der Anamnese, keine Substanz/organische Ursache\nB (mind. 2): depressive Stimmung, Interessen-/Freudeverlust, verminderter Antrieb oder gesteigerte Ermüdbarkeit\nC (Zusatz): Verlust von Selbstwert, unbegründete Schuldgefühle, Gedanken an Tod/Suizid, verminderte Konzentration/Unentschlossenheit, psychomotorische Agitiertheit oder Hemmung, Schlafstörung, Appetit- und Gewichtsveränderung",
+   "exam": true
+  },
+  {
+   "id": "0bdd462ce3",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was ist das somatische Syndrom bei der depressiven Episode?",
+   "a": "Mind. 4 von: deutlicher Interessen-/Freudeverlust, mangelnde emotionale Reagibilität, Früherwachen (≥ 2 Std. vor gewohnter Zeit), Morgentief, objektive psychomotorische Hemmung/Agitiertheit, deutlicher Appetitverlust, Gewichtsverlust (≥ 5 % im letzten Monat), deutlicher Libidoverlust\nmit erhöhtem Suizidrisiko assoziiert"
+  },
+  {
+   "id": "1024df8a51",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was ist eine Dysthymia (F34.1)?",
+   "a": "Anhaltende affektive Störung: konstante oder wiederkehrende Depression über mind. 2 Jahre\nPhasen normaler Stimmung selten länger als einige Wochen, keine Hypomanien\nEpisoden kaum so schwer, dass sie die Kriterien einer (rezidivierenden leichten) depressiven Störung erfüllen\nin einigen Phasen mind. 3 Symptome (z. B. Antriebsmangel, Schlafstörung, Rückzug, Pessimismus, Hoffnungslosigkeit)",
+   "exam": true
+  },
+  {
+   "id": "fc0c8c9a7e",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was kennzeichnet eine manische Episode nach ICD-10 (F30.1)?",
+   "a": "Stimmung vorwiegend gehoben, expansiv oder gereizt, deutlich abnorm, mind. 1 Woche\nmind. 3 Symptome (4, wenn nur gereizt) mit schwerer Störung der Lebensführung: Aktivität/Ruhelosigkeit, Gesprächigkeit, Ideenflucht/Gedankenrasen, Verlust sozialer Hemmungen, vermindertes Schlafbedürfnis, Größenideen, Ablenkbarkeit, tollkühnes Verhalten, gesteigerte Libido\nkeine Halluzinationen/Wahn, keine Substanz-/organische Ursache",
+   "exam": true
+  },
+  {
+   "id": "4adfc75add",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Wie unterscheidet sich die hypomanische (F30.0) von der manischen Episode?",
+   "a": "Hypomanie: abnorm gehobene oder gereizte Stimmung an 4 aufeinanderfolgenden Tagen (Manie: mind. 1 Woche)\nmind. 3 Merkmale, die die Lebensführung beeinträchtigen (Manie: schwere Störung der Lebensführung)\ntypisch u. a. übertriebene Geldausgaben, gesteigerte Geselligkeit\nkeine psychotischen Symptome",
+   "exam": true
+  },
+  {
+   "id": "f09b020d67",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was ist eine Zyklothymia (F34.0)?",
+   "a": "Anhaltende affektive Störung: Stimmungsinstabilität mit mehreren Perioden von Depression und Hypomanie über mind. 2 Jahre\nin dieser Zeit keine mittelgradige/schwere depressive oder manische Schwankung\nin depressiven Phasen mind. 3 depressive, in gehobenen Phasen mind. 3 hypomane Symptome",
+   "exam": true
+  },
+  {
+   "id": "ca3d6b97a5",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was ist mit „anhaltenden affektiven Störungen“ gemeint?",
+   "a": "Chronische, mind. 2 Jahre andauernde Stimmungsstörungen unterhalb der Schwelle einer vollen Episode\nDysthymia (anhaltend depressiv) und Zyklothymia (Wechsel leicht depressiver und hypomaner Phasen)",
+   "exam": true
+  },
+  {
+   "id": "bc44f57177",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Wie verbreitet sind unipolare Depressionen?",
+   "a": "Zu den häufigsten psychischen Erkrankungen\nBundesgesundheitssurvey (Jacobi et al., 2004): 12-Monats-Prävalenz 11 %, Lebenszeitprävalenz 17 % (18–65 J.)\nLebenszeit Frauen ca. 25 %, Männer ca. 12 %\nKomorbidität mit Angst-, Substanz-, somatoformen Störungen und körperlichen Erkrankungen\nSuizidrate 10–15 % (Bevölkerung ca. 0,01 %)",
+   "exam": true
+  },
+  {
+   "id": "4530dbc5a4",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Wie verläuft eine Depression typischerweise (Berking & Radkovsky, 2012)?",
+   "a": "Episode zwischen 2 Wochen und mehreren Jahren, im Mittel 5 Monate\nErkrankungsalter häufig 25–35 J.\nAuslöser: Verluste, chronischer Stress, interpersonale Konflikte/Isolation, Schichtdienst\nviele Episoden klingen auch unbehandelt ab, nach Remission oft weitere Episoden\nZykluslänge im Mittel 4–5 Jahre, verkürzt sich mit Alter und Rezidivzahl\n20–30 % chronischer Verlauf",
+   "exam": true
+  },
+  {
+   "id": "fecd569584",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Welche epidemiologischen Befunde gibt es zu bipolaren Störungen (Hannig & Kowalsky, 2012)?",
+   "a": "Lebenszeitprävalenz ca. 1 % (breiter gefasst 4,4–6,5 %)\nkeine Geschlechtsunterschiede\nmind. 50 % komorbide psychische Störung (v. a. Substanz, Angst, Persönlichkeitsstörungen), häufig somatische Komorbidität\nSuizidrate 4–5 %, Suizidversuche BP-I 36 %, BP-II 32 %",
+   "exam": true
+  },
+  {
+   "id": "71e55fd7a5",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Wie verläuft eine bipolare Störung typischerweise?",
+   "a": "Beginn meist im frühen Erwachsenenalter, erste Klinikaufnahme im Schnitt Ende 20\nbis zur Diagnose oft mehrere Jahre mit Fehldiagnosen (unipolare Depression, Schizophrenie, Borderline)\nbei 50 % zuerst depressive Episode, erste Manie meist innerhalb von 5 Jahren\n90 % erneute Phase innerhalb von 5 Jahren\nHälfte remittiert unvollständig, ca. 1/3 langfristig vollständig, ca. 20 % chronisch",
+   "exam": true
+  },
+  {
+   "id": "0e4018bbc6",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Welche biologischen Modelle der Depression nennt die Vorlesung?",
+   "a": "Genetik: Konkordanz eineiige Zwillinge 50 %, zweieiige 15–20 %, polygen\nMonoaminmangelhypothese: Mangel an Noradrenalin, Serotonin, Dopamin im synaptischen Spalt (Befundlage uneindeutig)\nHHN-Achsen-Dysregulation: bei 2/3 erhöhtes Cortisol, das die präfrontale/hippocampale Hemmung der Amygdala beeinträchtigen könnte\nNeuroplastizitätshypothese: gestörte Anpassungsfähigkeit des Gehirns",
+   "exam": true
+  },
+  {
+   "id": "34b3382e88",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was besagt das Verstärker-Verlust-Modell von Lewinsohn?",
+   "a": "Niedrige Rate positiver Verstärker führt zu depressiver Symptomatik\nPassivität und Rückzug reduzieren die Rate positiver (sozialer) Verstärker weiter\ndepressives Verhalten bringt kurzfristig Aufmerksamkeit, langfristig aber Verlust sozialer Verstärker, weil die Person gemieden wird",
+   "exam": true
+  },
+  {
+   "id": "67736778bc",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was besagt die Theorie der erlernten Hilflosigkeit?",
+   "a": "Hunde nach unkontrollierbaren Schocks zeigten depressionsähnliches Verhalten (Passivität, Lernbeeinträchtigung, Appetitverlust)\nDepression als erlernte Hilflosigkeit infolge von als unkontrollierbar bewerteten Ereignissen\nWeiterentwicklung: Attribution von Misserfolgen auf internale, globale und stabile Ursachen",
+   "exam": true
+  },
+  {
+   "id": "a5c37434e7",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Was besagt das kognitive Modell nach Beck?",
+   "a": "Dysfunktionale kognitive Schemata führen zu negativen automatischen Gedanken und verzerrter Wahrnehmung\nkognitive Triade: negative Sicht auf sich selbst, die Umwelt und die Zukunft\nSchemata entstehen durch belastende Kindheitserfahrungen (z. B. Lieblosigkeit, Dauerkritik) und werden in aktuellen Situationen aktiviert\nFolge: Denkfehler wie Katastrophisieren, Schwarz-Weiß-Denken, Übergeneralisieren",
+   "exam": true
+  },
+  {
+   "id": "4c45daf6c3",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Welche Behandlung empfiehlt die S3-Leitlinie je nach Schweregrad (DGPPN et al., 2017)?",
+   "a": "Leicht: aktiv-abwartende Begleitung mit regelmäßiger Überprüfung und niederschwelligen Interventionen (14 Tage)\nmittelgradig: Psychotherapie ODER Pharmakotherapie\nschwer: Psychotherapie UND Pharmakotherapie\ndrei Phasen: Akuttherapie, Erhaltungsphase, Langzeit-/Rezidivprophylaxe",
+   "exam": true
+  },
+  {
+   "id": "c4bd77eaa3",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Welche weiteren somatischen Behandlungen der Depression gibt es?",
+   "a": "Lichttherapie: z. B. bei saisonalem Muster (Winterdepression)\nSchlafentzug (Wachtherapie): deutliche kurzfristige Besserung, nicht allein empfehlenswert\nElektrokrampftherapie: v. a. schwere, therapieresistente Depression (kein Ansprechen auf zwei Medikamente)"
+  },
+  {
+   "id": "ffeaf64921",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "In welchen Phasen läuft eine KVT der Depression ab (Beesdo-Baum & Wittchen, 2020)?",
+   "a": "1 Diagnostik und Beziehungsaufbau\n2 Vermittlung des therapeutischen Modells (Psychoedukation, SORKC)\n3 Aktivitätsaufbau/Verhaltensaktivierung (Tagesstruktur, angenehme Aktivitäten, Verstärker)\n4 Kompetenzaufbau (sozial, Problemlösen)\n5 Kognitionsveränderung (kognitive Umstrukturierung)\n6 Stabilisierung und Rückfallprophylaxe (Krisen erkennen, Notfallplan)",
+   "exam": true
+  },
+  {
+   "id": "1b68fe882b",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Wie unterscheidet sich die Behandlung bipolarer Störungen von der der Depression?",
+   "a": "Akut manisch: Antikonvulsiva, atypische Neuroleptika (z. B. Olanzapin, Risperidon) oder Lithium, ggf. Benzodiazepine\nbipolare Depression darf NICHT ohne Weiteres wie unipolare behandelt werden (SSRIs mit geringerem Risiko)\nProphylaxe: Stimmungsstabilisierer (Lithium, Valproat, Carbamazepin)\nPsychotherapie: Psychoedukation (Compliance), Akzeptanz, Frühwarnsystem, regelmäßiger Lebensstil (Schlaf, Ernährung), Angehörige einbeziehen",
+   "exam": true
+  },
+  {
+   "id": "f01ea6f489",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Zusammenhang: Welche Behandlungsansätze lassen sich aus den ätiologischen Modellen der Depression ableiten?",
+   "a": "Verstärker-Verlust (Lewinsohn) → Aktivitätsaufbau, angenehme Aktivitäten, soziale Kompetenz\nerlernte Hilflosigkeit/Attribution → Kontrollerleben stärken, Attributionen bearbeiten\nBeck → kognitive Umstrukturierung negativer automatischer Gedanken\nbiologische Modelle → Pharmakotherapie, somatische Verfahren"
+  },
+  {
+   "id": "aa4763732c",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Fall: Eine Patientin berichtet, sie fühle sich in solchen Phasen frei, gehe auf Leute zu und brauche schließlich gar keinen Schlaf mehr; dann halte sie sich für „Harry Potter“ und wolle nachts mit den Kindern das Gleis nach Hogwarts suchen. Manie oder Hypomanie?",
+   "a": "Symptome: gehobene Stimmung, Enthemmung/Geselligkeit, Aktivitätssteigerung, kein Schlafbedürfnis, Größenwahn mit psychotischen Inhalten\nmanische Episode (mit psychotischen Symptomen), keine Hypomanie\nBegründung: schwere Störung der Lebensführung (Gefährdung der Kinder, Klinikeinweisung) und Wahn – bei Hypomanie fehlen psychotische Symptome",
+   "exam": true
+  },
+  {
+   "id": "7b12132dce",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Fall: Herr M. (25) wird seit einigen Tagen bis einer Woche „zum selbstbezogenen Kotzbrocken“: ständig auf dem Sprung, flirtet, macht Witze auf Kosten anderer, arbeitet bis spät. Er hatte schon zwei- bis dreimal eine Depression. Einordnung?",
+   "a": "Symptome: gereizte/gehobene Stimmung, gesteigerte Aktivität und Geselligkeit, übermäßige Vertraulichkeit, Enthemmung\nhypomanische Episode: einige Tage, Lebensführung beeinträchtigt, aber nicht schwer gestört, keine psychotischen Symptome\nmit früheren depressiven Episoden spricht das Muster für eine bipolare Störung (Bipolar II)",
+   "exam": true
+  },
+  {
+   "id": "8e5cbedc7e",
+   "topic": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+   "q": "Fall: Frau S. (32, alleinerziehend) fühlt sich seit sechs Monaten traurig, denkt „Ich bin eine schlechte Mutter“, hat Interessen verloren, zieht sich zurück, schläft schlecht und hat 5 kg abgenommen. Erstelle ein SORKC-Modell und nenne Ansatzpunkte.",
+   "a": "S: Krankheitsausfall der Tochter, Überstunden\nO: Erschöpfung, negative Schemata\nR: Traurigkeit, Gedanken „Ich schaffe das nicht“, Rückzug, Schlaf-/Appetitstörung\nK: regelmäßig bei Belastung\nC: kurzfristig Entlastung durch Rückzug, langfristig Verlust von Verstärkern und Hilflosigkeit\nAnsatz: Verhaltensaktivierung, kognitive Umstrukturierung, Problemlösen/soziale Unterstützung"
+  },
+  {
+   "id": "2f0fb4faeb",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Welche Angststörungen unterscheidet die ICD-10 in F40 und F41?",
+   "a": "F40 phobische Störungen (an Objekte/Situationen gebunden): Agoraphobie ohne (F40.00) / mit Panikstörung (F40.01), soziale Phobie (F40.1), spezifische Phobie (F40.2)\nF41 andere Angststörungen (nicht situationsgebunden): Panikstörung (F41.0), generalisierte Angststörung (F41.1), Angst und depressive Störung gemischt (F41.2)",
+   "exam": true
+  },
+  {
+   "id": "27adfe03d5",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wann wird Angst pathologisch – was haben alle Angststörungen gemeinsam (Maercker, 2011)?",
+   "a": "Unangemessene Angstreaktion, die wiederholt auftritt\nAngstreaktion ist entkoppelt von realen Gefährdungen\nauf die Angst folgen dysfunktionale Bewältigungsstrategien (z. B. Vermeidung)\nUnterschiede: Inhalt der Furcht sowie zeitliche Dynamik und Bewältigungsstrategien",
+   "exam": true
+  },
+  {
+   "id": "dba3c105df",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Was kennzeichnet die Panikstörung nach ICD-10 (F41.0)?",
+   "a": "Wiederholte Panikattacken, nicht auf bestimmte Situationen/Objekte bezogen, spontan\nAttacke: einzelne Episode intensiver Angst, abrupter Beginn, Maximum innerhalb weniger Minuten, dauert mind. einige Minuten\nmind. 4 Symptome, davon 1 vegetatives (Herzklopfen, Schwitzen, Zittern, Mundtrockenheit)\nweitere: Atemnot, Beklemmung, Thoraxschmerz, Übelkeit, Schwindel, Derealisation/Depersonalisation, Angst vor Kontrollverlust oder zu sterben, Hitze/Kälte, Kribbeln\nkeine körperliche/andere psychische Ursache",
+   "exam": true
+  },
+  {
+   "id": "05cfe2ec39",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Was kennzeichnet die generalisierte Angststörung nach ICD-10 (F41.1)?",
+   "a": "Mind. 6 Monate vorherrschende Anspannung, Besorgnis und Befürchtungen bezüglich alltäglicher Ereignisse\nmind. 4 Angstsymptome (wie Kriterium B der Panikstörung)\nnicht Panikstörung, Phobie, Zwang oder Hypochondrie\nnicht organisch (z. B. Hyperthyreose) oder substanzbedingt",
+   "exam": true
+  },
+  {
+   "id": "fb4fd947d5",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Was kennzeichnet die spezifische Phobie nach ICD-10 (F40.2)?",
+   "a": "Deutliche Furcht vor oder Vermeidung von bestimmten Objekten/Situationen (außer Agoraphobie und sozialer Phobie)\nAngstsymptome in den gefürchteten Situationen\ndeutliche emotionale Belastung; Einsicht, dass Angst übertrieben und unvernünftig ist\nSymptome auf die gefürchtete Situation bzw. Gedanken daran beschränkt",
+   "exam": true
+  },
+  {
+   "id": "fc74c45834",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Was kennzeichnet die soziale Phobie nach ICD-10 (F40.1)?",
+   "a": "Deutliche Furcht, im Zentrum der Aufmerksamkeit zu stehen oder sich peinlich zu verhalten, bzw. Vermeidung solcher Situationen (Essen/Sprechen in der Öffentlichkeit, Gruppen, Partys)\nmind. 2 Angstsymptome plus mind. 1 von: Erröten oder Zittern, Angst zu erbrechen, Miktions-/Defäkationsdrang\nBelastung und Einsicht in Übertriebenheit\nbeschränkt auf die gefürchteten Situationen",
+   "exam": true
+  },
+  {
+   "id": "0094d0b27c",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Was kennzeichnet die Agoraphobie nach ICD-10 (F40.0)?",
+   "a": "Deutliche Angst vor oder Vermeidung von mind. 2 Situationen: Menschenmengen, öffentliche Plätze, allein reisen, Reisen weit weg von Zuhause\nmind. 2 Angstsymptome in diesen Situationen\nBelastung und Einsicht\nKodierung ohne (F40.00) oder mit Panikstörung (F40.01)",
+   "exam": true
+  },
+  {
+   "id": "e7a562b339",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie grenzt man die Angststörungen differenzialdiagnostisch voneinander ab?",
+   "a": "Panikstörung: Attacken spontan, nicht situationsgebunden\nAgoraphobie: Angst an Orte gebunden, an denen Flucht/Hilfe schwierig ist\nsoziale Phobie: Angst vor Bewertung/Peinlichkeit\nspezifische Phobie: eng umschriebenes Objekt/Situation\nGAS: frei flottierende, anhaltende Sorgen über Alltägliches (mind. 6 Monate)",
+   "exam": true
+  },
+  {
+   "id": "f854ef1335",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur spezifischen Phobie (Kowalsky & Berking, 2012)?",
+   "a": "12-Monats-Prävalenz 7,6 % (Männer 4,5 %, Frauen 10,8 %), Lebenszeit bis 15 %\nFrauen etwa doppelt so häufig\nnur 12–30 % suchen Behandlung, meist wegen Komorbidität\nBeginn meist in Kindheit oder frühem Erwachsenenalter",
+   "exam": true
+  },
+  {
+   "id": "a3c2acc8f7",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur sozialen Phobie (Rusch et al., 2012)?",
+   "a": "12-Monats-Prävalenz ca. 2–8 %, Lebenszeit 7–12 %\nMänner und Frauen gleich häufig\nBeginn meist im Jugendalter (10.–16. Lj.)\nbei 50–80 % Komorbidität (Depression, Sucht)\nTherapiebeginn im Schnitt mit 30 J.",
+   "exam": true
+  },
+  {
+   "id": "ae6c421aab",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zu Panikstörung und Agoraphobie (Hannig & Filipek, 2012)?",
+   "a": "Lebenszeit: 20 % mind. eine Panikattacke, Panikstörung 3–5 % (davon 35–65 % mit Agoraphobie), Agoraphobie ohne Panik 1–22 %\nFrauen:Männer 2:1 (Panik), 3:1 (Agoraphobie)\nBeginn spätes Jugend-/frühes Erwachsenenalter, Männer zweiter Gipfel nach 40\nchronisch, Spontanremission sehr selten\nKomorbidität > 70 %",
+   "exam": true
+  },
+  {
+   "id": "ba40b8edc5",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur generalisierten Angststörung (Filipek et al., 2012)?",
+   "a": "Lebenszeitprävalenz 5–6,5 %, 12-Monats 2–4 %\nFrauen:Männer 2:1\nBeginn gehäuft zwischen 35. und 45. Lj.\nLebenszeitkomorbidität 91 % (affektive, andere Angst-, somatoforme Störungen)\nchronischer Verlauf mit wenigen beschwerdefreien Phasen",
+   "exam": true
+  },
+  {
+   "id": "8732fec3fa",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie kann eine spezifische Phobie entstehen?",
+   "a": "Zwei-Faktoren-Theorie (Mowrer, 1939): klassische Konditionierung (Angsterwerb) + operante Konditionierung durch Angstabnahme bei Vermeidung (Aufrechterhaltung); empirisch unzureichend, aber gut für Psychoedukation\nPreparedness (Seligman, 1971): evolvierte Bereitschaft, Ängste vor entwicklungsgeschichtlich gefährlichen Reizen (Schlangen, Höhen) zu bilden\nThree-Pathway-Modell (Rachman, 1977): Konditionierung, Modelllernen, Instruktionslernen; Erweiterung (Poulton & Menzies, 2002): mangelnde Bewältigungserfahrung",
+   "exam": true
+  },
+  {
+   "id": "e82ee3be71",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie entsteht und erhält sich eine soziale Phobie (Rusch et al., 2012; Clark & Wells, 1995)?",
+   "a": "Hintergrund: Affiliationsmotiv; problematische soziale Erfahrungen in Kindheit/Jugend → dysfunktionale Einstellungen\nClark & Wells: Aktivierung von Grundannahmen vor der Situation → Bewertung als gefährlich → körperliche Angstsymptome\ndysfunktionale Selbstaufmerksamkeit und Sicherheitsverhalten halten die Störung aufrecht",
+   "exam": true
+  },
+  {
+   "id": "5fd4ccb1cc",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie entstehen Panikstörung und Agoraphobie (Hannig & Filipek, 2012)?",
+   "a": "Genetik: geschätzt 67 % (Zwillingsstudien)\nStörungen serotonerger, noradrenerger, GABAerger Systeme; Überaktivität von Amygdala und Hippocampus\nTeufelskreis der Angst: Aufschaukeln von Körperempfindung, Kognition (katastrophierende Fehlinterpretation), Angst\nerhöhte Angstsensitivität, Konditionierung an interne/externe Reize\nVermeidungs- und Sicherheitsverhalten halten aufrecht",
+   "exam": true
+  },
+  {
+   "id": "0401b03ad0",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie entsteht eine generalisierte Angststörung (Filipek et al., 2012)?",
+   "a": "Genetischer Anteil ca. 30 %\neingeschränkte Herzratenvariabilität (Sympathikus-Parasympathikus-Dysregulation), GABA-Störungen\nKVT: selektive, verzerrte Wahrnehmung; Sorgen als dysfunktionale Bewältigung zur Vermeidung aversiverer Zustände\nSpringen zwischen Sorgenthemen mit Angstabfall wirkt verstärkend\nRückversicherung bringt Zuwendung und hält aufrecht",
+   "exam": true
+  },
+  {
+   "id": "dd104b20d0",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie wird eine spezifische Phobie behandelt (Kowalsky & Berking, 2012)?",
+   "a": "Konfrontation als vielversprechendster Ansatz, in vivo oder in sensu\ngraduiert: systematische Desensibilisierung (in sensu, entspannt, reziproke Inhibition) oder Habituationstraining (in vivo)\nmassiert: Implosion (in sensu) oder Flooding (in vivo) mit maximal angstauslösenden Reizen\nIn-vivo-Konfrontation d = 1.05 (Wolitzky-Taylor et al., 2008)",
+   "exam": true
+  },
+  {
+   "id": "5a4544cdb9",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Was ist Applied Tension, und wann wird sie eingesetzt?",
+   "a": "Sonderfall bei Blut-, Spritzen- und Verletzungsphobie: biphasische Reaktion mit Blutdruckabfall und Ohnmacht (statt Sympathikusaktivierung)\nZiel: gezieltes Anspannen der Skelettmuskulatur steigert kurzfristig den Blutdruck und verhindert Ohnmacht"
+  },
+  {
+   "id": "69449a86ca",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie wird eine soziale Phobie behandelt (Rusch et al., 2012)?",
+   "a": "Psychoedukation und individuelles Störungsmodell (nach Clark & Wells)\nExposition: Angsthierarchie, Abbau von Vermeidungs- und Sicherheitsverhalten, Konfrontation bis zur Habituation\nkognitiv: automatische Gedanken und Glaubenssätze identifizieren und verändern (sokratischer Dialog, Verhaltensexperimente)\nGruppentherapie\nKVT d > 1.15\nMedikamente: SSRI, SNRI, MAOI; Benzodiazepine nur akut (Abhängigkeitspotenzial)",
+   "exam": true
+  },
+  {
+   "id": "d9a38d2387",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie werden Panikstörung und Agoraphobie behandelt (Hannig & Filipek, 2012)?",
+   "a": "Psychoedukation: Teufelskreis per geleitetem Entdecken erarbeiten\nPanikstörung: kognitive Reattribution (Fehlinterpretationen körperlicher Symptome verändern, Entkatastrophisieren) und interne Reizkonfrontation (z. B. Hyperventilation, Treppensteigen)\nAgoraphobie: Reizkonfrontation in vivo als Mittel der ersten Wahl\nMedikamente: SSRI Mittel der Wahl; Benzodiazepine nur akut; hohe Rückfallraten nach Absetzen",
+   "exam": true
+  },
+  {
+   "id": "8f2505139b",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Wie wird eine generalisierte Angststörung behandelt (Filipek et al., 2012)?",
+   "a": "Medikamente (Benzodiazepine, SSRI) wirken, Effekt lässt nach Absetzen nach\nEntspannungstraining: Auslöser per Sorgentagebuch erkennen und gezielt Entspannung herbeiführen\nKVT: Psychoedukation, kognitive Umstrukturierung (Realitäts-Check, Entkatastrophisieren, Vor-/Nachteile des Sorgens, Achtsamkeit), Sorgenexposition in sensu und in vivo\ngute Langzeitwirkung",
+   "exam": true
+  },
+  {
+   "id": "46a84336e3",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Zusammenhang: Wie leitet sich die Behandlung von Angststörungen aus ihren Störungsmodellen ab?",
+   "a": "Vermeidung/Sicherheitsverhalten halten Angst aufrecht (Mowrer, Clark & Wells, Teufelskreis) → Konfrontation ohne Vermeidung ermöglicht Habituation und neue Lernerfahrung\nkatastrophierende Fehlinterpretationen → kognitive Reattribution/Umstrukturierung\nSorgen als Vermeidung (GAS) → Sorgenexposition\nMedikamente wirken, aber Rückfälle nach Absetzen",
+   "exam": true
+  },
+  {
+   "id": "29f5b4a4bd",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Fall: Frau T. (57) hatte plötzlich Herzrasen, Beklemmung, Luftnot und Todesangst; die Klinik fand nichts. Es folgten fünf weitere Anfälle, sie fürchtet täglich den nächsten, ist ungern allein und hat das Handy immer griffbereit. Diagnose?",
+   "a": "Panikstörung (F41.0): wiederholte, unerwartete Attacken mit vegetativen Symptomen und Todesangst, ohne organischen Befund\nErwartungsangst („es könnte wieder losgehen“)\nSicherheitsverhalten: Gesellschaft, Handy, Ablenkung, Schmerztabletten\nagoraphobe Tendenz (Angst, allein keine Hilfe zu bekommen) prüfen",
+   "exam": true
+  },
+  {
+   "id": "e193ac5137",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Fall: Frau K. (43) ist „die ganze Zeit nervös und angespannt“, sorgt sich um Glatteis, um ihren Mann auf der Waldstrecke und die Kinder auf dem Schulweg; sie schläft schlecht, hat Kopfschmerzen und Muskelverspannungen. Diagnose?",
+   "a": "Generalisierte Angststörung (F41.1): anhaltende, frei flottierende Sorgen über alltägliche Ereignisse, Springen zwischen Sorgenthemen\nkörperliche Anspannung, Schlafstörung, Verspannung\nRückversicherungsverhalten (Mann fährt die Strecke vor)\nSorgen über die Sorgen (Angst, krank zu werden)",
+   "exam": true
+  },
+  {
+   "id": "fd2976b0db",
+   "topic": "VL 7 · Angststörungen",
+   "q": "Fall: Herr F. (25) fürchtet seit zehn Jahren soziale Situationen, stellt sich vor Referaten vor, knallrot zu werden, trägt ein Halstuch gegen das Erröten und trinkt vorher Wein; er bleibt Seminaren fern und ist niedergeschlagen. Diagnose und Aufrechterhaltung?",
+   "a": "Soziale Phobie (F40.1): Angst vor negativer Bewertung, Erröten, Vermeidung\naufrechterhaltend nach Clark & Wells: Selbstaufmerksamkeit (Gesichtsfarbe, Stimme kontrollieren) und Sicherheitsverhalten (Halstuch, Alkohol) verhindern korrigierende Erfahrungen\nKomorbidität beachten: riskanter Alkoholkonsum, depressive Symptomatik",
+   "exam": true
+  },
+  {
+   "id": "9458df166a",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Was versteht man nach ICD-10 unter einer Zwangsstörung (F42)?",
+   "a": "Zwangsgedanken und/oder -handlungen an den meisten Tagen über mind. 2 Wochen\nwerden als eigene Gedanken/Handlungen erlebt (nicht von außen eingegeben)\ntreten wiederholt auf und werden zumindest teilweise als übertrieben oder unsinnig erkannt\nBetroffene leisten Widerstand (mind. gegen einen erfolglos)\nAusführung an sich nicht angenehm\ndeutliches Leiden oder Beeinträchtigung\nAusschluss: andere psychische Störung (z. B. Schizophrenie, affektive Störung)",
+   "exam": true
+  },
+  {
+   "id": "cc0a3418cf",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche Unterformen der Zwangsstörung unterscheidet die ICD-10?",
+   "a": "F42.0 vorwiegend Zwangsgedanken oder Grübelzwang\nF42.1 vorwiegend Zwangshandlungen (Zwangsrituale)\nF42.2 Zwangsgedanken und -handlungen gemischt",
+   "exam": true
+  },
+  {
+   "id": "9bb8482b1a",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Wie unterscheiden sich Zwangsgedanken von Zwangshandlungen?",
+   "a": "Zwangsgedanken: Gedanken, Ideen, Vorstellungen, Impulse, Gefühle, die sich aufdrängen → lösen Angst, Anspannung und Handlungsdruck aus (z. B. „Ich könnte unbemerkt jemanden überfahren haben“)\nZwangshandlungen: Rituale (Kontrolle, Ordnung, Symmetrie, Reinlichkeit, gedankliche „Korrektur“) → bringen kurzfristig Erleichterung (z. B. zurückfahren und nachsehen)",
+   "exam": true
+  },
+  {
+   "id": "88d08286ae",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Was ist beim Grübelzwang (F42.0) zu beachten?",
+   "a": "Zwanghafte Ideen, Bilder oder Impulse, fast immer quälend, oft endloses Abwägen von Alternativen und Unfähigkeit zu einfachen Entscheidungen\nenge Beziehung zur Depression: Zwangsstörung nur diagnostizieren, wenn der Grübelzwang nicht während einer depressiven Episode auftritt und anhält"
+  },
+  {
+   "id": "1482357057",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Was liegt Zwangshandlungen (F42.1) zugrunde?",
+   "a": "Meist Reinlichkeit (v. a. Händewaschen), wiederholte Kontrollen oder übertriebene Ordnung\ndahinter steht Furcht vor einer Gefahr, die die Person bedroht oder von ihr ausgeht\ndas Ritual ist ein wirkungsloser oder symbolischer Versuch, die Gefahr abzuwenden"
+  },
+  {
+   "id": "f3b0722b07",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche zentralen Themen haben Zwangsgedanken?",
+   "a": "Schuld (ohne tatsächlichen Anlass)\nReligiosität (Sünde)\nSchmutz/Verunreinigung\nSexualität (unerwünschte Gedanken)\nAggression (obwohl man nie so handeln würde)\nTod (eigener oder geliebter Menschen)",
+   "exam": true
+  },
+  {
+   "id": "3e8485f88c",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche Merkmale kennzeichnen pathologische Zwänge im Unterschied zu Alltagsgewohnheiten?",
+   "a": "Innerer, subjektiver Drang, bestimmte Dinge zu denken oder zu tun\nWiderstand gegen den Drang\nGedanken/Handlungen werden als sinnlos erkannt (ich-dyston)\nmassive Beeinträchtigung des Lebensvollzugs\nAlltagskontrollen (Herd, Haustür) werden erst pathologisch, wenn sie so häufig sind, dass Alltag und soziale Funktionen gestört sind",
+   "exam": true
+  },
+  {
+   "id": "749c4dc93d",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche Formen von Vermeidungsverhalten zeigen Zwangspatient:innen?",
+   "a": "Situationen vermeiden (z. B. schmutzige Orte, Türklinken; bei aggressiven Gedanken nicht allein mit dem Kind sein, Messer verstecken)\nRückversicherung/Verantwortung abgeben (nicht als Letzter den Raum verlassen)\nNeutralisieren („gute Gedanken“, Ablenken, Unterdrücken) → Rebound-Effekt"
+  },
+  {
+   "id": "0f2b8c9472",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Wie grenzt man die Zwangsstörung von der zwanghaften Persönlichkeitsstörung ab?",
+   "a": "Zwanghafte PS: ich-synton („ich will das so“), keine Intrusionen oder Rituale, schleichender Beginn seit der Kindheit, man tut es, weil es sich so gehört\nZwangsstörung: ich-dyston („ich will das so nicht“), Intrusionen und Rituale, Beginn manchmal plötzlich, man tut es, um eine Katastrophe zu verhindern",
+   "exam": true
+  },
+  {
+   "id": "4d6facd6da",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Wie grenzt man die Zwangsstörung von einer Psychose ab?",
+   "a": "Psychose: kein Gefühl der Urheberschaft für die Gedanken, keine Einsicht/Distanzierung, kaum Rituale, bei Schizophrenie weitere Symptome (Wahn, Halluzinationen)\nZwangsstörung: eigene Gedanken, ich-dyston mit Einsicht, Intrusionen und Rituale"
+  },
+  {
+   "id": "591e86ef7a",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur Zwangsstörung (Zetsche & Exner, 2012)?",
+   "a": "Lebenszeitprävalenz 2–3 %\nFrauen und Männer etwa gleich häufig (Männer eher Kontroll-, Frauen eher Waschzwang)\nBeginn meist in der Pubertät, ca. 10 % vor dem 10. Lj., nur 5 % nach 40\nim Schnitt 6–10 Jahre bis zur ersten Behandlung\nchronisch, Spontanremission sehr selten",
+   "exam": true
+  },
+  {
+   "id": "802c0a1bd5",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche Komorbiditäten sind bei Zwangsstörungen häufig?",
+   "a": "Lifetime Major Depression 67 %\nsoziale Phobie 25 %\noft auch Alkoholabhängigkeit, spezifische Phobie, Panikstörung, Essstörung, Schizophrenie",
+   "exam": true
+  },
+  {
+   "id": "53e1658a06",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Warum gilt die Zwangsstörung als „heimliche Krankheit“, und was folgt für die Diagnostik?",
+   "a": "Starkes Schamgefühl, Störung wird lange verheimlicht → Fingerspitzengefühl nötig\nHinweise: kein Händegeben, Tür nicht selbst öffnen, angebotenen Stuhl meiden, Fragebögen aus Kontaminationsangst nicht mitnehmen, Unpünktlichkeit durch Kontrollen\nInstrumente: Y-BOCS (Schwere von Zwangsgedanken und -handlungen; CY-BOCS für Kinder/Jugendliche), Hamburger Zwangsinventar (Selbstbeurteilung)"
+  },
+  {
+   "id": "5b97559430",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Wie erklärt die Zwei-Faktoren-Theorie (Mowrer, 1947) Zwänge, und wo liegt ihre Grenze?",
+   "a": "Entstehung: klassische Konditionierung eines neutralen Reizes mit Angst\nAufrechterhaltung: operante Konditionierung – Vermeidung bzw. Zwangshandlung wird durch Ausbleiben der Angst negativ verstärkt; je unregelmäßiger, desto stabiler\ngut für die Aufrechterhaltung von Zwangshandlungen, weniger für die Entstehung von Zwangsgedanken",
+   "exam": true
+  },
+  {
+   "id": "f77a259c36",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Was besagt das kognitiv-behaviorale Modell nach Salkovskis (1985)?",
+   "a": "Kognitiv: intrusive Gedanken werden katastrophisierend bewertet (Thought-Action-Fusion, überhöhte Verantwortung) → mehr Aufmerksamkeit und Neutralisieren durch Zwangshandlungen\nbehavioral: Zwangshandlungen senken kurzfristig Angst, erhöhen langfristig ihre Auftretenswahrscheinlichkeit; Betroffene lernen nicht, dass die Katastrophe auch ohne Ritual ausbliebe",
+   "exam": true
+  },
+  {
+   "id": "ad51f0694c",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche typischen kognitiven Verzerrungen gibt es bei Zwangsstörungen?",
+   "a": "Überschätzung von Risiko und Gefahr\nThought-Action-Fusion („etwas zu denken ist wie es zu tun“)\nüberhöhte Verantwortlichkeit\nrigide, übermoralische Regeln\nPerfektionismus\nZweifel und Entscheidungsschwierigkeiten\nNot-just-right-Gefühl\nIntoleranz gegenüber Unsicherheit",
+   "exam": true
+  },
+  {
+   "id": "65376c365b",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Welche biologischen und allgemeinen Faktoren tragen zur Entstehung von Zwängen bei?",
+   "a": "Genetik: familiäre Häufung, additive genetische Varianz ca. 47 %\nNeurobiologie: v. a. serotonerges System, gestörte kortiko-striato-thalamo-kortikale Regelkreise, Filterstörung, Autoimmunprozesse nach Streptokokken-Infektion\nallgemein: Schwellensituationen (Einschulung, Pubertät, Ablösung) und belastende Lebensereignisse – Rituale geben Sicherheit"
+  },
+  {
+   "id": "e084e5e63e",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Wie werden Zwangsstörungen behandelt (Zetsche & Exner, 2012; S3-Leitlinie)?",
+   "a": "S3: störungsspezifische KVT einschließlich Exposition als Psychotherapie der ersten Wahl (Empfehlungsgrad A)\nKVT: Problemanalyse, Psychoedukation, Exposition mit Reaktionsverhinderung, Verhaltensexperimente, kognitive Umstrukturierung, metakognitive Arbeit, Rückfallprophylaxe\nMedikamente: SSRI, z. T. niedrig dosierte atypische Neuroleptika; Symptome steigen nach Absetzen wieder\nTeil der Patient:innen bricht vorzeitig ab",
+   "exam": true
+  },
+  {
+   "id": "4d58411789",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Was sind die zentralen Therapieprinzipien bei Zwängen?",
+   "a": "Reaktionsverhinderung: entscheidend ist das Unterlassen des Rituals, nicht die Exposition an sich → Habituation\nUnsicherheitsakzeptanz: absolute Sicherheit ist nicht erreichbar → Unsicherheit aushalten lernen\nExpositionshierarchie: Reize nach Anspannung gestuft → Erfolgserlebnisse, Motivation steigt",
+   "exam": true
+  },
+  {
+   "id": "8444f9d668",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Zusammenhang: Wie leitet sich die Zwangsbehandlung aus dem Störungsmodell ab?",
+   "a": "Zwangshandlungen werden negativ verstärkt und verhindern korrigierende Erfahrungen (Mowrer, Salkovskis) → Exposition mit Reaktionsverhinderung: Angst sinkt auch ohne Ritual, die Katastrophe bleibt aus\nkatastrophisierende Bewertung von Intrusionen → kognitive und metakognitive Arbeit (Thought-Action-Fusion, Verantwortung)\nIntoleranz gegenüber Unsicherheit → Unsicherheitsakzeptanz",
+   "exam": true
+  },
+  {
+   "id": "5b8f7098b5",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Fall: Frau M. (44) wäscht sich seit 18 Jahren nach Kontakt mit „Schmutz“ (U-Bahn, Geld) exzessiv, duscht 1,5 Stunden, fährt mehrmals täglich durch die Waschstraße; die Tochter muss sich nach der Schule in einer „Schleuse“ umziehen. Was spricht für eine pathologische Zwangsstörung?",
+   "a": "Wasch-/Reinigungszwang mit Kontaminationsangst\nhoher Zeitaufwand und massive Beeinträchtigung des Alltags\nEinbezug der Familie, Konflikte mit Mann und Tochter\nlange Dauer (18 Jahre)\nim Unterschied zur Alltagsgewohnheit: Drang, Leiden und Funktionsbeeinträchtigung",
+   "exam": true
+  },
+  {
+   "id": "339e1dcc0f",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Fall: Herr P. (22) liest jede Mail an Dozierende fünf- bis siebenmal, fragt danach seine Freundin, ob es richtig war, und kontrolliert beim Verlassen der Wohnung zwei- bis dreimal alle Stecker und den Herd aus Angst, einen Brand zu verursachen. Er weiß, dass es übertrieben ist. Einordnung und SORKC?",
+   "a": "Zwangsstörung mit Kontrollzwängen (F42.1 bzw. F42.2 mit Zwangsgedanken)\nS: Mail abschicken, Wohnung verlassen\nO: Perfektionismus, überhöhte Verantwortung\nR: Gedanke an Fehler/Brand, Angst, Kontrollieren, Rückversicherung\nC: kurzfristig Erleichterung (negative Verstärkung), langfristig Zeitverlust, Erschöpfung, sozialer Rückzug\nAbgrenzung zur zwanghaften PS: ich-dyston, Widerstand und Einsicht vorhanden",
+   "exam": true
+  },
+  {
+   "id": "2d0ebe69aa",
+   "topic": "VL 8 · Zwangsstörungen",
+   "q": "Fall: Eine 26-Jährige hat seit der Geburt ihres Sohnes vor drei Monaten starke Angst, ihn mit lebensbedrohlichen Bakterien zu gefährden, wäscht sich bis zur Dermatitis die Hände, ist weinerlich und hat Schuldgefühle. Verdachts- und Differenzialdiagnosen?",
+   "a": "Verdacht: Zwangsstörung mit Kontaminationsgedanken und Waschzwang, ausgelöst durch Schwellensituation Geburt\nDifferenzialdiagnosen: postpartale depressive Episode (Weinerlichkeit, Schuldgefühle; Grübeln nur im Rahmen der Depression?), Angststörung\nBehandlung: Psychoedukation, Exposition mit Reaktionsverhinderung, kognitive Arbeit, ggf. SSRI, Partner einbeziehen"
+  },
+  {
+   "id": "fcb1daab22",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was versteht man unter einem Trauma, und wie ist der Traumabegriff zu diskutieren (Zurek, 2021)?",
+   "a": "Schwere seelische Verletzung durch ein außergewöhnlich belastendes Ereignis von außergewöhnlicher Bedrohung oder katastrophalem Ausmaß\nmit großer Angst und extremer Hilflosigkeit, würde bei fast jedem tiefe Verzweiflung auslösen\nKritik: steht im Widerspruch zu Befunden, dass traumatische Erlebnisse nicht selten sind und Menschen sehr unterschiedlich darauf reagieren",
+   "exam": true
+  },
+  {
+   "id": "cd02f3e16c",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was ist eine Besonderheit der PTBS gegenüber anderen Störungen im Hinblick auf die Ätiologie?",
+   "a": "Das Erleben eines Traumas ist notwendige Voraussetzung für die Diagnose (F43: Reaktionen auf schwere Belastungen) – die Ursache ist Teil der Definition\nF43.0 akute Belastungsreaktion, F43.1 PTBS, F43.2 Anpassungsstörung",
+   "exam": true
+  },
+  {
+   "id": "aef7649fc1",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was kennzeichnet die PTBS nach ICD-10 (F43.1)?",
+   "a": "A Ereignis von außergewöhnlicher Bedrohung/katastrophalem Ausmaß\nB Wiedererleben: Nachhallerinnerungen, lebendige Erinnerungen, Träume, Bedrängnis bei ähnlichen Situationen\nC Vermeidung trauma-assoziierter Umstände\nD Erinnerungslücken ODER anhaltende Übererregung (mind. 2: Schlafstörung, Reizbarkeit, Konzentrationsstörung, Hypervigilanz, Schreckhaftigkeit)\nE Beginn innerhalb von 6 Monaten nach dem Ereignis",
+   "exam": true
+  },
+  {
+   "id": "585b340b6e",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Welche drei Gruppen charakteristischer Belastungsreaktionen gibt es (Zurek, 2021)?",
+   "a": "Intrusionen oder Erinnerungslücken (Bilder, Albträume, Flashbacks, partielle Amnesie)\nVermeidung trauma-assoziierter Reize und emotionale Taubheit (Rückzug, Interessenverlust, Teilnahmslosigkeit)\nÜbererregung (Schlafstörungen, Schreckhaftigkeit, Reizbarkeit, Affektintoleranz, Konzentrationsstörungen)"
+  },
+  {
+   "id": "ede1e9da1a",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Wie unterscheiden sich Typ-I- und Typ-II-Traumata?",
+   "a": "Typ I: einzelnes, unerwartetes, kurzes Ereignis (Unfall, Überfall, Naturkatastrophe, Vergewaltigung im Erwachsenenalter) → klare, lebendige Erinnerung, „basale“ PTBS, gute Prognose\nTyp II: Serie verknüpfter oder lang andauernder, meist von Menschen verursachter Ereignisse (wiederholte Misshandlung in der Kindheit, Geiselhaft, Partnerschaftsgewalt, Krieg) → diffuse Erinnerungen, Dissoziation, dysfunktionale Grundüberzeugungen, komplexe PTBS, schlechtere Prognose",
+   "exam": true
+  },
+  {
+   "id": "5748d65636",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was kennzeichnet intrusives Wiedererleben als Kernmerkmal der PTBS (Ehring & Kunze, 2020)?",
+   "a": "Dominanz sensorischer Eindrücke\n„Hier-und-Jetzt“-Qualität\nstarke emotionale und körperliche Reaktionen\nursprüngliche Bewertungen aus der Situation bleiben enthalten\nausgelöst durch vielfältige trauma-assoziierte Reize\nauch als Albträume oder Flashbacks (dissoziativ: als passiere das Trauma jetzt)"
+  },
+  {
+   "id": "2565404f3f",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was ist die komplexe PTBS nach ICD-11?",
+   "a": "Neu aufgenommene Diagnose\nPTBS-Kriterien erfüllt plus: Probleme der Affektregulation\nanhaltend negatives Selbstbild mit Scham, Schuld oder Versagensgefühlen\nSchwierigkeiten, Beziehungen aufrechtzuerhalten und sich anderen nahe zu fühlen",
+   "exam": true
+  },
+  {
+   "id": "bc4c38f684",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was ist eine akute Belastungsreaktion (F43.0)?",
+   "a": "Vorübergehende Reaktion eines psychisch gesunden Menschen auf außergewöhnliche Belastung\nSymptome unmittelbar nach dem Ereignis, Rückgang innerhalb von Stunden oder Tagen\nin der ICD-11 keine krankheitswertige Störung mehr, sondern normale Reaktion"
+  },
+  {
+   "id": "ad3dcb4294",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was ist eine Anpassungsstörung (F43.2)?",
+   "a": "Subjektives Leiden und emotionale Beeinträchtigung während der Anpassung an eine entscheidende Lebensveränderung, ein belastendes Ereignis oder schwere körperliche Krankheit\nz. B. depressive Stimmung, Angst, Sorge, Gefühl, nicht zurechtzukommen, Einschränkung der Alltagsroutine\nBeginn innerhalb 1 Monats, Dauer nicht länger als 6 Monate\noft Diagnose bei unklarem Bild („Resterampe“)",
+   "exam": true
+  },
+  {
+   "id": "6235d477c8",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur PTBS (Zöckler & Cal, 2012)?",
+   "a": "Lebenszeitprävalenz 1–7 %; in Deutschland Männer 5 %, Frauen 10,4 %\nabhängig vom Trauma: sexuelle/physische Angriffe bis 50 %, Verkehrsunfälle oder schwere Organerkrankungen ca. 10 %\nPTBS bei ca. 25 % aller Traumatisierten\nKomorbidität 62–92 %\nZusammenhang frühkindlicher Traumatisierung mit Borderline-PS",
+   "exam": true
+  },
+  {
+   "id": "943d9f8f39",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Wie verläuft eine PTBS?",
+   "a": "Kann sich in jedem Alter entwickeln\nSymptome meist sofort, bei 3–10 % erst nach 6 Monaten oder später\nbei über einem Drittel auch nach 10 Jahren noch Symptome\nDauer ohne Behandlung im Schnitt 5 Jahre, mit Behandlung 3 Jahre",
+   "exam": true
+  },
+  {
+   "id": "5b4bbf0063",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Welche Risikofaktoren für eine PTBS gibt es?",
+   "a": "Weibliches Geschlecht\nniedriger Bildungsstand\nfrüher Beginn der Traumatisierung\nSchwere des Traumas\nfehlende soziale Unterstützung\neigene oder familiäre psychiatrische Vorgeschichte\nTrauma führt nicht zwangsläufig zur PTBS",
+   "exam": true
+  },
+  {
+   "id": "04c45f5c7c",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was besagt das Furcht-Struktur-Modell der PTBS?",
+   "a": "Trauma wird als Furchtstruktur im Gedächtnis gespeichert, die emotionale, kognitive und physiologische Informationen über das Ereignis, die eigene Reaktion und deren Bedeutung verbindet\num ihre Aktivierung zu verhindern, werden alle auslösenden Elemente vermieden\nVermeidung verhindert korrigierende Erfahrungen",
+   "exam": true
+  },
+  {
+   "id": "f10325ed65",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was besagt das kognitiv-behaviorale Modell der PTBS (Ehlers & Clark)?",
+   "a": "Anhaltendes Gefühl aktueller Bedrohung, obwohl das Trauma vorbei ist\ndrei Komponenten: gestörtes Traumagedächtnis (willentlicher Abruf erschwert, zugleich Intrusionen), dysfunktionale Interpretationen des Traumas („Ich bin schuld“) und seiner Folgen („Ich komme nie darüber hinweg“), Sicherheits- und Vermeidungsverhalten\nInterventionen: Traumagedächtnis elaborieren (Exposition), Bewertungen umstrukturieren, Sicherheitsverhalten abbauen",
+   "exam": true
+  },
+  {
+   "id": "a5aa5eb098",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was gehört zu gelungener Traumaverarbeitung, und welche Prinzipien gelten kurz- und mittelfristig (Hobfoll et al., 2007)?",
+   "a": "Verarbeitung: Erfahrung als Teil des Lebens integrieren, veränderte Normalität akzeptieren, erinnern ohne überflutet zu werden, Rückkehr zum Alltag und neue Perspektiven\nHobfoll: Sicherheit herstellen, Beruhigung fördern, Selbst-/kollektive Wirksamkeit, soziale Verbundenheit, Hoffnung fördern"
+  },
+  {
+   "id": "a1d56f1e2f",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Wie wird eine PTBS behandelt?",
+   "a": "Psychoedukation (normale Reaktion auf ein unnormales Ereignis) und Stabilisierung (Entspannung, Atemtechniken, innerer sicherer Ort)\nExposition in sensu (Trauma detailliert und mit allen Sinnen erinnern, zeitlich in die Vergangenheit einordnen) und in vivo\nkognitive Umstrukturierung (Denkfehler, Schuld und Scham, Reattribution der Verantwortung)\nEMDR\nPharmakotherapie (v. a. SSRI) nur ergänzend, als alleinige Behandlung nicht empfehlenswert",
+   "exam": true
+  },
+  {
+   "id": "68bf45f247",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Was ist EMDR?",
+   "a": "Eye Movement Desensitization and Reprocessing: Patient:in erinnert das Trauma und folgt dabei mit den Augen dem rhythmisch hin- und herbewegten Finger der Therapeut:in (bilaterale Stimulation)\nempirisch wirksam; unklar, ob die Wirkung über Habituation hinausgeht"
+  },
+  {
+   "id": "1ceb3da36a",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Welchen Stellenwert hat die Pharmakotherapie bei PTBS (Zöckler & Cal, 2012)?",
+   "a": "Psychopharmaka, v. a. SSRI, verbessern PTBS- und depressive Symptome\nim Vergleich mit KVT: anfangs beide besser, nach 6 Monaten Psychotherapiegruppe weiter verbessert, Antidepressiva-Gruppe wieder schlechter\nFazit: ergänzend hilfreich, allein nicht empfehlenswert"
+  },
+  {
+   "id": "f3832f7af6",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Zusammenhang: Wie unterscheiden sich verhaltenstherapeutische und psychodynamisch-imaginative Traumatherapie (PITT)?",
+   "a": "KVT: Exposition und kognitive Umstrukturierung – Traumagedächtnis bearbeiten, Vermeidung und dysfunktionale Bewertungen abbauen\nPITT (Reddemann, 2021): Vorrang der Beziehungsgestaltung vor der Technik, v. a. für Typ-II-Traumatisierte, Förderung von Selbstberuhigung, Selbsttröstung, Selbstakzeptanz durch Imagination und Innere-Kind-Arbeit\ngemeinsam: Sicherheit und Stabilisierung als Grundlage",
+   "exam": true
+  },
+  {
+   "id": "d1ec7bb925",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Fall: Herr S. (28) wurde als Radfahrer von einem Auto erfasst und dachte „Jetzt sterbe ich“. Seitdem hat er ungewollte Bilder des Unfalls, Albträume, meidet Rad- und Autofahren, beobachtet ständig den Verkehr, zieht sich zurück und ist niedergeschlagen. PTBS oder komplexe PTBS?",
+   "a": "Symptome: Intrusionen, Albträume, Vermeidung, Hypervigilanz, Schlaf- und Konzentrationsstörungen, Entfremdung, depressive Symptome\nPTBS nach ICD-10 (Typ-I-Trauma): keine anhaltenden Probleme der Affektregulation, des Selbstbilds oder der Beziehungsfähigkeit\nBehandlung z. B. Hotspot-Arbeit: korrigierende Information „Ich habe überlebt“ mit dem Traumagedächtnis verbinden",
+   "exam": true
+  },
+  {
+   "id": "8d6b975af4",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Fall: Frau M. (45) erlebte in Kindheit und Jugend wiederholt schwere Gewalt durch den Vater; sie hat Intrusionen, Albträume, dissoziatives Erleben, vermeidet viele Situationen, hält sich für „einen schlechten Menschen“, hat instabile Beziehungen und keine echten Freunde. Einordnung?",
+   "a": "Typ-II-Trauma\nPTBS-Kriterien erfüllt (Intrusionen, Vermeidung, Übererregung) plus Affektregulationsprobleme (Essanfälle, selbstverletzendes Verhalten), anhaltend negatives Selbstbild mit Schuld/Scham, Beziehungsschwierigkeiten → komplexe PTBS nach ICD-11\nkomorbide depressive Symptomatik",
+   "exam": true
+  },
+  {
+   "id": "704d5dd3a7",
+   "topic": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+   "q": "Fall: Ein 35-jähriger Ersthelfer hat nach einem Zugunglück sofort Albträume, vermeidet das Thema, wird reizbar und ängstlich; die Symptome klingen ab, werden aber einen Monat später ohne Anlass wieder stärker. Verdachts- und Differenzialdiagnosen?",
+   "a": "Verdacht: PTBS (Trauma, Intrusionen/Albträume, Vermeidung, emotionale Taubheit, Übererregung; Beginn innerhalb von 6 Monaten)\nDifferenzialdiagnosen: akute Belastungsreaktion (nur Stunden bis Tage), Anpassungsstörung, depressive Episode\nIntervention: Psychoedukation, Stabilisierung, traumafokussierte KVT mit Exposition, ggf. EMDR"
+  },
+  {
+   "id": "4b4cbc4844",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was ist das Gemeinsame der somatoformen Störungen (Bleichhardt, 2012)?",
+   "a": "Gruppe psychischer Störungen mit körperlichen Beschwerden ohne ausreichende organische Ursache\nLeid und Funktionsbeeinträchtigung über mind. 6 Monate\nauch bei zusätzlichen organischen Faktoren möglich, wenn Ausmaß oder Art der Beschwerden deutlich „über das zu Erwartende“ hinausgehen\nkeine Simulation: Betroffene leiden unter spürbaren Missempfindungen",
+   "exam": true
+  },
+  {
+   "id": "01d1e96c82",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche kognitiven Merkmale und Verhaltensmerkmale kennzeichnen somatoforme Störungen?",
+   "a": "Kognitiv: Aufmerksamkeit auf somatische Symptome, gewöhnliche Körperempfindungen als Krankheitszeichen bewertet, Krankheitssorgen, Befürchtung, Aktivität schade dem Körper\nVerhalten: Checking (Körper absuchen), wiederholte Rückversicherung beim Arzt, Doctor-Shopping mit zahlreichen Untersuchungen, Vermeidung körperlicher Aktivität/Schonverhalten"
+  },
+  {
+   "id": "bbf22cc6d0",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche somatoformen Störungen unterscheidet die ICD-10 (F45)?",
+   "a": "F45.0 Somatisierungsstörung\nF45.1 undifferenzierte Somatisierungsstörung\nF45.2 hypochondrische Störung\nF45.3 somatoforme autonome Funktionsstörung\nF45.4 anhaltende somatoforme Schmerzstörung\nF45.8 sonstige, F45.9 nicht näher bezeichnete",
+   "exam": true
+  },
+  {
+   "id": "7328ed93c5",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was sind die ICD-10-Kriterien der Somatisierungsstörung (F45.0)?",
+   "a": "A mind. 2 Jahre multiple, wechselnde körperliche Symptome ohne ausreichende körperliche Erklärung\nB ständige Beschäftigung → Leiden, wiederholte Konsultationen/Zusatzuntersuchungen\nC hartnäckige Weigerung, den Befund „keine ausreichende körperliche Ursache“ zu akzeptieren\nD mind. 6 Symptome aus mind. 2 Gruppen (gastrointestinal, kardiovaskulär, urogenital, Haut/Schmerz)\nE Ausschluss: Schizophrenie, affektive Störung, Panikstörung",
+   "exam": true
+  },
+  {
+   "id": "48df037414",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Wann vergibt man eine undifferenzierte Somatisierungsstörung (F45.1)?",
+   "a": "Zahlreiche, unterschiedliche, hartnäckige körperliche Beschwerden (mind. 6 Monate), aber das vollständige Bild der Somatisierungsstörung ist nicht erfüllt (z. B. weniger Beschwerden, fehlende Einschränkungen)\nkeine somatische Ursache"
+  },
+  {
+   "id": "b3c6d3e719",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was sind die ICD-10-Kriterien der hypochondrischen Störung (F45.2)?",
+   "a": "A mind. 6 Monate anhaltende Überzeugung, an höchstens zwei schweren körperlichen Erkrankungen zu leiden – oder anhaltende Beschäftigung mit angenommener Entstellung (körperdysmorphe Störung)\nB Sorge verursacht Leiden/Alltagsstörung, führt zu Untersuchungswünschen\nC Weigerung, den unauffälligen Befund zu akzeptieren\nD Ausschluss: Schizophrenie, affektive Störung",
+   "exam": true
+  },
+  {
+   "id": "2fff6bdfc4",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was ist die körperdysmorphe Störung?",
+   "a": "In der ICD-10 Spezialform der Hypochondrie\nstarke Beschäftigung mit einem nicht oder nur leicht vorhandenen Makel des Aussehens\nführt zu starken Beeinträchtigungen im Alltag"
+  },
+  {
+   "id": "c23ab286da",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was kennzeichnet die somatoforme autonome Funktionsstörung (F45.3)?",
+   "a": "Vegetative Erregungssymptome, die einem Organsystem zugeschrieben werden (Herz, oberer/unterer Magen-Darm-Trakt, Atmung, Urogenital)\nmind. 2 vegetative Symptome (Palpitationen, Schwitzen, Mundtrockenheit, Erröten, Druck im Epigastrium) + mind. 1 weiteres (z. B. Brustschmerz, Dyspnoe, Ermüdbarkeit)\nkein Organbefund\nAusschluss: Phobie, Panikstörung"
+  },
+  {
+   "id": "2caab101f1",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was kennzeichnet die anhaltende somatoforme Schmerzstörung (F45.4)?",
+   "a": "Mind. 6 Monate an den meisten Tagen schwerer, belastender Schmerz in einem Körperteil\nnicht adäquat körperlich erklärbar\nanhaltender Hauptfokus der Aufmerksamkeit\nAusschluss: Schizophrenie, affektive Störung, Somatisierungs-, hypochondrische Störung"
+  },
+  {
+   "id": "ef50d0a556",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Worin unterscheiden sich Herzneurose und Broken-Heart-Syndrom?",
+   "a": "Herzneurose: inadäquate Angst/Überzeugung, herzkrank zu sein; keine EKG-Veränderung, keine Funktionsstörung; typische somatoforme autonome Funktionsstörung\nBroken-Heart-Syndrom (Tako-Tsubo): extreme Belastung → Stresshormone → Verkrampfung des Herzmuskels, infarktähnliche EKG-Veränderung bei unauffälligen Koronarien"
+  },
+  {
+   "id": "acffc46f2c",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was ist das Reizdarmsyndrom (Colon irritable)?",
+   "a": "Anhaltende Bauchschmerzen, Blähungen, Verstopfung und/oder Durchfall ohne Erklärung durch Krankheitsaktivität\nmehr Frauen betroffen\nhohe Komorbidität mit Angst und Depression\nAusschluss anderer erklärender Krankheitsbilder"
+  },
+  {
+   "id": "961c069932",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche epidemiologischen Befunde gibt es zu somatoformen Störungen?",
+   "a": "12-Monats-Prävalenz 11 %, Lebenszeit 16 % (bei Älteren wohl unterdiagnostiziert)\nFrauen : Männer = 2 : 1, bei Hypochondrie etwa gleich\nZusammenhang mit niedriger Schicht und Bildung\nKomorbidität die Regel: depressive Störungen 74 %, Angststörungen 28 %",
+   "exam": true
+  },
+  {
+   "id": "9422f02bad",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche Schutzfaktoren, Risikofaktoren und Warnhinweise gibt es für den Verlauf?",
+   "a": "Green Flags: funktionale Gedanken, aktive Bewältigung (Sport, Genuss, Entspannung), geringe Belastung, Ressourcen/Hobbys, keine Komorbidität, erhaltene Arbeitsfähigkeit, gute Arzt-Patienten-Beziehung\nYellow Flags: polysymptomatisch, dysfunktionale Gedanken, passives/überaktives Verhalten, hohe Belastung, Komorbidität, reduzierte Funktionsfähigkeit, schwierige Arzt-Patienten-Beziehung\nRed Flags: Selbstgefährdung bis Suizidalität, Gefährdung durch ungeeignete Behandlung, schwere Komorbidität, Warnsignale körperlicher Erkrankung (Blut im Stuhl, B-Symptomatik)",
+   "exam": true
+  },
+  {
+   "id": "e7a558db8b",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche Prädiktoren sprechen für einen chronischen Verlauf?",
+   "a": "Weibliches Geschlecht, höheres Alter, niedrige Bildung und niedriger SES, Arbeitslosigkeit\nBelastungen in der Kindheit\nkomorbide Störungen\nsoziale Belastungen\nkognitive Faktoren (Bewertungen)"
+  },
+  {
+   "id": "b7b2878c96",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Wie grenzt man somatoforme Störungen differenzialdiagnostisch ab?",
+   "a": "Depression: Symptome nur während depressiver Phase\nPanikstörung: Panik-Symptome dauern Minuten bis max. 1 Stunde, somatoforme Symptome konstant\nSchizophrenie: bizarre Körpersymptome mit Wahn und Körperhalluzinationen"
+  },
+  {
+   "id": "c5d8a428bd",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche ätiologischen Faktoren nennt Bleichhardt (2012)?",
+   "a": "Zusammenspiel biologischer, kognitiver, emotionaler und verhaltensbezogener Faktoren\nGenetik: erbliche Komponente wahrscheinlich\nneurobiologisch: Serotonin, Cortisol-Aufwachwerte, Immunveränderungen, stressinduzierte Hyperalgesie, erhöhte Muskelanspannung, kardiovaskuläre Reaktivität\nTemperament: negative Affektivität (Neurotizismus), Alexithymie\nUmwelt: niedriger SES und Bildung, belastende Lebensereignisse",
+   "exam": true
+  },
+  {
+   "id": "da26046c0b",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Was besagt das Modell der somatosensorischen Verstärkung?",
+   "a": "Zunächst für Hypochondrie, dann auf alle somatoformen Störungen übertragen\nzwei Kernkomponenten: Hypervigilanz für Körperempfindungen + Tendenz, sie als schädlich zu interpretieren\nKreislauf: Aufmerksamkeit auf Beschwerden → stärkere Wahrnehmung von Intensität/Frequenz → höhere Wahrscheinlichkeit, sie als Krankheitssignal zu bewerten → …",
+   "exam": true
+  },
+  {
+   "id": "2f1d5e0414",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche Rolle spielt Fear-Avoidance bei Schmerz?",
+   "a": "Schmerz + katastrophisierende Bewertung → Angst vor Wiederauftreten/Verstärkung → Schon- und Vermeidungsverhalten → langfristig Schmerzverstärkung\nAlternative Endurance-Response: übermäßiges Durchhalten und Bagatellisieren, Vermeidung von Ruhe/Entspannung → fehlende Erholung → chronischer Schmerz",
+   "exam": true
+  },
+  {
+   "id": "38807b3964",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Welche Probleme treten in der Therapie somatoformer Störungen auf?",
+   "a": "Überzeugung organischer Ursache („Wie soll Reden helfen?“)\nWunsch nach weiterer Diagnostik\nProblemfelder unbewusst („Mein Problem ist der Rücken“)\nStigmatisierung („Ich bilde mir das ein“)\nIdealisierung/Entwertung (Doctor-Shopping)\npassive Erwartung\nVermeidung\nZielkonflikte (Rente, Zuwendung): Funktionalität des Dysfunktionalen"
+  },
+  {
+   "id": "021fbb2145",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Wie werden somatoforme Störungen behandelt?",
+   "a": "Eingangsphase: Beschwerden genau schildern lassen, Missverständnisse aufklären, beruhigen; Befunde einholen, Kontakt zum medizinischen Hauptbehandler; psychophysiologisches (biopsychosoziales) Modell vermitteln\nZiel: bessere Bewältigung der Beschwerden\nStrategien: Entspannung (PMR), Achtsamkeit, alternative Wahrnehmung, kognitive Umstrukturierung, Bewältigung psychosozialer Belastungen, schrittweiser Abbau von Krankheitsverhalten (bei Angst Konfrontation)\nmultimodal: Einzel/Gruppe, Körper-, Physio-, Bewegungstherapie, Pharmakotherapie, Entspannung",
+   "exam": true
+  },
+  {
+   "id": "66c3e0dd8c",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Wie wirksam ist KVT bei somatoformen Störungen?",
+   "a": "Studien sprechen einheitlich für Überlegenheit der KVT gegenüber Kontrollbedingungen\nReduktion körperlicher Beschwerden: mittlere Effekte (d = 0.50)\nHypochondrie höher (d = 0.90, Zielmaß Krankheitsangst)"
+  },
+  {
+   "id": "00dc03698b",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Zusammenhang: Warum hält Schon- und Checkingverhalten somatoforme Beschwerden aufrecht?",
+   "a": "Checking, Rückversicherung und Arztbesuche lenken die Aufmerksamkeit auf den Körper (somatosensorische Verstärkung) und beruhigen nur kurzfristig\nSchonung führt über Dekonditionierung zu mehr Beschwerden (Fear-Avoidance)\ndeshalb in der Therapie schrittweiser Abbau des Krankheitsverhaltens und Vermittlung eines biopsychosozialen Modells"
+  },
+  {
+   "id": "7957ffd404",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Fall: Herr N., 52, Krankenpfleger, hat Übelkeit, „Schlieren“ beim Sehen, Schmerzen in Magen, Lendenwirbelsäule und Herzregion; Hausärztin, Orthopäde und Augenarzt finden keine Erklärung. Verschlimmerung seit Versetzung auf eine Station mit schlechtem Klima. Symptome, Verdachtsdiagnose, Differenzialdiagnosen?",
+   "a": "Symptome: multiple, wechselnde körperliche Beschwerden aus mehreren Gruppen ohne organischen Befund, Belastung durch Arbeitsklima und fehlende Entspannung\nVerdacht: Somatisierungsstörung F45.0 (bei < 2 Jahren bzw. unvollständigem Bild: undifferenzierte Somatisierungsstörung F45.1)\nDD: depressive Episode, Panikstörung, somatoforme autonome Funktionsstörung, körperliche Erkrankung weiter ausschließen",
+   "exam": true
+  },
+  {
+   "id": "4e88a1568a",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Fall: Ein 26-jähriger Personal Trainer (7 % Körperfett) denkt 90 % des Tages an Training, Ernährung und Aussehen, kontrolliert ständig sein Spiegelbild, empfindet sich als „klein und mickrig“ und lehnt Schwimmen ab. Diagnose und Erklärung?",
+   "a": "Symptome: übermäßige Beschäftigung mit nicht vorhandenem Makel (Muskelmasse), Checking am Spiegel, Vermeidung (Schwimmen), Leidensdruck\nVerdacht: körperdysmorphe Störung, in ICD-10 unter hypochondrischer Störung F45.2 („Adonis-Komplex“, Pope et al., 2000)\nDD: Essstörung\nSORKC: S Spiegel/Schwimmbad → O selektive Aufmerksamkeit, dysfunktionale Bewertung des Körpers → R Kontrollieren, Training, Vermeiden → C kurzfristige Erleichterung (negative Verstärkung), langfristig Aufrechterhaltung",
+   "exam": true
+  },
+  {
+   "id": "205b1dddfc",
+   "topic": "VL 10 · Somatoforme Störungen",
+   "q": "Fall: Eine 47-Jährige hat seit über 3 Jahren Rückenschmerzen ohne somatische Erklärung, Diclofenac, Tramadol und Infiltrationen halfen nicht; zusätzlich Belastung durch die demente Mutter, Kopf- und Gliederschmerzen, Schlafstörungen, Schwitzen, Verdauungsbeschwerden, subdepressiv. Diagnose und Behandlungsplan?",
+   "a": "Verdacht: anhaltende somatoforme Schmerzstörung F45.4 oder undifferenzierte Somatisierungsstörung F45.1; depressive Episode abklären (Aigner et al., 2020)\nPlan: Beziehungsaufbau, Beschwerden ernst nehmen, Befunde/Kontakt zum Hausarzt, biopsychosoziales Modell\ndann Entspannung, Achtsamkeit, kognitive Umstrukturierung, Abbau von Schonverhalten, Entlastung bei der Pflege der Mutter\nergänzend Physio-/Bewegungstherapie, Medikation überprüfen (Opioid), ggf. Angehörige einbeziehen"
+  },
+  {
+   "id": "74731f4ca5",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Wie definiert die Vorlesung Essstörungen?",
+   "a": "Überdauernde Störung des Essverhaltens oder des Verhaltens, das auf die Kontrolle des Körpergewichts abzielt\nFolge: erhebliche gesundheitliche und/oder psychische Beeinträchtigungen"
+  },
+  {
+   "id": "793b371f41",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche Essstörungen unterscheidet die ICD-10?",
+   "a": "F50.0 Anorexia nervosa: F50.00 restriktiver Typ, F50.01 aktiver Typ\nF50.2 Bulimia nervosa\nF50.9 nicht näher bezeichnete Essstörung (Binge-Eating-Disorder)"
+  },
+  {
+   "id": "786f318214",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Formel: Wie berechnet man den BMI?",
+   "a": "BMI = Gewicht in kg / (Größe in m)²\nBeispiel: 56 kg / (1,7 m × 1,7 m) = 19,38 kg/m² → Normalgewicht"
+  },
+  {
+   "id": "718f0610b2",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Was kennzeichnet die Anorexia nervosa (Hilbert & Rohrbach, 2012)?",
+   "a": "Selbst herbeigeführtes Untergewicht und negatives Körperbild\nGewichtsverlust durch restriktives Essen, verstärkte Aktivität, auch Purging\nfühlen sich trotz Untergewicht zu dick, Selbstwert hängt übermäßig von Figur und Gewicht ab\nstarke gedankliche Beschäftigung mit Essen/Kalorien, Essensrituale",
+   "exam": true
+  },
+  {
+   "id": "f61c34898d",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Was sind die ICD-10-Kriterien der Anorexia nervosa (F50.0)?",
+   "a": "A Gewichtsverlust (bei Kindern fehlende Zunahme), mind. 15 % unter Normal-/erwartetem Gewicht\nB selbst herbeigeführt durch Vermeidung „dickmachender“ Nahrung\nC Selbstwahrnehmung als zu dick, Furcht vor Gewichtszunahme, sehr niedrige Gewichtsschwelle\nD endokrine Störung der Hypothalamus-Hypophysen-Gonaden-Achse (Amenorrhö; bei Männern Libido-/Potenzverlust)\nE Kriterien A und B der Bulimie nicht erfüllt",
+   "exam": true
+  },
+  {
+   "id": "9bf700ce62",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche Typen und Schweregrade der Anorexie unterscheidet man?",
+   "a": "F50.00 restriktiver Typus: ohne aktive Maßnahmen zur Gewichtsabnahme\nF50.01 aktiver (Binge-Eating/Purging-)Typus: mit aktiven Maßnahmen\nSchweregrad: leicht BMI > 17, mittel 16–16,99, schwer < 15"
+  },
+  {
+   "id": "5f1a36cb95",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche körperlichen Folgen hat die Anorexia nervosa?",
+   "a": "Hormonstörungen (Amenorrhö, verzögerte Pubertät, vermindertes Wachstum)\nElektrolytstörungen (Kalium) → Herzrhythmusstörungen, Bradykardie, Hypotonie\nniedriger Blutzucker, Osteoporose\nHautveränderungen, Lanugobehaarung, Haarausfall\nzehnfach erhöhtes Mortalitätsrisiko – eine der lebensbedrohlichsten Störungen im Jugend- und jungen Erwachsenenalter",
+   "exam": true
+  },
+  {
+   "id": "c8d8db04fd",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche Folgen hat Purging-Verhalten (Hilbert, 2012)?",
+   "a": "Elektrolytstörungen (Kaliummangel), Herzarrhythmien\nZahnschäden, geschwollene Speicheldrüsen („Bäckchen“)\nEntzündungen und Risse der Speiseröhre bzw. des Magen-Darm-Trakts\nNierenfunktionsstörungen"
+  },
+  {
+   "id": "3c76b18f5a",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Was sind die ICD-10-Kriterien der Bulimia nervosa (F50.2)?",
+   "a": "A häufige Essanfälle, mind. 2× pro Woche über 3 Monate\nB andauernde Beschäftigung mit Essen, Gier oder Zwang zu essen\nC Gegensteuern: Erbrechen, Abführmittel, Hungerperioden, Appetitzügler/Schilddrüsenpräparate/Diuretika, Insulin vernachlässigen\nD Selbstwahrnehmung als zu dick, Angst vor Gewichtszunahme\nGewicht meist im Normalbereich; hohe Komorbidität mit PS, Depression, Substanzstörungen",
+   "exam": true
+  },
+  {
+   "id": "abaa34fdc7",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Wie unterscheidet man Anorexie (aktiver Typ) und Bulimie?",
+   "a": "Bei Bulimie dürfen die ersten beiden AN-Kriterien (selbst herbeigeführter Gewichtsverlust + Vermeidung dickmachender Nahrung) nicht erfüllt sein\nkeine BN-Diagnose bei bestehendem Untergewicht",
+   "exam": true
+  },
+  {
+   "id": "a0e158f643",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Was sind die DSM-5-Kriterien der Binge-Eating-Disorder?",
+   "a": "A wiederholte Essanfälle: deutlich größere Menge als üblich in begrenzter Zeit (z. B. 2 Std.) + Kontrollverlust\nB mind. 3 von: sehr schnell essen, bis zum unangenehmen Völlegefühl, große Mengen ohne Hunger, allein essen aus Scham, danach Ekel/Deprimiertheit/Schuld\nC deutlicher Leidensdruck\nD mind. 1× pro Woche über 3 Monate\nE keine regelmäßigen kompensatorischen Maßnahmen wie bei BN",
+   "exam": true
+  },
+  {
+   "id": "f8d7700f8e",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Zusammenhang: Was unterscheidet und verbindet AN, BN und BED?",
+   "a": "AN: selbst herbeigeführtes Untergewicht durch Restriktion/Aktivität\nBN: Essanfälle + gegensteuernde Maßnahmen, Normalgewicht\nBED: Essanfälle ohne regelmäßige Gegenmaßnahmen, oft Übergewicht/Adipositas\ngemeinsam: ausgeprägt negatives Körperbild mit enormen Figur- und Gewichtssorgen",
+   "exam": true
+  },
+  {
+   "id": "3e59697ff1",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur Anorexia nervosa?",
+   "a": "Lebenszeitprävalenz 1 % der Erwachsenen\nPunktprävalenz 0,2–0,8 % bei Mädchen/Frauen 14–20 J.\nFrauen : Männer = 10 : 1\nBeginn 10–19 J., Gipfel 14 J.\nbeginnt meist mit restriktivem Diäthalten, oft gefolgt von Essanfällen mit Gegensteuern",
+   "exam": true
+  },
+  {
+   "id": "d3cad48269",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche epidemiologischen Befunde gibt es zur Bulimia nervosa?",
+   "a": "Lebenszeitprävalenz 1 %\nPunktprävalenz 1–2 % bei Frauen 16–35 J.\nFrauen : Männer = 20 : 1\nBeginn mit 18–19 J., meist nach Diätphasen\nVerlauf chronisch oder intermittierend, meist über mehrere Jahre",
+   "exam": true
+  },
+  {
+   "id": "01a4fc8ea5",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Was ist bei Essstörungen bei Jungen anders?",
+   "a": "Anteil Jungen: AN ca. 5–8 %, BN ca. 10–15 %\nähnliche Auslöser, Aufrechterhaltung und Verlauf\naber: muskulöseres Aussehen, weniger Purging, deutlich mehr Sport/Bewegungsdrang, oft höheres prämorbides Gewicht"
+  },
+  {
+   "id": "65180e180b",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche allgemeinen Risikofaktoren für Essstörungen nennt die Vorlesung, und an wen sollte sich Prävention richten?",
+   "a": "Kritische Rückmeldungen zum Essverhalten (Lehrer, Eltern, Trainer, Geschwister)\nnegative Emotionalität (Depression in der Vorgeschichte)\nPrävention v. a. für Frauen mit Figur-/Gewichtssorgen, mit kritischen Kommentaren zum Essen, mit früherer Depression"
+  },
+  {
+   "id": "cb25e148da",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche spezifischen Risikofaktoren gibt es für AN und BN?",
+   "a": "Gemeinsam (transdiagnostisch): genetische Hinweise, psychische Vulnerabilität (negative Affektivität, Selbstbewertung, Schüchternheit), familiäre Probleme (Vernachlässigung, Überprotektion), elterliche Psychopathologie, aversive Erfahrungen (Missbrauch)\nspezifisch AN: Perfektionismus, Familienkonflikte, hohe elterliche Anforderungen, figurbetonte Berufe/Hobbys (Modeln, Leistungssport), v. a. post-industrialisierte Hochlohnländer\nspezifisch BN: figur-/gewichtsbezogene Kritik, familiäre Essprobleme, Adipositas in der Kindheit",
+   "exam": true
+  },
+  {
+   "id": "f5f6dfdb2c",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Welche Faktoren halten eine Anorexia nervosa aufrecht?",
+   "a": "Negatives Körperbild → strikte Restriktion und Gewichtskontrolle\npositive Verstärkung: Kontrollgefühl durch Restriktion, Anerkennung für Abnahme\nAngst vor Gewichtszunahme\nnegative Schemata („Ich bin nichts wert, wenn ich nicht dünn bin“)\nHunger-bedingte Essanfälle + Kompensation → verstärken Körperbild und gestörte Hunger-Sättigungs-Regulation",
+   "exam": true
+  },
+  {
+   "id": "5845803db3",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Was sind die „vier Säulen“ der Essstörungstherapie?",
+   "a": "1 Information, Ernährungstherapie und Gewichtszunahme\n2 Psychotherapie\n3 Einbezug von Partner:in/Familie\n4 Behandlung weiterer psychischer Störungen",
+   "exam": true
+  },
+  {
+   "id": "9fb1e9d167",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Wie wird die Anorexia nervosa behandelt (Hilbert & Rohrbach, 2012)?",
+   "a": "Psychotherapie erste Wahl, früh beginnen (hohes Chronifizierungsrisiko)\nempathisch statt vorwurfsvoll erklären, auf Folgen hinweisen\nErwachsene KVT, Kinder/Jugendliche familienbasierte Therapie (Schuldsorgen der Eltern aktiv entkräften)\nMotivational Interviewing, Gewichtsrestauration\nPhasen: 1 Motivation, Psychoedukation, Störungsmodell\n2 Einfluss von Perfektionismus, geringem Selbstwert, Affektregulationsdefiziten, interpersonellen Problemen\n3 Modifikation der Essstörungspathologie\n4 Rückfallprophylaxe",
+   "exam": true
+  },
+  {
+   "id": "fa930fe4d6",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Wie wird die Bulimia nervosa behandelt (Hilbert, 2012)?",
+   "a": "Antidepressiva in der Akutbehandlung bewährt\nmeist ambulant (außer Suizidalität, Selbstgefährdung, schwere Komorbidität, lange Wartezeit)\nKVT: 1 gesundes Essverhalten, Psychoedukation, Ernährungsprotokolle, strukturierte Esstage\n2 dysfunktionale Gedanken zu Figur/Gewicht/Essen ändern, Problemlösen, soziale Kompetenz, Auslöse-Nahrungsmittel wieder einbauen\n3 Stabilisierung, Transfer, Rückfallprophylaxe",
+   "exam": true
+  },
+  {
+   "id": "8d365b3e17",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Wann ist eine stationäre Behandlung von Essstörungen indiziert?",
+   "a": "Latente/akute Suizidalität\nkritischer Gewichtsverlust, BMI < 16 oder medizinische Komplikationen\nVersagen ambulanter Therapie\ngravierende Komorbidität\nmassiver Laxantien-/Diuretikaabusus\nlangjährige Chronifizierung\nausgeprägte soziale Isolation",
+   "exam": true
+  },
+  {
+   "id": "e216db8410",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Wie läuft eine Essbegleitung ab?",
+   "a": "1 vorher Einschätzung: Stimmung, Anspannung, Appetit/Hunger (0–10), Portionsgröße; Begleitung isst mit\n2 gemeinsames Essen, mind. 5 Min. achtsam, nicht über Probleme oder das Essen sprechen\n3 nachher: wie viel und wie konstruktiv gegessen, Sattheit (0–10), Rückmeldung ungünstigen Essverhaltens, kurze Besprechung"
+  },
+  {
+   "id": "e61937214b",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Fall: Eine 24-Jährige hat ca. 3× pro Woche Essanfälle mit großen Mengen, nimmt danach bis zu 200 Abführtabletten, treibt viel Sport, vermeidet Fettes, isst nach 18 Uhr nichts; Selbstwert hängt an Figur; aktuell BMI 25,3 (früher 15,4). Diagnose und Differenzialdiagnose?",
+   "a": "Symptome: Essanfälle mit Kontrollverlust, Purging (Laxantien), Sport, Restriktion, Körperbildstörung, Selbstwert an Figur gekoppelt, Versagensangst\nVerdacht: Bulimia nervosa F50.2 (Essanfälle > 2×/Woche, Gegensteuern, Angst vor Zunahme, kein Untergewicht)\nDD: Anorexie aktiver Typ (ausgeschlossen, da Normalgewicht; früher AN-Episode möglich), BED (ausgeschlossen wegen Kompensation), Depression\nSORKC: S Absage Traumjob/Stress → O negatives Körperbild, Perfektionismus → R Essanfall, dann Abführmittel → C kurzfristig Entlastung, langfristig Scham und Aufrechterhaltung",
+   "exam": true
+  },
+  {
+   "id": "b6c8cfb72b",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Fall: Eine 42-jährige Sozialarbeiterin (BMI 34) hat seit 16 zahlreiche Diäten gemacht, zuletzt 15 kg ab- und inzwischen 10 kg mehr zugenommen als vorher, und will nun „etwas Grundlegendes ändern“. Verdachtsdiagnose und Behandlungsplan?",
+   "a": "Symptome: Adipositas, Diätzyklen mit Jo-Jo-Effekt, körperliche Beschwerden, Leidensdruck\nVerdacht: Binge-Eating-Disorder abklären (Essanfälle ohne Kompensation erfragen) bzw. Adipositas\nPlan nach vier Säulen: Information/Ernährungstherapie, KVT (Essprotokolle, regelmäßiges Essen, Auslöser und Gedanken bearbeiten), Familie einbeziehen, Komorbidität (z. B. Depression) und körperliche Abklärung",
+   "exam": true
+  },
+  {
+   "id": "22595ae14e",
+   "topic": "VL 11 · Essstörungen",
+   "q": "Fall: Eltern einer 14-jährigen Patientin mit Anorexie fragen besorgt, ob sie „schuld“ seien und ob sie überhaupt mitkommen sollen. Was antwortest du?",
+   "a": "Familienbasierte Therapie gilt bei Kindern und Jugendlichen als am wirksamsten – Eltern sind wichtige Unterstützer\nSchuldsorgen aktiv entkräften: Entstehung ist multifaktoriell (Genetik, Vulnerabilität, Familie, Umwelt)\nfrüher Therapiebeginn wichtig wegen hohen Chronifizierungsrisikos und zehnfach erhöhter Mortalität"
+  },
+  {
+   "id": "7b1c85b79e",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Was ist eine Persönlichkeitsstörung, und wie grenzt sie sich von Persönlichkeit, Persönlichkeitsstil und Persönlichkeitsänderung ab?",
+   "a": "Persönlichkeit: zeitlich überdauernde Eigenschaften und Verhaltensweisen, die Reaktionen erklären und Vorhersagen erlauben\nPS: überdauerndes Muster von Erleben und Verhalten, deutlich abweichend von soziokulturellen Erwartungen, tiefgreifend und unflexibel, Beginn in Adoleszenz/frühem Erwachsenenalter, stabil, führt zu Leiden oder Beeinträchtigung\nvs. Stil: Unterschied in Ausprägung, Rigidität und Bedeutsamkeit der Konsequenzen\nvs. Persönlichkeitsänderung: PS besteht seit Kindheit/Adoleszenz (Diagnose aber erst ab 18)",
+   "exam": true
+  },
+  {
+   "id": "ad2e4bde21",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Welche allgemeinen Kriterien einer Persönlichkeitsstörung gibt es (ICD-10 G1–G6)?",
+   "a": "G1 dauerhafte Erlebens- und Verhaltensmuster, deutlich abweichend von kulturellen Normen, in mind. 1 Bereich (Kognition, Affektivität, Impulskontrolle/Bedürfnisbefriedigung, Beziehungen)\nG2 unflexibel, unangepasst in vielen Situationen\nG3 Leidensdruck oder nachteiliger Einfluss auf die Umwelt\nG4 stabil, lang, Beginn spätes Kindesalter/Adoleszenz\nG5 nicht durch andere psychische Störung erklärbar\nG6 nicht organisch verursacht\nDSM: mind. 2 Bereiche",
+   "exam": true
+  },
+  {
+   "id": "6e7ae7f391",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Ab welchem Alter darf man eine Persönlichkeitsstörung diagnostizieren?",
+   "a": "ICD-10: vor dem 16.–17. Lebensjahr „wahrscheinlich unangemessen“, nur wenn Mindestkriterien erfüllt sind und Muster situationsübergreifend mit Leistungseinbußen auftreten\nDSM-IV: auch bei Kindern/Jugendlichen, wenn Traits pervasiv und überdauernd sind, Symptome mind. 1 Jahr\nAusnahme antisoziale PS: erst ab 18, vorher Störung des Sozialverhaltens\nICD-11: Borderline-PS schon in der Adoleszenz"
+  },
+  {
+   "id": "ba9cabdd77",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Welche Persönlichkeitsstörungen gibt es, und welcher Stil liegt jeweils zugrunde („vom Stil zur Störung“)?",
+   "a": "Gewissenhaft → zwanghaft (Perfektion, Regeln)\nehrgeizig → narzisstisch (einzigartig, anspruchsvoll)\nexpressiv → histrionisch (dramatisch, Mittelpunkt)\nwachsam → paranoid (nachtragend, streitsüchtig)\nsprunghaft → Borderline (instabil, impulsiv, Suizidalität)\nanhänglich → dependent (abhängig, passiv)\nzurückhaltend → schizoid (kein Beziehungswunsch)\nselbstkritisch → selbstunsicher (vermeidend, gehemmt)\nsensibel → schizotypisch (Beziehungsideen, soziale Angst)\nabenteuerlich → antisozial (rücksichtslos, regelverletzend)",
+   "exam": true
+  },
+  {
+   "id": "ea24f45dee",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Wie teilt das DSM-5 Persönlichkeitsstörungen in Cluster ein?",
+   "a": "Cluster A „sonderbar, exzentrisch“: paranoid (Misstrauen), schizoid (Distanziertheit, eingeschränkter Ausdruck), schizotyp (soziales Unbehagen, Denkverzerrungen)\nCluster B „dramatisch, emotional, launisch“: antisozial (Rechte anderer verletzt), Borderline (Instabilität von Beziehungen, Selbstbild, Affekt; Impulsivität), histrionisch (übermäßige Emotionalität, Aufmerksamkeit), narzisstisch (Großartigkeit, Bewunderungsbedürfnis, wenig Empathie)\nCluster C „ängstlich“: ängstlich-vermeidend (Hemmung, Unzulänglichkeit), dependent (Unterwürfigkeit, Anklammern), zwanghaft (Ordnung, Perfektionismus, Kontrolle)",
+   "exam": true
+  },
+  {
+   "id": "b3db2f1bf7",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Wie stellt man nach ICD-11 eine Persönlichkeitsstörung fest?",
+   "a": "1 allgemeine PS einschätzen (liegt überhaupt eine vor?)\n2 Schweregrad\n3 Patterns/Stile: vorherrschende Persönlichkeitsmerkmale\nBorderline-PS seit ICD-11 bereits in der Adoleszenz diagnostizierbar"
+  },
+  {
+   "id": "ee46b7fc28",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Was bedeutet „Ich-Syntonie“, und warum ist sie bei Persönlichkeitsstörungen wichtig (Cal, 2012)?",
+   "a": "Ich-synton: Verhalten und Gedanken stimmen mit dem Selbstbild überein und werden als „normal“/zugehörig erlebt\nich-dyston: Symptome werden als fremd und störend erlebt (z. B. Ängste, Zwänge, Depression)\nPS sind ich-synton → Betroffene erleben ihre Symptome oft nicht als auffällig → Herausforderung für Diagnostik und Therapiemotivation",
+   "exam": true
+  },
+  {
+   "id": "5161e62f33",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Was kennzeichnet die Borderline-Persönlichkeitsstörung?",
+   "a": "Andauernde Instabilität in Emotionsregulation, Impulskontrolle, Beziehungen und Selbstbild\nhohe Sensitivität für emotionale Reize, hohe emotionale Intensität\nDissoziation: Auseinanderfallen von Wahrnehmung, Bewusstsein, Gedächtnis, Identität, Motorik\nUrsache: persönliche Voraussetzungen + i. d. R. traumatische Erlebnisse"
+  },
+  {
+   "id": "0eb4f3b354",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Welche dysfunktionalen Verhaltensmuster zeigen Menschen mit Borderline-PS zur Spannungsreduktion?",
+   "a": "Suizidalität, Ess-/Brechattacken, Hochrisikoverhalten (gegen emotionale Taubheit), Substanzmissbrauch, Fremdaggression\nSelbstverletzung bei 70–90 % der weiblichen BPS-Patientinnen\nMotive: Spannungsabbau, Dissoziation oder Leere beenden, Selbstbestrafung, Wunsch nach Zuwendung"
+  },
+  {
+   "id": "44cba2250b",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Was weiß man über selbstverletzendes Verhalten allgemein?",
+   "a": "Häufigkeit 2–14 %, am häufigsten in der Pubertät\nMädchen häufiger, beginnen 2–3 Jahre früher\nca. die Hälfte der BPS-Patient:innen verletzte sich schon im Grundschulalter\nassoziiert mit: beeinträchtigter Emotionsregulation, fehlenden Bewältigungsstrategien, Vernachlässigung, Missbrauch, Serotonin-Dysfunktion, selbstverletzenden Gleichaltrigen"
+  },
+  {
+   "id": "6cb8f7fcc0",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Warum ist die dissoziative Identitätsstörung (früher „multiple Persönlichkeit“) keine Persönlichkeitsstörung?",
+   "a": "Gehört in ICD-10 und DSM-5 zu den dissoziativen Störungen\nDIS: zwei oder mehr unterscheidbare Identitäten übernehmen die Kontrolle, Gedächtnislücken, Erleben als fragmentiert; meist schwere frühe Traumatisierung\nPS: stabile, wenn auch rigide Struktur; Identität verzerrt, nicht aufgespalten; keine abrupten Identitätswechsel oder Amnesien"
+  },
+  {
+   "id": "fa919d3122",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Was weiß man über Häufigkeit und Verlauf von Persönlichkeitsstörungen (Cal, 2012)?",
+   "a": "Prävalenz unbehandelt 5–15 %, bei Patient:innen in Behandlung 40–60 % (z. B. psychiatrisch: ängstlich-vermeidend 15 %, schizoid ca. 2 %)\nhohe Komorbidität (v. a. Angst, affektive Störungen), bei 60 % mehr als eine PS (eng: paranoid–schizotypisch)\nBeginn Kindheit/Adoleszenz/frühes Erwachsenenalter, tatsächliche Stabilität nur 40 %\nRemission: gering bei schizotypischer, hoch bei Borderline-PS\nPrävalenz sinkt mit dem Alter, affektive Merkmale bleiben teils",
+   "exam": true
+  },
+  {
+   "id": "89bde91bea",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Welche biologischen und psychosozialen Faktoren tragen zu Persönlichkeitsstörungen bei?",
+   "a": "Biologisch: Genotyp (Schätzungen bis 60 %, v. a. antisozial, schizotyp, selbstunsicher), prä-/peri-/postnatale Komplikationen, ängstliches, impulsives oder instabiles Temperament, serotonerge/noradrenerge Dysregulation, präfrontale Dysfunktion (antisozial, Borderline)\npsychosozial: frühe Traumata, Missbrauch, Vernachlässigung, interpersonelle Stressoren, überbehütender oder ablehnender Erziehungsstil, Familienanamnese (Angst, Depression, Suizid), fehlende soziale Unterstützung"
+  },
+  {
+   "id": "66439e2598",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Wie entstehen Persönlichkeitsstörungen nach Sachses Modell der doppelten Handlungsregulation?",
+   "a": "PS als Beziehungs-/Interaktionsstörungen\nMotivebene: authentische Beziehungsmotive (Anerkennung, Wichtigkeit, Autonomie)\nSchemata: durch unbefriedigte Motive entstandene negative Annahmen über sich/andere („Ich bin wertlos“)\nWiderspruch Motiv vs. Schema → internales Dilemma → gelöst auf der Spielebene durch manipulative Strategien (z. B. weinen für Aufmerksamkeit)\nkurzfristig wirksam, langfristig wenden sich andere ab → Strategien verstärkt, Schemata bestätigt",
+   "exam": true
+  },
+  {
+   "id": "405544c70b",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Wie erklärt die Schematherapie nach Young Persönlichkeitsstörungen?",
+   "a": "Maladaptive Schemata aus frühen negativen Erfahrungen: dysfunktionale Annahmen über Selbst, andere, Beziehungen\nSchemamodi = wechselnde Zustände: maladaptive Kindmodi (intensive negative Gefühle), dysfunktionale Elternmodi (Selbstabwertung, Druck), dysfunktionale Bewältigungsmodi (Vermeidung, Überkompensation, Unterwerfung), gesunder Erwachsener\nTherapie: Modi erkennen und verändern, Limited Reparenting, empathische Konfrontation, Imagination, Verhaltensexperimente",
+   "exam": true
+  },
+  {
+   "id": "17b7b29a0c",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Welche Rolle spielt Psychopharmakotherapie bei Persönlichkeitsstörungen?",
+   "a": "Nur unterstützend: Reduktion klar definierter Zielsymptome (z. B. affektive Symptome mit SSRI)\nKrisenintervention (z. B. massive Angst)\nBehandlung komorbider Störungen\nMethode der Wahl ist Psychotherapie"
+  },
+  {
+   "id": "d31cbf1ebf",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Was gilt für Psychotherapie bei Persönlichkeitsstörungen, und welche Behandlungshierarchie gibt es in der KVT (Cal, 2012)?",
+   "a": "Psychotherapie Methode der Wahl; deutlich besser als Wartekontrolle (26 % nach 1 Jahr ohne PS-Diagnose); längere Therapiedauer; Wirksamkeit v. a. für Borderline-, antisoziale, ängstlich-vermeidende PS belegt\nHierarchie: 1 akute Suizidalität/Fremdgefährdung\n2 Gefährdungen der Therapie (z. B. Nichterscheinen)\n3 Störungen der Verhaltenskontrolle (Wutausbrüche)\n4 Störungen des emotionalen Erlebens\n5 Probleme der Lebensgestaltung\ndazu Beziehungsaufbau, offene Psychoedukation, soziale Kompetenz, kognitive Umstrukturierung von Schemata",
+   "exam": true
+  },
+  {
+   "id": "c3948ece87",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Welche spezifischen, evaluierten Therapieverfahren gibt es für Persönlichkeitsstörungen?",
+   "a": "DBT (Linehan): für BPS entwickelt; Emotionsregulation, Dialektik aus Akzeptanz (Validierung) und Veränderung (Skills); Einzeltherapie, Skillstraining, Telefoncoaching, Supervision\nTFP (Kernberg): Identitätsdiffusion, Arbeit an der Übertragung, Integration abgespaltener Anteile\nMBT (Bateman & Fonagy): Mentalisieren fördern, nicht-wissende Haltung, affektfokussiertes Fragen\nSchematherapie (Young)\nsonst keine evaluierten Konzepte (z. B. nicht für narzisstische PS)",
+   "exam": true
+  },
+  {
+   "id": "7177f6f0dc",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Zusammenhang: Warum ist die Therapie von Persönlichkeitsstörungen oft schwierig und langwierig?",
+   "a": "PS sind ich-synton → wenig Änderungsbedarf, Anlass oft Druck von außen\nInteraktionsstrategien (Spielebene) zeigen sich auch in der Therapiebeziehung\ntief verankerte Schemata aus frühen Erfahrungen\ndaher klare Regeln/Therapieverträge, Hierarchie der Ziele, längere Therapiedauer"
+  },
+  {
+   "id": "4367f3ee33",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Fall: K. (45) hat ein starkes Bedürfnis nach Kontrolle und Ordnung, ist extrem detailverliebt, erwartet dieselben Standards von anderen, kann nicht delegieren und nimmt sich keine Freizeit. L. (28) idealisiert und entwertet ihren Partner, hat Angst vor dem Verlassenwerden, verletzt sich selbst und handelt impulsiv. Zuordnung?",
+   "a": "K.: zwanghafte (anankastische) PS – Perfektionismus, Kontrolle, Rigidität, Cluster C\nL.: Borderline-PS (emotional instabil) – instabile Beziehungen, Idealisierung/Entwertung, Verlassenheitsangst, Selbstverletzung, Impulsivität, Cluster B",
+   "exam": true
+  },
+  {
+   "id": "80f39db62a",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Fall: M. (35, Manager) hält sich für einzigartig, erwartet ständig Bewunderung, reagiert auf Kritik wütend und kränkbar und achtet kaum auf Bedürfnisse seiner Partnerin. S. (30, Schauspielerin) muss im Mittelpunkt stehen, kleidet sich auffällig, schildert alles dramatisch, flirtet, hat oberflächliche Beziehungen. Zuordnung?",
+   "a": "M.: narzisstische PS – Großartigkeit, Bewunderungsbedürfnis, Kränkbarkeit, mangelnde Empathie\nS.: histrionische PS – Aufmerksamkeitssuche, übertriebene Emotionalität, Dramatisierung, sexualisiertes Verhalten, oberflächliche Beziehungen\nbeide Cluster B",
+   "exam": true
+  },
+  {
+   "id": "03cd3c81af",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Fall: Zwei Kolleg:innen in einer Marketingagentur: L. ist gewissenhaft, perfektionistisch und kontrolliert gern, hat aber stabile Beziehungen und kann sich nach Fehlern flexibel anpassen. M. hält sich für überlegen, wertet Kritik und andere ab, hat wiederholte Konflikte, sieht die Ursachen nur bei anderen und kommt nur auf Druck des Arbeitgebers. Stil oder Störung?",
+   "a": "L.: Persönlichkeitsstil (gewissenhaft) – keine Störung, da flexibel, kein Leiden, keine Beeinträchtigung\nM.: Hinweise auf narzisstische PS – rigide, tiefgreifend, erhebliche berufliche und private Beeinträchtigung\nM. zeigt Ich-Syntonie: kaum Problembewusstsein, wenig Änderungsbedarf",
+   "exam": true
+  },
+  {
+   "id": "46151f68c4",
+   "topic": "VL 12 · Persönlichkeitsstörungen",
+   "q": "Fall: Eine 18-Jährige kommt nach Suizidversuch und Psychiatrieaufenthalt: gedrückte Stimmung, abendliche plötzliche Stimmungseinbrüche, Spannungsabbau durch Essanfälle mit Erbrechen und Selbstverletzung (Schneiden, Vereisen), innere Leere, Selbsthass, Auf und Ab in Freundschaften. Diagnosen und Therapieempfehlung?",
+   "a": "Symptome: affektive Instabilität, Anspannung, Selbstverletzung, Suizidversuch, Essanfälle mit Erbrechen, Leere, Selbsthass, instabile Beziehungen, Beginn frühe Pubertät\nVerdacht: emotional instabile (Borderline-)PS; komorbid schwere depressive Episode, Bulimia nervosa\nTherapie: DBT – für BPS entwickelt, gut evidenzbasiert; Skills zur Spannungsregulation statt Selbstverletzung, Validierung + Veränderung, Einzel, Skillsgruppe, Telefoncoaching; oberste Priorität Suizidalität",
+   "exam": true
   }
  ],
  "dozent": "Julianna Gehrig, M. Sc. (VL 1–3, 13) · Cosima Zanker, M. Sc. (VL 4–12)",

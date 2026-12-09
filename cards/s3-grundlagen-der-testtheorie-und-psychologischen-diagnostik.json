@@ -478,6 +478,309 @@
    "topic": "VL 5 · Testkonstruktion im Überblick",
    "q": "Fall: Die Hochschule will sehr schnell screenen und bietet nur 5 Minuten Testzeit. Was bedeutet das für Testlänge und Messgenauigkeit des Verfahrens?",
    "a": "Kurze Testlänge senkt Ermüdung und erhöht die Teilnahmebereitschaft, mindert aber die Messgenauigkeit (Reliabilität)\nfür Screening akzeptabel, für Individualdiagnostik meist zu ungenau\nKompromiss: eng definierte Konstrukte mit wenigen, trennscharfen Items."
+  },
+  {
+   "id": "5f6b8f8469",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Welche Konstruktionsstrategien der Itemformulierung unterscheidet die Vorlesung?",
+   "a": "Intuitive (induktive) Strategie\nrationale (deduktive) Strategie\nkriteriumsorientierte (externale) Strategie\nfaktorenanalytische (internale) Strategie.",
+   "exam": true
+  },
+  {
+   "id": "8ba351d61f",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Was kennzeichnet die faktorenanalytische (internale) Konstruktionsstrategie?",
+   "a": "Oft ergänzend zur rationalen Strategie\nstatistischer Nachweis: hohe Korrelationen innerhalb von Teilgruppen von Items\ngeringe Korrelationen in Abgrenzung zu anderen Teilgruppen.",
+   "exam": true
+  },
+  {
+   "id": "8874256cc9",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Welche Aufgaben haben Testentwickelnde zu erledigen, bevor sie Items konstruieren (Klausurfrage)?",
+   "a": "Merkmal spezifizieren (latentes Merkmal, Charakterisierung, Stabilität, uni-/multidimensional)\nTestart festlegen\nGeltungsbereich und Zielgruppe\nTestlänge und -zeit\nTestadministration\nstruktureller Testaufbau\nKonstrukt mit wissenschaftlich fundierter Quelle definieren."
+  },
+  {
+   "id": "74fddae19b",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Welche Aufgabeninhalte (Itemarten) unterscheidet die Vorlesung?",
+   "a": "Selbstbeschreibung („Ich lache oft“)\nFremdbeschreibung („Meine Freunde halten mich für eine tüchtige Person“)\nbiografische Fakten („Ich habe mehrmals Abenteuerurlaube gemacht“)\nTrait-/Eigenschaftszuschreibung („Ich bin ein sehr spontaner Typ“)\nMotivation\nWünsche und Interessen\nEinstellungen und Meinungen.",
+   "exam": true
+  },
+  {
+   "id": "2f1d695dfd",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Worauf ist bei der Itemformulierung zu achten?",
+   "a": "Klarheit der Sprache hat oberste Priorität\npositiv formulieren, Negationen vermeiden\nklare Satzkonstruktion\nkeine Fachbegriffe/Abkürzungen\nkeine Universalausdrücke („immer“, „nie“, „alle“)\nSchwieriges vorab definieren\nMehrdeutigkeit vermeiden\nkeine Verknüpfung mehrerer Aussagen\nVorwissen und Sprachniveau der Zielgruppe anpassen\nHäufigkeit/Intensität zum Antwortformat passend\nZeitspanne präzisieren.",
+   "exam": true
+  },
+  {
+   "id": "eafb5113ff",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Warum ist „Ich rauche häufig“ mit der Skala „trifft zu“ ungünstig?",
+   "a": "Häufigkeitsangabe im Item passt nicht zur Zustimmungsskala\nbesser direkt fragen: „Wie häufig rauchen Sie?“\nebenso Zeitspanne präzisieren: statt „In letzter Zeit war ich häufig beim Sport“ besser „Wie oft waren Sie im letzten Monat beim Sport?“"
+  },
+  {
+   "id": "dd82eff210",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Wie sind Beurteilungsaufgaben in Persönlichkeitsverfahren aufgebaut?",
+   "a": "Aussage/Statement als Aufgabenstamm\nGrad der Zustimmung/Ablehnung = Indikator für die Merkmalsausprägung\nkontinuierliche vs. diskrete Beurteilungsskala\nAuswertung nach Punkteschlüssel\nAnalogskalen auf dem Vormarsch, v. a. PC-gestützt."
+  },
+  {
+   "id": "1c5e6794eb",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Wie viele Antwortstufen sind sinnvoll?",
+   "a": "Ab mehr als 7 Stufen kein Erkenntnisgewinn\nbeste Reliabilität und Validität bei 5–7 Stufen (Bortz & Döring, 2016)\nbei wenigen Stufen ist die Tendenz zu extremen Antworten stärker (Moors et al., 2014).",
+   "exam": true
+  },
+  {
+   "id": "251f268fad",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Warum ist eine neutrale Mittelkategorie problematisch?",
+   "a": "Wird oft als Ausweichoption gewählt: Wortlaut unpassend, Frage nicht verstanden, Antwort verweigert, Antwort unbekannt\nggf. Tendenz zur Mitte („typische“ Personen antworten mittig)\nLösung: „Weiß nicht“ separat anbieten, dann erfüllt die Mitte ihre Funktion\naber: „Weiß nicht“ kann Testergebnis unbrauchbar machen (zu wenig merkmalsbezogene Information).",
+   "exam": true
+  },
+  {
+   "id": "d51e5fac5b",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Welche Entscheidungshilfen gibt es für die Wahl des Aufgabentyps?",
+   "a": "Leichte Verständlichkeit\neinfache Durchführbarkeit\nkurze Bearbeitungszeit\ngeringer Material-/Papierverbrauch\nleichte Auswertbarkeit\ngeringe Häufigkeit von Zufallslösungen."
+  },
+  {
+   "id": "9417edd861",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Was umfasst der Projektauftrag Skalenentwicklung (Flourishing im Hochschulkontext)?",
+   "a": "Teams à 2: Screening der Voraussetzungen für Flourishing bei Studierenden auf Basis von PERMA\ntheoretisch fundierte Konstruktdefinition\n8–10 Items + Antwortformat\nValidierungsstrategie\nErprobung an mind. N = 30\nKennwertanalyse (Reliabilität, Validität)\nNormierungsvorgehen (ohne Berechnung)\nPräsentation, anrechenbar mit 10 Klausurpunkten."
+  },
+  {
+   "id": "0207d9b2f8",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Zusammenhang: Wie hängen Antwortformat und Güte eines Verfahrens zusammen?",
+   "a": "Zu viele Stufen bringen keine Information, zu wenige fördern Extremantworten\n5–7 Stufen liefern die beste Reliabilität und Validität\nMittelkategorie bzw. „Weiß nicht“ kann merkmalsbezogene Information kosten."
+  },
+  {
+   "id": "dcaf3d38fe",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Fall: Formuliere das Item „Ich lache oft“ als Fremdbeschreibung und nenne zwei Formulierungsfehler, die du dabei vermeidest.",
+   "a": "Z. B. „Meine Freunde finden, dass ich oft lache“\nvermeiden: Universalausdrücke („immer“), Negationen, mehrere Aussagen in einem Item, Fachbegriffe.",
+   "exam": true
+  },
+  {
+   "id": "a43f9e5b15",
+   "topic": "VL 6 · Testtheorie II: Skalenkonstruktion & Itemformulierung",
+   "q": "Fall: Ein Item lautet „Ich bin nie unglücklich und habe immer gute Laune.“ Was ist daran problematisch?",
+   "a": "Negation („nie unglücklich“)\nUniversalausdrücke („nie“, „immer“)\nzwei Aussagen verknüpft → nicht eindeutig zu beantworten\nbesser: „Ich habe gute Laune.“ als eigenes Item."
+  },
+  {
+   "id": "dbca2dac62",
+   "topic": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+   "q": "Fall: (Klausurfrage) Du entwickelst ein Persönlichkeitsinventar, das Interesse für Psychologie misst. Wie sehen die Konstruktionsstrategien konkret aus?",
+   "a": "Rational/deduktiv: aus einer Theorie bzw. Definition des Interesses Items ableiten\nintuitiv/induktiv: Items aus Erfahrung und Plausibilität formulieren\nkriteriumsorientiert: Items wählen, die Gruppen mit/ohne Interesse (z. B. Psychologie-Studierende vs. andere) trennen\nfaktorenanalytisch: Items statistisch zu homogenen Teilgruppen bündeln\nWahl begründen.",
+   "exam": true
+  },
+  {
+   "id": "80e14bbcae",
+   "topic": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+   "q": "Fall: (Klausurfrage) Nenne für das Inventar „Interesse für Psychologie“ je ein Item in Selbst- und Fremdbeschreibung.",
+   "a": "Selbstbeschreibung: „Ich lese gern Artikel über psychologische Themen.“\nFremdbeschreibung: „Meine Freunde halten mich für jemanden, der sich für Psychologie interessiert.“"
+  },
+  {
+   "id": "1f76f42b6a",
+   "topic": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+   "q": "Wie sieht die Validierungsstrategie im Skalenprojekt aus?",
+   "a": "Mind. zwei Skalen zur Konstruktvalidierung: eine konvergente und eine diskriminante\nevtl. eine Idee zur Kriteriumsvalidierung\nInhaltsvalidität über Austausch mit einer anderen Kleingruppe (Pflichtbestandteil der Präsentation).",
+   "exam": true
+  },
+  {
+   "id": "3ed97afe28",
+   "topic": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+   "q": "Fall: (Klausurfrage) Du hast ein neues Verfahren zur Belastbarkeit von Studierenden entwickelt. Wie sieht die Validierungsstrategie aus?",
+   "a": "Inhaltsvalidität: Expertenurteil über die Items\nkonvergente Validität: hohe Korrelation mit einem etablierten Verfahren zu einem ähnlichen Konstrukt\ndiskriminante Validität: geringe Korrelation mit einem unähnlichen Konstrukt\nggf. Kriteriumsvalidität: Zusammenhang mit einem Außenkriterium.",
+   "exam": true
+  },
+  {
+   "id": "18418d1a50",
+   "topic": "VL 7 · Antwortformate, Validierungsstrategie & Start Diagnostikprojekt",
+   "q": "Welche nächsten Schritte hat das Projekt mit SoSci Survey?",
+   "a": "Benutzerkonto und Untersuchung anlegen\nerste Items erstellen\nAugenscheinvalidität mit anderer Kleingruppe prüfen, finale Items festlegen\nkonvergente/diskriminante Skalen ergänzen\nProbelauf am 10.11.\nErprobung an mind. N = 30 bis 17.11."
+  },
+  {
+   "id": "21f6afbfd7",
+   "topic": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+   "q": "Welche Schritte stehen zwischen Itemformulierung und Datenerhebung?",
+   "a": "Austausch mit anderer Kleingruppe zur Inhaltsvalidität\nEntscheidung über finale Items\nProgrammierung von Fragebogen und Validierungsskalen\nProbelauf (Pretest)\nerst wenn der gelingt: Pilotstudie."
+  },
+  {
+   "id": "9c23a3c9fe",
+   "topic": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+   "q": "Wie läuft der technische Funktionstest (Pretest) eines Online-Fragebogens ab?",
+   "a": "Alle zu erhebenden Variablen bereitlegen (neue Skala, Validierungsskalen, Soziodemografie)\nFragebogen auf Reihenfolge, Vollständigkeit und „Warnings“ prüfen\nVariablen-Übersicht prüfen\nPretest-Link erzeugen und über zwei Browser selbst teilnehmen, Eingaben notieren\nerhobene Daten mit den Notizen abgleichen\nerst dann Befragung starten.",
+   "exam": true
+  },
+  {
+   "id": "02023ec684",
+   "topic": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+   "q": "Was ist vor dem Start der Befragung noch zu tun?",
+   "a": "Alle Angaben unter Vorbereitung prüfen\nTestdaten unbedingt löschen\nBefragungszeitraum festlegen\nLink generieren, Einladungen versenden\nDatendownload ausprobieren."
+  },
+  {
+   "id": "db1878e34a",
+   "topic": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+   "q": "Zusammenhang: Warum gehört der Pretest zur Güte eines Verfahrens?",
+   "a": "Prüft, ob alle Variablen vollständig und korrekt gespeichert werden\nfehlerhafte Erhebung würde jede spätere Itemanalyse und Validierung entwerten\nder Abgleich von eingegebenen und gespeicherten Daten sichert die Auswertungsgrundlage."
+  },
+  {
+   "id": "d258e135d1",
+   "topic": "VL 8–9 · Items finalisieren, Inhaltsvalidität & Pretest",
+   "q": "Fall: Beim Pretest stimmen deine notierten Eingaben nicht mit den gespeicherten Daten überein. Was tust du?",
+   "a": "Befragung nicht starten\nProgrammierung und Variablen-Übersicht prüfen, Fehler beheben\nPretest wiederholen, bis die Daten übereinstimmen\nTestdaten vor dem Start löschen."
+  },
+  {
+   "id": "11a62402d8",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Welche Schritte umfasst die Testanalyse?",
+   "a": "Datenmatrix erstellen\nItemschwierigkeiten analysieren\nItemvarianzen bestimmen\nvorläufigen Testwert bestimmen\nTrennschärfeanalyse\nItemselektion nach Schwierigkeit und Trennschärfe\nTestwertbestimmung und Itemhomogenität\ndanach Validitätsstrategie prüfen (konvergent, diskriminant, evtl. Kriterium).",
+   "exam": true
+  },
+  {
+   "id": "38ebeecd91",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Was bedeutet Itemschwierigkeit bei Leistungs- und bei Persönlichkeitstests?",
+   "a": "Leistung: schwer = viele lösen falsch, leicht = viele lösen richtig\nPersönlichkeit: schwer = wenige antworten in Schlüsselrichtung, leicht = viele antworten in Schlüsselrichtung\nRange 0–100\nangestrebt mittlere Schwierigkeit (40–60), ideal 50, beibehalten 20–80.",
+   "exam": true
+  },
+  {
+   "id": "74699535d1",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Formel: Wie berechnet man die Schwierigkeit bei zweistufigen Antworten?",
+   "a": "Si = 100 × NRi / N\nNRi = Anzahl der Personen, die in Schlüsselrichtung geantwortet haben\nN = Gesamtzahl\nje mehr in Schlüsselrichtung, desto höher Si (= leichter).",
+   "exam": true
+  },
+  {
+   "id": "f24bab6204",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Formel: Wie berechnet man die Schwierigkeit bei mehrstufigen Antworten?",
+   "a": "Si = ȳi / (k − 1) × 100\nȳi = Mittelwert des Items, Antworten kodiert von 0 bis k−1\nk = Anzahl der Antwortstufen\nniedrigster Wert muss 0 sein, negativ gepolte Items vorher umkodieren.",
+   "exam": true
+  },
+  {
+   "id": "dd61515f48",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Rechenweg: N = 100, 85 Personen antworten in Schlüsselrichtung. Schwierigkeit?",
+   "a": "Si = 100 × 85 / 100 = 85\neher leichtes Item (über 80)."
+  },
+  {
+   "id": "12283be2d2",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Rechenweg: 5-stufige Skala, Itemmittelwert 3,75. Schwierigkeit?",
+   "a": "k − 1 = 4\nSi = 3,75 / 4 × 100 = 93,75\nsehr leichtes Item."
+  },
+  {
+   "id": "e1d8a2fd11",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Wie hängen Schwierigkeit und Itemvarianz zusammen?",
+   "a": "Itemvarianz = Differenzierungsfähigkeit eines Items\ndurch die Schwierigkeit begrenzt\nmittlere Schwierigkeit erlaubt viele Differenzierungen\nextreme Schwierigkeit: kaum Differenzierung möglich."
+  },
+  {
+   "id": "bf9d376198",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Was ist die Trennschärfe?",
+   "a": "Korrelation eines Items mit dem Summenwert der übrigen Items\ngibt an, wie gut das Item zwischen Personen mit hohen und niedrigen Testwerten trennt\nRange −1 bis +1\n0 bzw. negativ: Item bildet etwas anderes ab (evtl. falsch verstanden)\nbraucht vorläufigen Gesamtwert.",
+   "exam": true
+  },
+  {
+   "id": "50ddc622a0",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Warum nutzt man die korrigierte (part-whole-korrigierte) Trennschärfe?",
+   "a": "Bivariate Korrelation enthält das Item selbst im Gesamtwert → Überschätzung (Beispiel .88)\nkorrigiert wird das Item herausgerechnet → tatsächliche Trennschärfe (Beispiel .69)\nin Jamovi: Item-Rest-Korrelation."
+  },
+  {
+   "id": "eb2e20c250",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Nach welchen Kriterien werden Items selektiert?",
+   "a": "Mittlere Schwierigkeit bevorzugen; leichtere/schwerere nur, wenn auch extreme Ausprägungen unterschieden werden sollen\nSchwierigkeit 0 oder 100 ausschließen\nTrennschärfe nahe 0 oder negativ ausschließen\nideal Trennschärfe > .30\nsind fast alle nahe 0: Hinweis auf Mehrdimensionalität → Faktorenanalyse.",
+   "exam": true
+  },
+  {
+   "id": "c1ff44cc6c",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Wie prüft man Trennschärfe und Reliabilität in Jamovi?",
+   "a": "Analysen → Faktor → Reliabilitätsanalyse\nSkalenebene: Cronbachs Alpha (interne Konsistenz)\nItemebene: Alpha, wenn Item entfernt wird, und Item-Rest-Korrelation (= Trennschärfe)\ninvertierte Items kenntlich machen."
+  },
+  {
+   "id": "976db193e2",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Wie wird der Testwert (Summenscore) gebildet?",
+   "a": "Summe aller verbliebenen Items (Rohwert) oder Summe geteilt durch Itemanzahl (Mittelwert)\nvorher Einzelitems umkodieren."
+  },
+  {
+   "id": "5a10d30000",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Wie wird die Validität des neuen Verfahrens geprüft?",
+   "a": "Summenscore der neuen Skala korrelieren mit dem Summenscore der konvergenten Skala (hohe Korrelation erwartet)\nund mit dem der diskriminanten Skala (geringe Korrelation erwartet)\nInterpretation wie in Statistik."
+  },
+  {
+   "id": "326abad496",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Zusammenhang: Wie hängen Schwierigkeit, Trennschärfe und Reliabilität zusammen?",
+   "a": "Extreme Schwierigkeit → geringe Itemvarianz → kaum Differenzierung\ntrennscharfe Items messen dasselbe wie die Gesamtskala → höhere interne Konsistenz (Cronbachs Alpha)\nItemselektion nach beiden Kennwerten verbessert die Skala."
+  },
+  {
+   "id": "b223c5981c",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Fall: (Klausuraufgabe) Item mit Mittelwert 3,9 auf 5-stufiger Skala, Trennschärfe .70. Schwierigkeit berechnen, bewerten, beibehalten?",
+   "a": "Si = 3,9 / 4 × 100 = 97,5\nsehr leicht, außerhalb 20–80 → kaum Differenzierung\nTrennschärfe .70 gut (> .30)\nEntscheidung: eher eliminieren oder überarbeiten, da fast alle in Schlüsselrichtung antworten; behalten nur, wenn sehr niedrige Ausprägungen erkannt werden sollen.",
+   "exam": true
+  },
+  {
+   "id": "4ef94035c7",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Fall: Ein Item deiner Skala hat eine korrigierte Trennschärfe von −.15. Wie interpretierst du das, und was tust du?",
+   "a": "Item misst etwas anderes als die übrige Skala oder wurde anders herum verstanden\nprüfen, ob es negativ gepolt ist und umkodiert werden muss\nsonst ausschließen."
+  },
+  {
+   "id": "855aadc7ef",
+   "topic": "VL 10 · Itemanalyse: Schwierigkeit, Trennschärfe, Itemselektion",
+   "q": "Fall: Item 1 hat auf einer 6-stufigen Skala (0–5) einen Mittelwert von 4,4. Schwierigkeit?",
+   "a": "k − 1 = 5\nSi = 4,4 / 5 × 100 = 88\nleichtes Item, oberhalb des Bereichs 20–80."
+  },
+  {
+   "id": "9d31d7e411",
+   "topic": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+   "q": "Was ist zum LPP für die Klausur angekündigt?",
+   "a": "Linc Personality Profiler (LPP) ausdrücklich klausurrelevant\nVortrag des LINC Instituts am 01.12.\nvorab selbst ausgefüllt, Ergebnisreport liegt vor\nVergleich mit DISC bzw. Typentest.",
+   "exam": true
+  },
+  {
+   "id": "169e1ef187",
+   "topic": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+   "q": "Wie bewertet man ein Persönlichkeitsverfahren wie den LPP?",
+   "a": "Anhand der Bewertungskriterien des Diagnostik- und Testkuratoriums (2023)\nGütekriterien prüfen (Objektivität, Reliabilität, Validität, Normierung)\nzu einer finalen Einschätzung kommen, z. B. ob man ihn als Personalverantwortliche einkaufen würde.",
+   "exam": true
+  },
+  {
+   "id": "696249b21f",
+   "topic": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+   "q": "Was ist der NERIS Type Explorer, und wie wird er im Kurs genutzt?",
+   "a": "Kostenfrei verfügbarer Typentest im Internet\nsoll laut eigener Angabe wie der 16-PF über Persönlichkeitsmerkmale Auskunft geben\nwird anhand der DTK-Kriterien hinsichtlich seiner Güte bewertet."
+  },
+  {
+   "id": "dea56cd123",
+   "topic": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+   "q": "Zusammenhang: Warum reicht „schon viel Gutes gehört“ nicht für die Auswahl eines Verfahrens?",
+   "a": "Entscheidung muss sich auf geprüfte Güte stützen (DTK-Kriterien: Reliabilität, Validität, Normierung)\nBekanntheit oder Erfahrungsberichte ersetzen keine Gütenachweise."
+  },
+  {
+   "id": "fe5c93f555",
+   "topic": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+   "q": "Fall: Ein Vorgesetzter will zur Auswahl von Führungskräften den 16-PF statt des LPP, weil er „schon so viel Gutes gehört“ hat. Wie argumentierst du?",
+   "a": "Beide Verfahren systematisch anhand der DTK-Kriterien bewerten\nReliabilität, Validität (v. a. für Führungserfolg), Normen für die Zielgruppe vergleichen\nEntscheidung für das Verfahren mit besserer belegter Güte und Passung zur Fragestellung.",
+   "exam": true
+  },
+  {
+   "id": "313e718c55",
+   "topic": "VL 11 · LPP, Typentest & Bewertung von Verfahren",
+   "q": "Fall: Eine Freundin hat ihr LPP-Profil erhalten und fühlt sich in einer Dimension gar nicht beschrieben. Was empfiehlst du?",
+   "a": "Profil reflektieren und Fremdfeedback einholen (Welche Merkmale sehen andere?)\nTestwert als Schätzung mit Messfehler verstehen\nErgebnis nicht als absolute Wahrheit nehmen."
   }
  ],
  "dozent": "Prof. Dr. Bianca Ksienzyk-Kreuziger",

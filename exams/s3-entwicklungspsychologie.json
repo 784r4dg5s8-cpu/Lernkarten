@@ -1,0 +1,680 @@
+{
+  "deck": "s3-entwicklungspsychologie",
+  "aufgaben": [
+    {
+      "id": "ew-v1-01",
+      "vl": 1,
+      "thema": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4.0,
+      "frage": "Definieren Sie den Begriff Entwicklung und erläutern Sie die Plastizität der Entwicklung an einem Beispiel.",
+      "loesung": "Relativ überdauernde, intraindividuelle, miteinander zusammenhängende Veränderungen im Erleben und Verhalten über die Zeit // Plastizität: Anpassungsfähigkeit, Entwicklung ist formbar durch Lernen/Erfahrung; lebenslang, früh besonders groß, mit biologischen Grenzen // Beispiel: neue Sprache, Reha nach Hirnverletzung, kognitives Training im Alter.",
+      "kriterien": [
+        {
+          "text": "Definition: relativ überdauernd, intraindividuell, zusammenhängend",
+          "punkte": 2,
+          "stichworte": [
+            "überdauernd",
+            "intraindividuell",
+            "zusammenh",
+            "veränderung"
+          ]
+        },
+        {
+          "text": "Plastizität: formbar durch Lernen/Erfahrung, lebenslang, früh größer, biologische Grenzen",
+          "punkte": 1.5,
+          "stichworte": [
+            "formbar",
+            "lebenslang",
+            "früh",
+            "grenze",
+            "anpass"
+          ]
+        },
+        {
+          "text": "Passendes Beispiel",
+          "punkte": 0.5,
+          "stichworte": [
+            "sprache",
+            "rehabilitation",
+            "training",
+            "alter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v1-02",
+      "vl": 1,
+      "thema": "VL 1 · Einführung & Grundlagen der Entwicklungspsychologie",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 4,
+      "frage": "Erläutern Sie den heutigen Konsens zur Anlage-Umwelt-Debatte und unterscheiden Sie endogene und exogene Entwicklungsfaktoren.",
+      "loesung": "Nature (Gene, biologische Grundlagen, Temperament) und Nurture (Familie, Kultur, Erfahrung) // Konsens: Wechselwirkung, Umwelt beeinflusst Genaktivität (Epigenetik) // endogen: genetische Prozesse, Reifung, neuronale Entwicklung; exogen: Umwelt, Lernen, soziale Interaktion.",
+      "kriterien": [
+        {
+          "text": "Nature vs. Nurture benannt",
+          "punkte": 1,
+          "stichworte": [
+            "gen",
+            "anlage",
+            "umwelt",
+            "nature",
+            "nurture"
+          ]
+        },
+        {
+          "text": "Konsens Wechselwirkung inkl. Epigenetik",
+          "punkte": 1,
+          "stichworte": [
+            "wechselwirk",
+            "epigenet",
+            "zusammenspiel"
+          ]
+        },
+        {
+          "text": "Endogen vs. exogen mit Beispielen",
+          "punkte": 2,
+          "stichworte": [
+            "endogen",
+            "exogen",
+            "reifung",
+            "lernen",
+            "sozial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v2-01",
+      "vl": 2,
+      "thema": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Erklären Sie die drei pränatalen Stadien. Warum gilt das Embryonalstadium als kritischste Phase und was bedeutet „Timing ist oft wichtiger als Dosis“?",
+      "loesung": "Zygotenstadium (1.–2. Woche): Befruchtung, Einnistung, Zellteilung // Embryonalstadium (3.–8. Woche): Anlage aller Hauptorgane → kritischste Phase für Teratogene // Fötalstadium (ab 9. Woche): Reifung, Wachstum, Sinne, Gehirnwachstum // Timing: Wirkung hängt vom Zeitpunkt ab – embryonal strukturelle, fötal funktionelle Schäden (z. B. Thalidomid).",
+      "kriterien": [
+        {
+          "text": "Drei Stadien mit Zeitraum und Merkmalen",
+          "punkte": 3,
+          "stichworte": [
+            "zygot",
+            "embryo",
+            "föt",
+            "woche"
+          ]
+        },
+        {
+          "text": "Embryonalstadium kritisch wegen Organanlage",
+          "punkte": 1,
+          "stichworte": [
+            "organ",
+            "teratogen",
+            "kritisch"
+          ]
+        },
+        {
+          "text": "Timing-Prinzip: strukturell vs. funktionell",
+          "punkte": 2,
+          "stichworte": [
+            "zeitpunkt",
+            "timing",
+            "strukturell",
+            "funktionell",
+            "kritische fenster"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v2-02",
+      "vl": 2,
+      "thema": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5.0,
+      "frage": "Was ist Epigenetik? Erläutern Sie zwei empirische Belege aus der Vorlesung und die DOHaD-Hypothese.",
+      "loesung": "Veränderung der Genexpression ohne Änderung der DNA-Sequenz (Methylierung, Histonmodifikation) // Belege: Meaney (Fürsorge → gedämpfte Stressreaktion), Dutch Hunger Winter (Übergewicht/Diabetes), Yehuda 9/11 (Cortisol) // DOHaD: pränatale Mangelernährung programmiert Risiko für Herzerkrankungen im Erwachsenenalter.",
+      "kriterien": [
+        {
+          "text": "Definition Epigenetik",
+          "punkte": 1.5,
+          "stichworte": [
+            "genexpression",
+            "dna-sequenz",
+            "methylierung",
+            "an- und abgeschaltet",
+            "abgeschaltet"
+          ]
+        },
+        {
+          "text": "Zwei Belege korrekt",
+          "punkte": 2,
+          "stichworte": [
+            "meaney",
+            "hunger",
+            "yehuda",
+            "9/11",
+            "ratte"
+          ]
+        },
+        {
+          "text": "DOHaD korrekt",
+          "punkte": 1.5,
+          "stichworte": [
+            "dohad",
+            "developmental origins",
+            "herz",
+            "pränatal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v2-03",
+      "vl": 2,
+      "thema": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Beschreiben Sie die vier Bindungsmuster nach Ainsworth (Verhalten, Häufigkeit, Elternverhalten). Welches gilt als Risikofaktor für spätere Psychopathologie?",
+      "loesung": "Sicher 60–70 %: sichere Basis, Freude bei Rückkehr – feinfühlige BP // unsicher-vermeidend 15–20 %: indifferent, meidet Nähe – zurückweisende BP // unsicher-ambivalent 10–15 %: Klammern, Wut, kaum tröstbar – inkonsistente BP // desorganisiert 5–10 %: widersprüchlich, Einfrieren – Traumatisierung // Risikofaktor: desorganisiert (Main & Hesse; Lyons-Ruth, 1996).",
+      "kriterien": [
+        {
+          "text": "Sicher korrekt",
+          "punkte": 1,
+          "stichworte": [
+            "sicher",
+            "sichere basis",
+            "feinfühl"
+          ]
+        },
+        {
+          "text": "Unsicher-vermeidend korrekt",
+          "punkte": 1,
+          "stichworte": [
+            "vermeid",
+            "zurückweis"
+          ]
+        },
+        {
+          "text": "Unsicher-ambivalent korrekt",
+          "punkte": 1,
+          "stichworte": [
+            "ambivalent",
+            "inkonsist",
+            "klammer"
+          ]
+        },
+        {
+          "text": "Desorganisiert korrekt",
+          "punkte": 1,
+          "stichworte": [
+            "desorganis",
+            "einfrier",
+            "trauma"
+          ]
+        },
+        {
+          "text": "Desorganisiert als Risikofaktor benannt",
+          "punkte": 1,
+          "stichworte": [
+            "desorganis",
+            "psychopathologie",
+            "lyons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v2-04",
+      "vl": 2,
+      "thema": "VL 2–3 · Pränatale Entwicklung, Säuglingsforschung, kognitive Entwicklung & Bindung",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 5.0,
+      "frage": "Ein Mitarbeitender wirkt distanziert und reagiert auf Lob gleichgültig. Welches Bindungsmuster könnte dahinterstehen, was ist Bowlbys inneres Arbeitsmodell, und welche Führungsmaßnahmen wären entwicklungspsychologisch informiert?",
+      "loesung": "Unsicher-vermeidend: Distanz, Autarkie // inneres Arbeitsmodell: gespeicherte Erwartungen über Verfügbarkeit anderer und eigene Liebenswürdigkeit; relativ stabil, durch neue Erfahrungen veränderbar // Führung: psychologische Sicherheit, sichere Basis, verlässliche Routinen, Autonomie, handlungsbezogenes Feedback.",
+      "kriterien": [
+        {
+          "text": "Unsicher-vermeidend begründet",
+          "punkte": 1.5,
+          "stichworte": [
+            "vermeid",
+            "distanz",
+            "autark"
+          ]
+        },
+        {
+          "text": "Inneres Arbeitsmodell erklärt inkl. Veränderbarkeit",
+          "punkte": 1.5,
+          "stichworte": [
+            "arbeitsmodell",
+            "repräsentation",
+            "erwartung",
+            "veränderbar"
+          ]
+        },
+        {
+          "text": "Zwei passende Führungsmaßnahmen",
+          "punkte": 2,
+          "stichworte": [
+            "sicherheit",
+            "sichere basis",
+            "routine",
+            "autonomie",
+            "feedback"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v3-01",
+      "vl": 3,
+      "thema": "VL 4–5 · Kindheit & Schulalter",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4.0,
+      "frage": "Nennen Sie die fünf Strategien der Emotionsregulation nach Gross & Thompson und erklären Sie, warum kognitives Reappraisal wirksamer ist als Reaktionsunterdrückung.",
+      "loesung": "Situationsselektion, Situationsmodifikation, Aufmerksamkeitslenkung, kognitive Veränderung (antizipatorisch), Reaktionsveränderung (reaktiv) // Reappraisal setzt früh an der Bewertung an und verändert die Emotion selbst; Unterdrückung greift erst bei der Reaktion, die Emotion bleibt bestehen // Reappraisal gilt als effektivste, trainierbare Strategie.",
+      "kriterien": [
+        {
+          "text": "Fünf Strategien",
+          "punkte": 2.5,
+          "stichworte": [
+            "selektion",
+            "modifikation",
+            "aufmerksamkeit",
+            "kognitive",
+            "reaktion"
+          ]
+        },
+        {
+          "text": "Antizipatorisch vs. reaktiv eingeordnet",
+          "punkte": 0.5,
+          "stichworte": [
+            "antizipator",
+            "reaktiv"
+          ]
+        },
+        {
+          "text": "Begründung Überlegenheit Reappraisal",
+          "punkte": 1,
+          "stichworte": [
+            "bewertung",
+            "früh",
+            "effektiv",
+            "umbewert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v3-02",
+      "vl": 3,
+      "thema": "VL 4–5 · Kindheit & Schulalter",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6.0,
+      "frage": "Erklären Sie Kohlbergs drei Ebenen der Moralentwicklung mit je einem Beispiel. Was ergänzt Haidt mit der Moral Foundations Theory?",
+      "loesung": "Präkonventionell (1–2): Strafe vermeiden, eigenes Interesse/Tausch // konventionell (3–4): soziale Erwartungen, Recht und Ordnung // postkonventionell (5–6): Sozialvertrag, universelle Prinzipien // Haidt: Moral beruht stärker auf Intuition als auf rationalem Urteil (Intuition vor Ratio).",
+      "kriterien": [
+        {
+          "text": "Drei Ebenen korrekt",
+          "punkte": 3,
+          "stichworte": [
+            "präkonvention",
+            "konvention",
+            "postkonvention"
+          ]
+        },
+        {
+          "text": "Je ein passendes Beispiel",
+          "punkte": 1.5,
+          "stichworte": [
+            "strafe",
+            "regel",
+            "gesetz",
+            "whistle",
+            "tausch"
+          ]
+        },
+        {
+          "text": "Haidt: Intuition vor Ratio",
+          "punkte": 1.5,
+          "stichworte": [
+            "intuition",
+            "haidt",
+            "foundation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v3-03",
+      "vl": 3,
+      "thema": "VL 4–5 · Kindheit & Schulalter",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 5.0,
+      "frage": "Was revidieren Watts et al. (2018) am Marshmallow-Experiment und was folgt daraus für die Bewertung von Impulskontrolle? Beziehen Sie die Selbstbestimmungstheorie (Deci & Ryan) ein.",
+      "loesung": "Mischel (1972): Belohnungsaufschub bei 4-Jährigen // Watts et al.: Effekt verschwindet bei Kontrolle des sozioökonomischen Status // Selbstregulation ist auch Reaktion auf verlässliche Umwelt, nicht nur Persönlichkeit // SDT: Autonomie, Kompetenz, Zugehörigkeit – intrinsische Motivation, wenn erfüllt.",
+      "kriterien": [
+        {
+          "text": "Original-Experiment beschrieben",
+          "punkte": 1,
+          "stichworte": [
+            "mischel",
+            "marshmallow",
+            "warten",
+            "aufschub"
+          ]
+        },
+        {
+          "text": "Revision: Kontrolle sozioökonomischer Status",
+          "punkte": 1.5,
+          "stichworte": [
+            "sozioökonom",
+            "status",
+            "watts"
+          ]
+        },
+        {
+          "text": "Folgerung: Umweltverlässlichkeit",
+          "punkte": 1,
+          "stichworte": [
+            "umwelt",
+            "verlässlich"
+          ]
+        },
+        {
+          "text": "Drei Grundbedürfnisse genannt",
+          "punkte": 1.5,
+          "stichworte": [
+            "autonomie",
+            "kompetenz",
+            "zugehörig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v3-04",
+      "vl": 3,
+      "thema": "VL 4–5 · Kindheit & Schulalter",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 5.0,
+      "frage": "Warum ist Resilienz kein stabiles Persönlichkeitsmerkmal? Belegen Sie Ihre Antwort mit der Kauai-Studie und nennen Sie je zwei Risiko- und Schutzfaktoren.",
+      "loesung": "Wustmann (2004): Widerstandsfähigkeit als dynamischer, kontextabhängiger, erlernbarer, bereichsspezifischer Prozess // Kauai (Werner & Smith): 698 Kinder, 1/3 Hochrisiko, davon 1/3 positiv entwickelt; Schutz: verlässliche Bezugsperson, Selbstwirksamkeit, soziale Einbettung // Risiko z. B. Armut, elterliche Erkrankung; Schutzfaktoren wirken interaktiv (Rutter).",
+      "kriterien": [
+        {
+          "text": "Resilienz als dynamischer, kontextabhängiger Prozess",
+          "punkte": 1.5,
+          "stichworte": [
+            "prozess",
+            "dynamisch",
+            "kontext",
+            "erlernbar",
+            "bereichsspez"
+          ]
+        },
+        {
+          "text": "Kauai-Studie korrekt",
+          "punkte": 1.5,
+          "stichworte": [
+            "kauai",
+            "werner",
+            "698",
+            "drittel"
+          ]
+        },
+        {
+          "text": "Zwei Risikofaktoren",
+          "punkte": 1,
+          "stichworte": [
+            "armut",
+            "sucht",
+            "gewalt",
+            "erkrank",
+            "vernachläss",
+            "isolation"
+          ]
+        },
+        {
+          "text": "Zwei Schutzfaktoren",
+          "punkte": 1,
+          "stichworte": [
+            "bezugsperson",
+            "selbstwirksam",
+            "unterstütz",
+            "temperament",
+            "einbettung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v4-01",
+      "vl": 4,
+      "thema": "Block 4 · Jugendalter & Identität",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 8,
+      "frage": "Erläutern Sie die vier psychologischen Grundbedürfnisse des Menschen („The ABCs in Me“ nach Kip Williams), die in der Adoleszenz besonders stark ausgeprägt sind. Stellen Sie anschließend dar, inwiefern ein Mangel an echten zwischenmenschlichen Bindungen im Jugendalter psychische Krisen begünstigen kann.",
+      "loesung": "Acceptance: angenommen werden, wie man ist // Belonging: Teil einer Gruppe sein (Akzeptanz und Zugehörigkeit überlagern in der Jugend oft andere Bedürfnisse) // Control: Selbstwirksamkeit, Handlungsfähigkeit, Einfluss – Gegenpol zur Hilflosigkeit // Meaningful Existence: Sinn, Bedeutung, Verankerung (Identitätssuche, Erikson) // Folgen: Menschen sind auf Verbundenheit ausgelegt („hard-wired to connect“); fehlen tiefe Beziehungen (Isolation, Ich-Bezogenheit, Andocken an Smartphone/Social Media) → Einsamkeit, Negativität, Depression, Suizidgedanken.",
+      "kriterien": [
+        {
+          "text": "Acceptance erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "acceptance",
+            "akzeptanz",
+            "angenommen"
+          ]
+        },
+        {
+          "text": "Belonging erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "belonging",
+            "zugehörig",
+            "gruppe"
+          ]
+        },
+        {
+          "text": "Control erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "control",
+            "kontrolle",
+            "selbstwirksam",
+            "hilflos"
+          ]
+        },
+        {
+          "text": "Meaningful Existence erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "meaningful",
+            "sinn",
+            "bedeutung",
+            "existenz"
+          ]
+        },
+        {
+          "text": "Evolutionäre Verbundenheit (hard-wired to connect)",
+          "punkte": 1,
+          "stichworte": [
+            "hard-wired",
+            "verbunden",
+            "evolution",
+            "biologisch"
+          ]
+        },
+        {
+          "text": "Ursachen fehlender Bindung (Isolation, Smartphone/Social Media)",
+          "punkte": 1,
+          "stichworte": [
+            "isolation",
+            "smartphone",
+            "social media",
+            "ich-bezogen"
+          ]
+        },
+        {
+          "text": "Folgen: Einsamkeit, Depression, Suizidgedanken",
+          "punkte": 2,
+          "stichworte": [
+            "einsam",
+            "depress",
+            "suizid",
+            "negativ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v4-02",
+      "vl": 4,
+      "thema": "Block 4 · Jugendalter & Identität",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Erklären Sie die vier Identitätsstatus nach Marcia anhand der Dimensionen Exploration und Commitment. Was unterscheidet Foreclosure von Moratorium, und warum ist das Moratorium nach Erikson notwendig?",
+      "loesung": "Achievement: hohe Exploration + hohes Commitment // Foreclosure: wenig Exploration + hohes Commitment (übernommene Werte) // Moratorium: hohe Exploration, kein Commitment // Diffusion: weder noch // Unterschied: Foreclosure legt sich ohne Suche fest, Moratorium sucht ohne Festlegung // Erikson: Moratorium = Phase des Ausprobierens, notwendig für Ego-Identität, kein Versagen; Tugend Fidelity.",
+      "kriterien": [
+        {
+          "text": "Vier Status mit beiden Dimensionen",
+          "punkte": 3,
+          "stichworte": [
+            "achievement",
+            "erarbeit",
+            "foreclosure",
+            "übernommen",
+            "moratorium",
+            "diffus"
+          ]
+        },
+        {
+          "text": "Unterschied Foreclosure vs. Moratorium",
+          "punkte": 1,
+          "stichworte": [
+            "festleg",
+            "ohne suche",
+            "übernommen",
+            "suche"
+          ]
+        },
+        {
+          "text": "Moratorium notwendig, Fidelity",
+          "punkte": 1,
+          "stichworte": [
+            "notwendig",
+            "ausprobieren",
+            "fidelity",
+            "treue",
+            "kein versagen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v4-03",
+      "vl": 4,
+      "thema": "Block 4 · Jugendalter & Identität",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 5.0,
+      "frage": "Jonas (22) schiebt eine Seminararbeit auf, schreibt dann ohne Gliederung drauflos, bemerkt Abweichungen vom Thema, macht aber weiter und liest das Feedback nicht. Analysieren Sie den Fall mit dem Prozessmodell nach Schmitz und dem Schichtenmodell nach Boekaerts und leiten Sie je Phase eine Maßnahme ab.",
+      "loesung": "Schmitz: präaktional kein Ziel/Plan; aktional kein Self-Monitoring; postaktional keine Reflexion → Zyklus wiederholt sich // Boekaerts: metakognitive Schicht fehlt, motivationale schwach, kognitive ohne Steuerung wirkungslos // Maßnahmen: SMART-Ziel/Gliederung; Zwischenchecks; Feedback lesen, Learnings notieren.",
+      "kriterien": [
+        {
+          "text": "Drei Phasen nach Schmitz zugeordnet",
+          "punkte": 2,
+          "stichworte": [
+            "präaktional",
+            "aktional",
+            "postaktional"
+          ]
+        },
+        {
+          "text": "Boekaerts-Schichten zugeordnet",
+          "punkte": 1.5,
+          "stichworte": [
+            "metakognitiv",
+            "motivational",
+            "kognitiv",
+            "schicht"
+          ]
+        },
+        {
+          "text": "Je eine Maßnahme pro Phase",
+          "punkte": 1.5,
+          "stichworte": [
+            "smart",
+            "ziel",
+            "gliederung",
+            "zwischencheck",
+            "monitoring",
+            "feedback",
+            "reflexion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ew-v4-04",
+      "vl": 4,
+      "thema": "Block 4 · Jugendalter & Identität",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4,
+      "frage": "Was unterscheidet Kohlberg-Stufe 4 von Stufe 5? Nennen Sie je ein Beispiel aus dem Berufskontext und erläutern Sie, warum viele Menschen Stufe 5 nie erreichen.",
+      "loesung": "Stufe 4: Recht und Ordnung, Gesetze gelten absolut (Compliance) // Stufe 5: Sozialvertrag, Gesetze als Mittel zum Wohl aller, können ungerecht sein (Whistleblowing) // erfordert abstraktes (formal-operationales) moralisches Denken und eine Umgebung, die nicht nur Konformität belohnt.",
+      "kriterien": [
+        {
+          "text": "Stufe 4 korrekt",
+          "punkte": 1,
+          "stichworte": [
+            "recht und ordnung",
+            "gesetz",
+            "regel"
+          ]
+        },
+        {
+          "text": "Stufe 5 korrekt",
+          "punkte": 1,
+          "stichworte": [
+            "sozialvertrag",
+            "ungerecht",
+            "wohl aller",
+            "menschenrecht"
+          ]
+        },
+        {
+          "text": "Berufsbeispiele",
+          "punkte": 1,
+          "stichworte": [
+            "compliance",
+            "whistleblow",
+            "melden"
+          ]
+        },
+        {
+          "text": "Begründung: abstraktes Denken, Umgebung",
+          "punkte": 1,
+          "stichworte": [
+            "abstrakt",
+            "formal",
+            "konformität",
+            "umgebung"
+          ]
+        }
+      ]
+    }
+  ]
+}

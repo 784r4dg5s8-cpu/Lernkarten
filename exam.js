@@ -1,5 +1,5 @@
 // Probeklausuren: Zusammenstellung nach dem Klausuraufbau der Dozierenden, Timer, Abgabe, Bewertung.
-import { GENERATORS, fmt } from "./stats.js?v=202610071132";
+import { GENERATORS, fmt } from "./stats.js?v=202612091037";
 
 let C; // Kontext aus app.js: { $app, esc, icon, store, toast, setNav, deckById }
 export function initExam(ctx) { C = ctx; }
@@ -22,6 +22,7 @@ const BP = {
     { label: "Teil C · Fallvignette", pts: 10, filter: (a) => a.typ === "fall" }] },
   "s3-grundlagen-der-testtheorie-und-psychologischen-diagnostik": { min: 120, pts: 120, proVL: 15 },
   "s3-personlichkeits-und-differentielle-psychologie": { min: 120, pts: 120, proVL: 15 },
+  "s3-entwicklungspsychologie": { min: 90, pts: 90, proVL: 15 },
 };
 export const hasExam = (d) => !!BP[d.id] && (d.exam || !!GENERATORS[d.id]) && d.pruefung === "Klausur";
 

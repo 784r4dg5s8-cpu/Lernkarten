@@ -568,6 +568,791 @@
    "topic": "VL 5 · Neurowissenschaftliches, molekulargenetisches & evolutionspsychologisches Paradigma",
    "q": "Fall: Personalauswahl im Verkauf: Ein Kollege argumentiert evolutionspsychologisch, Extravertierte seien „von Natur aus“ die besseren Verkäufer. Wie beurteilst du das?",
    "a": "Paradigma deutet Persönlichkeitsmerkmale als Anpassung, die Erfolg in sozialen Interaktionen fördert\nschwer testbar, weil Umwelten der Vorfahren schwer zu rekonstruieren, neigt zu vereinfachenden Erklärungen\nindividuelle Variation und Umwelt (Training, Branche) bleiben unberücksichtigt\nEmpfehlung: Eignung empirisch prüfen (Validität des Verfahrens), nicht evolutionär behaupten."
+  },
+  {
+   "id": "ca0f65d2aa",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Nach welchen Kriterien sollst du jedes Paradigma für die Klausur aufbereiten?",
+   "a": "Menschenbild / Persönlichkeitskonzept\nMethodik\nVorzüge, Grenzen, Kritik\nAnwendungsbeispiel (immer im gleichen Teilbereich, z. B. Personalauswahl oder klinische Psychologie)\nParadigmen werden allein und im Vergleich geprüft.",
+   "exam": true
+  },
+  {
+   "id": "6c602bc3f5",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Psychodynamisches Paradigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: psychische Energie aus Trieben; Es, Ich, Über-Ich; unbewusste Konflikte\nPersönlichkeit: Charakter = typische Triebdynamik aus Konstitution und Erfahrung, bevorzugte Abwehr\nMethodik: Deutung im Einzelfall (freie Assoziation, Traumdeutung)\n+ unbewusste Prozesse, Abwehr, frühe Beziehungen\n− als Ganzes kaum prüfbar, einzelne Hypothesen schon.",
+   "exam": true
+  },
+  {
+   "id": "119521de16",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Behavioristisches Paradigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: Persönlichkeit als Ergebnis der Lerngeschichte, Mensch als „Opfer seiner Umwelt“\nPersönlichkeit: gelernte Verhaltensmuster (klassisch, operant, Beobachtungslernen)\nMethodik: Verhaltensbeobachtung und -messung, Lernexperimente\n+ objektiv, leicht operationalisierbar, prüfbar\n− innere Prozesse und Anlagen ausgeblendet, Lerngeschichte kaum rekonstruierbar.",
+   "exam": true
+  },
+  {
+   "id": "5a09e3fa75",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Eigenschaftsparadigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: stabile Regelmäßigkeiten im Verhalten und Erleben\nPersönlichkeit: Profil vieler Eigenschaften im Vergleich zu einer Referenzpopulation (z. B. Big Five)\nMethodik: Korrelationsforschung nach Stern, Kovariationswürfel nach Cattell\n+ Unterschiede systematisch beschreib- und vergleichbar\n− beschreibt, erklärt aber nicht die Prozesse dahinter.",
+   "exam": true
+  },
+  {
+   "id": "fde2e644b2",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Informationsverarbeitungsparadigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: Erleben und Verhalten beruhen auf Informationsverarbeitung im Nervensystem\nPersönlichkeit: stabile Verarbeitungsparameter (Geschwindigkeit, Arbeitsgedächtnis) und individuelles Wissen\nMethodik: Reaktionszeitaufgaben, Arbeitsgedächtnistests, Priming, IAT\n+ zeigt Prozesse hinter Eigenschaften (implizit vs. explizit)\n− Priming für Einzelpersonen zu unzuverlässig, IAT weniger zeitstabil als Fragebögen.",
+   "exam": true
+  },
+  {
+   "id": "5c241cccda",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Dynamisch-interaktionistisches Paradigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: Person und Umwelt beeinflussen sich wechselseitig über die Zeit\nPersönlichkeit: Entwicklung als Transaktion – Menschen wählen, schaffen, verändern ihre Umwelt\nMethodik: Längsschnitt, Zwillings- und Adoptionsstudien, natürliche Experimente\n+ überwindet einseitige Umwelt- oder Genom-Erklärungen\n− Kausalrichtung schwer zu sichern, echte Experimente kaum möglich.",
+   "exam": true
+  },
+  {
+   "id": "5a660f3733",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Neurowissenschaftliches Paradigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: Erleben und Verhalten neurowissenschaftlich beschreiben und erklären\nPersönlichkeit: Unterschiede in biologischen Systemen (z. B. Grays BAS/BIS)\nMethodik: EEG, fMRT, Physiologie; korrelativ, multivariat, systemorientiert\n+ Systeme experimentell und pharmakologisch beeinflussbar\n− Ertrag für Persönlichkeitsunterschiede bisher gering, Kausalität in beide Richtungen.",
+   "exam": true
+  },
+  {
+   "id": "f038f22db1",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Molekulargenetisches Paradigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: Persönlichkeit auf individuelles Allelmuster beziehbar\nPersönlichkeit: sehr viele Allele mit winzigen Effekten im Zusammenspiel mit der Umwelt\nMethodik: Familienstudien, QTL-Studien, genomweite Assoziationsstudien (GWAS)\n+ sucht konkrete genetische Grundlagen, Gen-Umwelt-Interaktion nachweisbar\n− einzelne Allele erklären kaum Varianz, wenige replizierte Befunde.",
+   "exam": true
+  },
+  {
+   "id": "864f36ff2c",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Evolutionspsychologisches Paradigma: Menschenbild, Persönlichkeitskonzept, Methodik, Vorzüge, Kritik?",
+   "a": "Menschenbild: Erleben und Verhalten als Ergebnis der Evolution, angepasst an frühere Umwelten\nPersönlichkeit: Unterschiede als alternative Lösungen adaptiver Probleme (z. B. frequenzabhängige Selektion)\nMethodik: Hypothesen aus der Evolutionstheorie, Kultur- und Tiervergleich\n+ erklärt, warum es Persönlichkeitsunterschiede überhaupt gibt\n− empirisch schwer prüfbar (Scheinerklärungen), Einengung auf bereichsspezifische EPMs.",
+   "exam": true
+  },
+  {
+   "id": "c78cdfc38a",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Aus welchen zwei historischen Linien gehen heutige Paradigmen hervor (Neyer & Asendorpf, 2024)?",
+   "a": "Sechs Paradigmen prägen die heutige Forschung\nPsychoanalyse: Freud → LaPiere → Greenwald, Fazio → Informationsverarbeitung\nBehaviorismus: Pavlov → Skinner → Bandura → dynamisch-interaktionistisch."
+  },
+  {
+   "id": "52f5c1d94a",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Nimm Stellung zu Watsons Zitat „Man gebe mir ein Dutzend gesunder Säuglinge …“ (Watson, 1930).",
+   "a": "Extreme behavioristische Position: Persönlichkeit allein durch Umwelt/Lerngeschichte formbar\nKritik: blendet Anlagen und innere Prozesse aus, Lerngeschichte kaum rekonstruierbar\ndynamisch-interaktionistisch und molekulargenetisch: Person und Umwelt bzw. Gene und Umwelt wirken zusammen.",
+   "exam": true
+  },
+  {
+   "id": "674f3d928d",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Nimm Stellung: „Die alltagspsychologische Persönlichkeitstheorie eignet sich für die Wissenschaft.“",
+   "a": "Alltagspsychologie (naive Prozesstheorie + Dispositionen) beschreibt, erklärt und sagt vorher wie die Wissenschaft\naber: nicht systematisch geprüft, unscharfe Begriffe, keine Messung\neignet sich als Ausgangspunkt für Hypothesen, nicht als Theorie selbst.",
+   "exam": true
+  },
+  {
+   "id": "dc9a698b91",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Erkläre die Gen-Umwelt-Interaktion.",
+   "a": "Wirkung der Gene hängt von der Umwelt ab (und umgekehrt)\nz. B. Caspi et al. (2002): Kindesmisshandlung erhöht antisoziales Verhalten vor allem bei Trägern des Allels mit niedriger MAOA-Aktivität\nabzugrenzen von Genom-Umwelt-Korrelation (Gene und Umwelt hängen zusammen: passiv, reaktiv, aktiv).",
+   "exam": true
+  },
+  {
+   "id": "abe21baf69",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Zusammenhang: Wo stehen die Paradigmen zwischen „Anlage“ und „Umwelt“?",
+   "a": "Umweltbetont: behavioristisch (Lerngeschichte)\nanlagebetont: neurowissenschaftlich, molekulargenetisch, evolutionspsychologisch\nMischung: psychodynamisch (Konstitution + Erfahrung), Informationsverarbeitung (Parameter + Wissen)\nausdrücklich beides: dynamisch-interaktionistisch (Transaktion)."
+  },
+  {
+   "id": "07b446f224",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Zusammenhang: Was unterscheidet beschreibende von erklärenden Paradigmen?",
+   "a": "Eigenschaftsparadigma beschreibt Unterschiede systematisch (Profil), erklärt aber nicht die Prozesse\nInformationsverarbeitung, Neurowissenschaft, Genetik suchen Prozesse bzw. Ursachen\nEvolutionspsychologie erklärt, warum es Unterschiede überhaupt gibt."
+  },
+  {
+   "id": "eb03f680d1",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Fall: Ein Student hat starke Angst, die Statistikklausur im Zweitversuch nicht zu bestehen, lässt sich ablenken, schläft schlecht, isst kaum; seine Mutter hat ebenfalls Prüfungsangst. Erkläre mit mehreren Paradigmen.",
+   "a": "Psychodynamisch: unbewusster Konflikt, Abwehr (Ablenkung)\nbehavioristisch: gelernte Angst nach Misserfolg, Vermeidung durch Ablenkung negativ verstärkt, Modelllernen an der Mutter\nEigenschaft: hoher Neurotizismus\nInformationsverarbeitung: Aufmerksamkeit auf Bedrohung\nneurowissenschaftlich: starkes BIS\nmolekulargenetisch: Vulnerabilität, aber „in den Genen“ greift zu kurz (Gen-Umwelt)\ndynamisch-interaktionistisch: Familie als geteilte Umwelt und Anlage.",
+   "exam": true
+  },
+  {
+   "id": "433aa88586",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Fall: Ein Pilot fiel in mehreren Assessments durch und ist im neuen Assessment auffallend zuvorkommend und höflich. Erkläre mit mehreren Paradigmen.",
+   "a": "Behavioristisch: frühere Ablehnungen (Bestrafung) → Verhalten angepasst\nInformationsverarbeitung: reflektives System, bewusste Selbstdarstellung\nEigenschaft: Frage, ob echte Verträglichkeit oder situative Anpassung (Eigenschaft vs. Situation)\ndynamisch-interaktionistisch: Person reagiert auf und gestaltet die Situation.",
+   "exam": true
+  },
+  {
+   "id": "02e97d7a98",
+   "topic": "VL 6 · Paradigmen im Vergleich & in der Anwendung",
+   "q": "Fall: Eine Personalabteilung will Bewerber:innen mit dem IAT auf Vorurteile prüfen und danach entscheiden. Beurteile mit dem Paradigmenvergleich.",
+   "a": "Informationsverarbeitung: IAT erfasst implizite Einstellungen\nKritik: für Einzelpersonen zu unzuverlässig, weniger zeitstabil als Fragebögen\nfür individuelle Auswahlentscheidungen ungeeignet, eher für Forschung auf Gruppenebene."
+  },
+  {
+   "id": "19c0a9548f",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Welche historischen Meilensteine der Intelligenzforschung nennt die Vorlesung?",
+   "a": "Galton (1822–1911): Begründer der Differentiellen Psychologie, erste „mental tests“ (Reaktionszeit, Tonhöhen) – aber kein Zusammenhang mit Studienerfolg\nBinet & Simon (1905): erster Intelligenztest, Intelligenzalter\nStern (1912): Intelligenzquotient IA/LA\nWechsler: Normierung an Referenzstichprobe (Abweichungs-IQ)\nJensen (70er): Zusammenhang Intelligenz–Reaktionszeit bei Entscheidungsaufgaben.",
+   "exam": true
+  },
+  {
+   "id": "9a71f336b8",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie ermittelten Binet & Simon Intelligenz?",
+   "a": "Anlass: Pariser Unterrichtsministerium – Sonderschuleinweisung nur noch auf Grundlage von Gutachten\nerster Intelligenztest 1905\nmittelschwere Aufgaben je Altersstufe (3–15 Jahre)\nVergleich mit alterstypischer Leistung\nIntelligenzalter = Grundalter (alle Aufgaben gelöst) + zusätzlich gelöste Aufgaben höherer Altersstufen.",
+   "exam": true
+  },
+  {
+   "id": "a8c88474e6",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie ermittelte Stern (1912) Intelligenz, und welches Problem löste er?",
+   "a": "Problem: gleiche Abweichung zwischen Intelligenz- und Lebensalter wiegt je nach Alter unterschiedlich (2 Jahre bei 10-Jährigem weniger gravierend als bei 4-Jährigem)\nIntelligenzquotient = Intelligenzalter (IA) / Lebensalter (LA).",
+   "exam": true
+  },
+  {
+   "id": "3201d5f842",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie ermittelte Wechsler Intelligenz?",
+   "a": "Normierung der Rohwerte und Überführung in einen Normwert einer Referenzstichprobe (Abweichungs-IQ)\nLeistung wird relativ zur eigenen Altersgruppe ausgedrückt.",
+   "exam": true
+  },
+  {
+   "id": "cf5aec7e57",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie definieren Binet & Simon (1905), Wechsler (1944) und Stern (1950) Intelligenz?",
+   "a": "Binet & Simon: Art der Bewältigung einer aktuellen Situation\nWechsler: zusammengesetzte, globale Fähigkeit, zweckvoll zu handeln, vernünftig zu denken und sich wirkungsvoll mit der Umgebung auseinanderzusetzen\nStern: Vermögen, die Lebensbedingungen selbst umzugestalten und produktive Leistungen zu erbringen.",
+   "exam": true
+  },
+  {
+   "id": "e492fb2842",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie beschreibt die APA-Arbeitsgruppe Intelligenz (Neisser et al., 1996), und welche operationale Definition gibt es?",
+   "a": "Menschen unterscheiden sich in der Fähigkeit, komplexe Ideen zu verstehen, sich wirksam an die Umwelt anzupassen, aus Erfahrung zu lernen, verschiedene Formen des Schlussfolgerns zu nutzen und Hindernisse durch Nachdenken zu überwinden\nkeine Definition über klar umrissene Aufgabentypen möglich: „Intelligenz ist, was Intelligenztests messen“ (Neyer & Asendorpf, 2024)."
+  },
+  {
+   "id": "53c5f63648",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie wird Minderbegabung nach IQ abgestuft (Stemmler, 2016)?",
+   "a": "Schwere geistige Behinderung: IQ < 35, keine Selbstversorgung, keine Sprachentwicklung\nmittlere: IQ 35–49, zur Sauberkeit erziehbar, einfache Routinetätigkeiten\nleichte: IQ 50–70, ggf. eigener Lebensunterhalt (oft mit Hilfe), Lesen/Schreiben u. U. erlernbar."
+  },
+  {
+   "id": "96a2b77820",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Woran wird Hochbegabung festgestellt (Stemmler, 2016)?",
+   "a": "Ausmaß der intellektuellen Leistungen\nGrad der Anpassung an die soziale Gemeinschaft\nUmstände, die zu den Auffälligkeiten geführt haben."
+  },
+  {
+   "id": "ed60952604",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Was besagt Spearmans Zwei-Faktoren-Theorie (1904)?",
+   "a": "Intelligenzleistungen beruhen auf einem gemeinsamen Faktor (g) und einem aufgabenspezifischen Faktor (s)\nspezifische Faktoren überlappen nicht\nalle spezifischen Faktoren haben g-Anteile.",
+   "exam": true
+  },
+  {
+   "id": "87921160fb",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Was besagt Thurstones Primärfaktorenmodell (1938)?",
+   "a": "Spezifische Faktoren können korrelieren; Aufgabenlösung beruht immer auf mehreren Faktoren\n7 unabhängige, gleichberechtigte Primärfaktoren: Wahrnehmungsgeschwindigkeit, räumliches Vorstellungsvermögen, Gedächtnis/Merkfähigkeit, schlussfolgerndes Denken, Wortflüssigkeit, Wort- und Sprachverständnis, numerische Fähigkeit.",
+   "exam": true
+  },
+  {
+   "id": "68ec760fa4",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Was unterscheidet fluide und kristallisierte Intelligenz (Cattell, 1941)?",
+   "a": "Fluide: Anpassung an neue Probleme ohne vorherige Lernerfahrung, lebenszeitlich früher, Voraussetzung für kristallisierte\nTests: Figural Relations, Memory Span, Induction\nkristallisiert: durch Lernen kumulierte kognitive Fähigkeiten\nTests: Wissenstests.",
+   "exam": true
+  },
+  {
+   "id": "c905f83e7d",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Welche weiteren Strukturmodelle zeigt die Vorlesung, und wo wird das BIS eingesetzt?",
+   "a": "Guilford (Strukturmodell der Intelligenz)\nBerliner Intelligenzstrukturmodell (Jäger, 1984)\nBIS-Einsatz: Eignungsbegutachtung der Bundesagentur für Arbeit."
+  },
+  {
+   "id": "2452cc38e7",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie stabil ist Intelligenz – was zeigen die Seattle-Studien (Schaie & Strother, 1968; Schaie, 2005)?",
+   "a": "1956 N = 500 (20–70 J.), 1963 Zweitbefragung N = 303, dann alle 7 Jahre plus neue Kohorte\nKohorteneffekte: 1960 Geborene mit 30 J. höhere Werte als 1930 Geborene\nstetiger Leistungsabfall von 25 bis 80 J. in induktivem Denken, räumlicher Orientierung, Wahrnehmungsgeschwindigkeit, verbalem Gedächtnis (g-Faktor-Tests).",
+   "exam": true
+  },
+  {
+   "id": "6a78cc76a5",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Was ist der Flynn-Effekt, und wie wird er erklärt?",
+   "a": "Anstieg der IQ-Werte über Generationen (Metaanalyse Pietschnig & Voracek, 2015: 1909–2013)\nErklärungen: bessere Ernährung, bessere schulische und elterliche Anregung, schnellere Informationsverarbeitung durch Technikumgang, mehr Reisen und Partnerschaften → genetisch leistungsfähigere Nachkommen, Tests mit immer leichteren Items.",
+   "exam": true
+  },
+  {
+   "id": "32515ff857",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Welche Korrelate der Intelligenz behandelt die Vorlesung?",
+   "a": "Berufs- und Ausbildungserfolg: Validität von Auswahlverfahren (Schmidt & Hunter, 1998)\nStabilität über das Leben (Wechsler, 1964; Schaie)\nKreativität (Preckel et al., 2006)."
+  },
+  {
+   "id": "c7ba5e737d",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie definiert Guilford (1950) Kreativität, und wie wird sie erfasst?",
+   "a": "Fähigkeit zum divergenten Denken: Sensitivität gegenüber Problemen, Flüssigkeit, Originalität, Flexibilität des Denkens\nErfassung: Kreativitätstests (maximale kreative Performanz), Selbst- und Fremdbeurteilung, historiometrischer Ansatz (kreative Genies, historische Daten, nomothetische Gesetzmäßigkeiten).",
+   "exam": true
+  },
+  {
+   "id": "b98be1403f",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Welche vier Phasen des kreativen Prozesses beschreibt Wallas (1926)?",
+   "a": "1 Vorbereitung: Problem erkennen, Informationen sammeln\n2 Inkubation: keine aktive Auseinandersetzung, unbewusster Reifeprozess\n3 Illumination: plötzlicher Einfall\n4 Verifikation: Lösung systematisch ausarbeiten und umsetzen.",
+   "exam": true
+  },
+  {
+   "id": "2ce7c2fe44",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Wie hängen Kreativität und Intelligenz zusammen (Preckel et al., 2006)?",
+   "a": "Schwellenmodell: hohe Kreativität braucht mind. durchschnittliche Intelligenz, hohe Intelligenz bedeutet nicht hohe Kreativität\nMethodik: CFT 20 (fluide Intelligenz) + Einfallsreichtum aus dem BIS-Test\nErgebnis: in beiden Intelligenzgruppen ähnlicher Zusammenhang\nSchluss: Zusammenhang besteht, Schwellenmodell eher nicht.",
+   "exam": true
+  },
+  {
+   "id": "920b011a75",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Zusammenhang: Was haben die Strukturmodelle gemeinsam, und wie unterscheiden sie sich?",
+   "a": "Gemeinsam: Intelligenz faktorenanalytisch in Komponenten gegliedert\nSpearman: ein Generalfaktor g + spezifische s\nThurstone: 7 gleichberechtigte Primärfaktoren ohne g\nCattell: zwei Arten (fluide/kristallisiert) mit Entwicklungsbezug\nBIS (Jäger): heute in der Eignungsdiagnostik genutzt."
+  },
+  {
+   "id": "b5100a2233",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Zusammenhang: Warum widersprechen sich Flynn-Effekt und Leistungsabfall im Alter nicht?",
+   "a": "Flynn und Kohorteneffekte: spätere Geburtsjahrgänge schneiden besser ab (Generationen)\nAbfall: innerhalb einer Person mit dem Alter, vor allem fluide/g-Faktor-Leistungen\nQuerschnittsdaten vermischen beides – deshalb Längsschnitt plus neue Kohorten (Schaie)."
+  },
+  {
+   "id": "fee9586e2d",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Fall: Ein 7-jähriger Junge löst alle Aufgaben der Altersstufe 6 und einige der Altersstufe 7 und 8. Wie bestimmten Binet & Simon, wie Stern sein Ergebnis?",
+   "a": "Binet & Simon: Intelligenzalter = Grundalter 6 Jahre + Monate für jede zusätzlich gelöste Aufgabe der höheren Stufen\nStern: IQ = IA / LA (z. B. IA 6,5 / LA 7 ≈ 0,93, später ×100)\nheute: Wechsler-Normwert im Vergleich zu Gleichaltrigen.",
+   "exam": true
+  },
+  {
+   "id": "116bd7d5f0",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Fall: Eine Firma will ausschließlich nach Schulnoten auswählen, weil „Intelligenz sowieso nicht messbar“ sei. Nimm Stellung.",
+   "a": "Intelligenz ist operational über Tests messbar („was Intelligenztests messen“)\nIntelligenztests gehören laut Schmidt & Hunter (1998) zu den validen Auswahlverfahren\nin der Praxis z. B. BIS bei der Bundesagentur für Arbeit."
+  },
+  {
+   "id": "8e6a386b7a",
+   "topic": "VL 8 · Intelligenz & Kreativität",
+   "q": "Fall: Eine Kommilitonin sagt: „Wer hochintelligent ist, ist automatisch kreativ.“ Nimm Stellung.",
+   "a": "Kreativität = divergentes Denken (Guilford), eigener Prozess (Wallas)\nSchwellenmodell: hohe Intelligenz garantiert keine Kreativität\nPreckel et al. (2006): Zusammenhang besteht, aber kein Schwelleneffekt – Aussage so nicht haltbar."
+  },
+  {
+   "id": "405e14069c",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Unterscheide biologisches Geschlecht, psychologisches Geschlecht, Geschlechtsstereotyp, Geschlechtsrolle und Geschlechtsidentität.",
+   "a": "Biologisch („sex“): genetisch, hormonell, neuronal – nur die genetische Ebene ist binär\npsychologisch: Unterschiede im Verhalten und Erleben\nStereotyp: Bild einer Kultur von Männlichkeit und Weiblichkeit\nRolle („gender“): Erwartungen, die aus dem Stereotyp folgen\nIdentität: Selbstdefinition als männlich, weiblich oder divers.",
+   "exam": true
+  },
+  {
+   "id": "291f9a476a",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was bestimmt das genetische Geschlecht, und wie häufig sind Varianten?",
+   "a": "SRY-Gen auf dem Y-Chromosom; mind. ein X nötig, ein Y lenkt männlich\nTurner, Klinefelter zusammen ca. 0,2 %\nIntergeschlechtlichkeit weltweit 0,05–1,7 % (UN), mind. 50 Ausprägungen\n„divers“ seit 2019 wählbar, ändert nicht das genetische Geschlecht."
+  },
+  {
+   "id": "87d38eeaee",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was zeigt die kongenitale adrenale Hyperplasie (CAH) über Hormonwirkungen?",
+   "a": "Überproduktion männlicher Hormone vor der Geburt\nMädchen: lieber Jungenspielzeug, mehr Toben; ab Jugend mehr selbsteingeschätzte Aggressivität, besseres räumliches Denken\nunverändert: physische Aggression, verbale Fähigkeiten\nIdentität überwiegend weiblich (nur ca. 2 % leben als Mann) → Hormone wirken spezifisch, nicht auf die Identität."
+  },
+  {
+   "id": "54743a486e",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Gibt es ein „männliches“ und ein „weibliches“ Gehirn?",
+   "a": "Hormonwirkung aufs Gehirn im Tierexperiment, beim Menschen nicht klar nachgewiesen\nKausalfalle: Verhalten und Umwelt formen das Gehirn mit\nJoel et al. (2015): > 1.400 Gehirne, weite Überlappung, Mosaik\nRitchie et al. (2018): 5.216 Gehirne, Volumen d ≈ 1,4, trotzdem 48 % Überlappung."
+  },
+  {
+   "id": "ce33230409",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was zeigte die Studie von Rubin, Provenzano & Luria (1974) zum Geschlechtsstereotyp?",
+   "a": "Eltern am Tag nach der Geburt befragt; Jungen und Mädchen gleich groß und schwer\nMädchen wurden wesentlich kleiner eingeschätzt\nStereotyp prägt Erwartung, Wahrnehmung, Erziehung\nwahrer Kern (Frauen im Schnitt kleiner) wird unzulässig verallgemeinert.",
+   "exam": true
+  },
+  {
+   "id": "4454746897",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Wie lernen Kinder das Geschlecht ihrer Kultur (Kohlberg, 1966)?",
+   "a": "Drei Leistungen: Stereotyp lernen, Rollen lernen, Konstanz erkennen\nmit 3 zuordnen, erst im Grundschulalter Geschlecht als unveränderbar erkannt\nerst rigide („Frauen bügeln“), dann flexibel („meistens“)\nWissen ≠ Vorliebe: Präferenzen hängen kaum mit dem Wissen zusammen."
+  },
+  {
+   "id": "203aab2025",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was weiß man zu Geschlechtsidentität und sexueller Orientierung?",
+   "a": "Identität: größter Unterschied überhaupt (d > 10)\nTransgeschlechtlichkeit: Hilfesuchende 0,0046 %, biologische Ursachen unbekannt\n> 90 % heterosexuell (westlich), Frauen häufiger bi- als homosexuell\nKonkordanz Homosexualität: eineiig 52 vs. zweieiig 22 % (Männer), 48 vs. 16 % (Frauen)\nVerführung/Erziehung als Ursache nicht haltbar."
+  },
+  {
+   "id": "bbcb5a2093",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was ist die Effektgröße d, und wie wird sie eingeordnet?",
+   "a": "d = Mittelwertsdifferenz / Standardabweichung\nBeispiel IQ 103 vs. 98, SD 15 → d = 0,33\nKonvention (Cohen, 1992): 0,2 klein, 0,5 mittel, 0,8 groß\nauch „groß“ bedeutet weite Überlappung der Verteilungen.",
+   "exam": true
+  },
+  {
+   "id": "ee5f344bdb",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was ist bei Metaanalysen zu Geschlechtsunterschieden zu beachten?",
+   "a": "Viele Studien → ein gemittelter Effekt\nVorsicht: Selektion verzerrt (Mathe nach IQ-Kontrolle 0,35 → 0,94)\nauch Selbstbericht und Erhebungsjahrzehnt verschieben die Zahlen."
+  },
+  {
+   "id": "fa86df8127",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was zeigten Eaton & Enns (1986) zur motorischen Aktivität?",
+   "a": "127 Studien, > 8.600 Personen\npränatal d = 0,33 (Jungen bewegen sich mehr), mit dem Alter 0,29 · 0,44 · 0,64, gesamt 0,49\nwiderlegt, dass Unterschiede erst durch Sozialisation entstehen\noffen: Zunahme durch Reifung oder Verstärkung.",
+   "exam": true
+  },
+  {
+   "id": "94a8f35e81",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Wie groß sind Geschlechtsunterschiede insgesamt (Zell et al., 2015)?",
+   "a": "106 Metaanalysen: mittleres d = 0,21; 46 % klein, 39 % sehr klein\ngroß: Identität (> 10), mentale Rotation 0,94, Interessen Dinge vs. Menschen 0,93, (physische) Aggression 0,74\nwinzig: verbal 0,11, Mathe unausgelesen −0,05, Sexhäufigkeit 0,10\n→ Gender-Similarities-Hypothese.",
+   "exam": true
+  },
+  {
+   "id": "f4b67be3a1",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Welche Unterschiede zeigen sich bei beruflichen Interessen (Su, Rounds & Armstrong, 2009)?",
+   "a": "Dinge vs. Menschen d = 0,93\nMänner: praktisch 0,84, Ingenieurwesen 1,11, Mathematik 0,34\nFrauen: sozial 0,68, künstlerisch 0,35, Büro 0,33\nunternehmerisch kein Unterschied\nLubinski & Benbow (2006): gleich begabte Frühbegabte gehen mit 35 andere Wege, andere Wochenstunden."
+  },
+  {
+   "id": "07b0070485",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Unterscheiden sich Männer und Frauen in den Big Five?",
+   "a": "Frauen neurotischer und verträglicher, sonst kaum Unterschiede\nExtraversion-Facetten geteilt: Herzlichkeit (Frauen), Durchsetzung (Männer)\noffen: spiegelt das Selbstbild nur das Stereotyp?\nim Gesprächsverhalten d = 0,09 bzw. 0,11, nur bei Studierenden (Leaper & Ayres, 2007)."
+  },
+  {
+   "id": "e78c6199a9",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Welche fünf Erklärungsansätze für Geschlechtsunterschiede gibt es, und was leisten sie?",
+   "a": "Psychoanalytisch (Ödipus, Identifikation): was prüfbar ist, gilt als widerlegt\nlerntheoretisch (Bekräftigung, Imitation): erklärt die kulturelle Form, nicht die Existenz\nkognitiv (Kohlberg; Geschlechtsschema Bem, 1981): erklärt die Zähigkeit des Stereotyps\nkulturpsychologisch: Körper + Ökologie → Arbeitsteilung → Stereotyp\nevolutionspsychologisch: Selektion auf Asymmetrie in der Fortpflanzung, liefert Vorhersagen, bleibt spekulativ.",
+   "exam": true
+  },
+  {
+   "id": "fa08e712cb",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was zeigten Lytton & Romney (1991) zur Bekräftigung durch Eltern?",
+   "a": "20 Studien: geschlechtstypische Bekräftigung d = 0,43, in allen Studien positiv\nVäter stärker (0,49 vs. 0,34), Effekt sinkt mit dem Alter\nKausalfalle: einjährige Jungen spielen schon weniger mit Puppen\nImitation erst ab Schulalter; Adoptionsstudien: keine Elternidentifikation."
+  },
+  {
+   "id": "26f6ead032",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was ist das Geschlechteregalitätsparadox, und wie wird es belegt?",
+   "a": "Mehr Gleichstellung (GDI, GEM, GGGI) → größere, nicht kleinere Unterschiede\nLippa et al. (2010): mentale Rotation, 53 Nationen, r = .47 mit GDI\nauch Werte, Präferenzen, Big Five, Wohlbefinden (Falk & Hermle, 2018)\nPISA 67 Länder (Stoet & Geary, 2018): relative Stärken in egalitären Ländern größer, weniger Frauen mit MINT-Abschluss\nAusnahme: Partnerpräferenzen.",
+   "exam": true
+  },
+  {
+   "id": "59be483be1",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was zeigte Williams & Best (1982) zu Geschlechtsstereotypen?",
+   "a": "Umfangreichste Studie: männlich in ≥ 90 % der Kulturen z. B. aktiv, aggressiv, dominant, stark, unabhängig\nweiblich z. B. herzlich, emotional, sensibel, abhängig, furchtsam\ndrei Faktoren Bewertung, Aktivität, Stärke – männlich überall aktiver und stärker\nin der Bewertung im Mittel keine Bevorzugung."
+  },
+  {
+   "id": "6e66596d52",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Welche Vorhersagen leitet die Evolutionspsychologie aus der Fortpflanzungsasymmetrie ab, und wo liegen Grenzen?",
+   "a": "Asymmetrie: Männer Quantität oder Qualität, Frauen nur Qualität\nVorhersagen: Männer weniger wählerisch, Aussehen vs. Status, Polygynie, weniger Erziehung, Eifersucht\nBelege: 849 Kulturen, 83 % Polygynie; Schmitt (2005): Männer wünschen überall mehr Partner\nProbleme: Optimalität, Pfad, Gene unbekannt, isolierte Mechanismen; Ökologie entscheidet mit."
+  },
+  {
+   "id": "a7268b8e51",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Was ist der naturalistische Fehlschluss?",
+   "a": "Aus Tatsachen (Sein) werden Normen (Sollen) abgeleitet\n„Kulturelle Universalien im Verhalten allein rechtfertigen nichts. Aus Sein folgt nicht Sollen.“\nzweiter Trugschluss: universell heißt nicht ewig (Status und Kinderzahl früher positiv, heute nicht)\nPsychologie beurteilt Normen, setzt sie nicht.",
+   "exam": true
+  },
+  {
+   "id": "576469dc3b",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Zusammenhang: Wie verbindet das integrative Modell (Abb. 7.9) Evolution und Kultur?",
+   "a": "Evolutionärer Pfad und klassisch kulturpsychologischer Pfad wirken auf dieselben Unterschiede\nKörper erklärt das Universelle, Ökologie das Kulturspezifische (Wood & Eagly)\nArbeitshypothese: alle Pfade sind relevant – „angeboren oder anerzogen“ ist die falsche Frage."
+  },
+  {
+   "id": "2203dda2cb",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Zusammenhang: Warum widerlegt der Befund pränataler Unterschiede eine reine Sozialisationserklärung, aber nicht den Einfluss der Umwelt?",
+   "a": "Pränatal d = 0,33 → Unterschied vor jeder Erziehung vorhanden\nZunahme mit dem Alter kann Verstärkung durch Umwelt sein (Bekräftigung, Stereotyp)\nPrüfstein für lerntheoretische und kognitive Ansätze."
+  },
+  {
+   "id": "5915a0aef0",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Fall: Ordne zu, welche Erklärung den Befund gut erklärt und welche daran scheitert: a) Jungen bewegen sich vor der Geburt mehr, b) Väter bekräftigen stärker, c) Gleichstellungsparadox, d) Männer wünschen weltweit mehr Partner.",
+   "a": "a) gut: biologisch/evolutionär; scheitert: lerntheoretisch, kognitiv\nb) gut: lerntheoretisch; Kausalfalle (Kinder zeigen Unterschiede schon vorher)\nc) gut: Freiheit zur Wahl relativer Stärken; scheitert: reine Sozialisations-/Gleichstellungserklärung\nd) gut: evolutionspsychologisch (Asymmetrie); kulturpsychologisch nur mit gemeinsamem Kern.",
+   "exam": true
+  },
+  {
+   "id": "6e03d6a5ca",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Fall: Ein Arbeitgeber will wegen d = 0,93 (Dinge vs. Menschen) für technische Stellen bevorzugt Männer einladen. Nimm Stellung.",
+   "a": "d = 0,93 groß, aber weite Überlappung der Verteilungen → viele Frauen mit hohem Dinge-Interesse\nGruppenmittelwert sagt über Einzelperson wenig\nfair: individuelle Interessen und Eignung erfassen\nnaturalistischer Fehlschluss: aus Sein folgt nicht Sollen."
+  },
+  {
+   "id": "75d5c091d6",
+   "topic": "VL 9 · Geschlechtsunterschiede",
+   "q": "Fall: Eine Beraterin geht davon aus, dass ihr männlicher Klient „als Mann“ sicher keine Ängste anspricht. Wo führt das Stereotyp in die Irre?",
+   "a": "Stereotyp = übertriebener wahrer Kern (Abb. 7.2); Neurotizismus-Unterschied nur klein\nGeschlechtsschema (Bem) filtert Wahrnehmung und Erwartung\ndagegen: individuell diagnostizieren, Befunde zur Überlappung kennen."
+  },
+  {
+   "id": "c674629d21",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was unterscheidet Ich, Mich und Selbstkonzept (James, 1890)?",
+   "a": "Ich: der, der weiß (Subjekt)\nMich: das, was er über sich weiß (Objekt)\nSelbstkonzept: dispositionaler Anteil des Mich – mittelfristig stabiles, universelles und individualtypisches Wissen über die eigene Person.",
+   "exam": true
+  },
+  {
+   "id": "962a48db1c",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was unterscheidet Selbstkonzept und Selbstwertgefühl?",
+   "a": "Selbstkonzept: Wissen über mich (Fakten, Rollen, Eigenschaften, z. B. „Ich studiere Psychologie“)\nSelbstwertgefühl: Bewertung der eigenen Person, Zufriedenheit mit sich („Damit bin ich zufrieden“)\nuniversell (teilen viele) vs. individualtypisch (unterscheidet mich – Interesse der Persönlichkeitspsychologie).",
+   "exam": true
+  },
+  {
+   "id": "6acd0863ed",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was zeigt der Forer-Effekt für das Selbstbild?",
+   "a": "Pseudo-Gutachten („Sie sind eher selbstkritisch …“) halten > 90 % US-Studierender für besonders charakteristisch\nPseudovorhersagen klingen persönlich, gelten für fast alle (Horoskope)\nmanches erscheint individualtypisch, obwohl fast alle es teilen (Forer, 1949; Snyder & Shenkel, 1975)."
+  },
+  {
+   "id": "66f03519d2",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Wie wirkt das Selbstkonzept als Schema (Markus, 1977; Deutsch et al., 1988)?",
+   "a": "Schema = Wissen, das neue Information vorsortiert, wie eine Brille\nMarkus: bei extremem, wichtigem Selbstbild werden passende Wörter schneller verarbeitet\nDeutsch et al.: 62 Studentinnen, spontan genannte eigene Eigenschaften schneller erkannt, besser erinnert\ngilt auch für das Ideal-Selbst.",
+   "exam": true
+  },
+  {
+   "id": "defd697ce8",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Welche vier Quellen des Selbstwissens gibt es?",
+   "a": "Selbstwahrnehmung: eigenen Körper und Verhalten beobachten\nSelbsterinnerung: autobiografisches Gedächtnis\nsoziales Spiegeln: an anderen ablesen, wie sie mich sehen\nsozialer Vergleich: an einer Bezugsgruppe in ähnlicher Lage messen\ndrei (wahrnehmen, erinnern, spiegeln) sind in Richtung des bestehenden Selbstbilds gefärbt, der Vergleich durch die Bezugsgruppe.",
+   "exam": true
+  },
+  {
+   "id": "e80a41c7ae",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Warum stabilisieren sich Unterschiede im Selbstkonzept?",
+   "a": "Wahrnehmung ist erwartungsgesteuert, Hypothese = Selbstkonzept\nSelbstkonsistenz (self-verification): Abweichendes wird passend gemacht\nErinnerungen werden dem heutigen Selbstbild angepasst\n„Wir tendieren dazu, uns so zu sehen, wie wir zu sein glauben.“"
+  },
+  {
+   "id": "a24c837948",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was zeigten Kenny & DePaulo (1993) zum sozialen Spiegeln?",
+   "a": "8 Studien, 569 Personen\ndurchschnittliches Urteil der Bekannten relativ gut vorhergesagt\nUnterschiede zwischen Bekannten nicht vorhergesagt („in jedem Spiegel dasselbe Bild“)\nSelbstbild und vermutetes Fremdbild .87 → Projektion\nnur oberflächlich Bekannte untersucht."
+  },
+  {
+   "id": "99bddfd337",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was ist der Big-Fish-Little-Pond-Effekt?",
+   "a": "Selbstwert folgt dem Vergleich mit der Bezugsgruppe, nicht der Leistung allein\nWechsel auf weiterführende Schule verändert schulischen Selbstwert (Asendorpf & van Aken, 1993)\nMarsh & Hau (2004): Effekt ausnahmslos in 26 Kulturen.",
+   "exam": true
+  },
+  {
+   "id": "010eab1035",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Wie ist das Selbstwertgefühl aufgebaut, und wie wird es gemessen?",
+   "a": "Hierarchisch nach Bereichen (Shavelson et al., 1976), schon bei Kindergartenkindern bestätigt (Marsh et al., 1991)\nallgemeiner Selbstwert: Rosenberg-Skala (1965), dt. von Collani & Herzberg (2003), 10 Items, teils umgepolt."
+  },
+  {
+   "id": "e2f5dbf68b",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was zeigten Marsh & Hau (2004) zum Selbstwert in Mathe und Sprache?",
+   "a": "Leistungen Mathe–Sprache hängen eng zusammen (.76)\nSelbstwert Mathe–Sprache fast gar nicht (.04)\nKreuzpfade: gute Leistung im einen Fach senkt den Selbstwert im anderen (−.19)\nGrund: Vergleich auch mit sich selbst („Ich bin eher der Sprachtyp“) – Bereiche werden gegeneinander übertrieben.",
+   "exam": true
+  },
+  {
+   "id": "29880e4c94",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Macht Selbstwert erfolgreich oder Erfolg selbstbewusst (Orth & Robins, 2022)?",
+   "a": "Metaanalysen/Längsschnitte: Selbstwert heute, Ergebnis später, Ausgangsniveau herausgerechnet\nSelbstwert sagt spätere Veränderungen vorher, über alle Kriterien .10 – klein, aber in vielen Bereichen\nam stärksten Depressivität (−.16, 77 Studien), Einkommen nicht signifikant.",
+   "exam": true
+  },
+  {
+   "id": "e2b295476a",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Ist ein bisschen Selbstüberschätzung gesund?",
+   "a": "Mäßige Selbstüberschätzung ist der Normalfall; Realismus/Unterschätzung eher bei depressiven Tendenzen, niedrigem Selbstwert\nDufner et al. (2019): mäßige Überschätzung → höhere Lebenszufriedenheit, Wertschätzung durch andere\nstärkere Überschätzung als andere → mehr sozial unerwünschte Eigenschaften."
+  },
+  {
+   "id": "c42ac42d5d",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was zeigt die Forschung zur Selbstdarstellung online?",
+   "a": "Selbstdarstellung = Eindrucksmanagement, Ziele: bestätigt werden oder besser dastehen\nHomepages (2004): Urteile treffen das Selbstbild zu .31, Extraversion und Verträglichkeit geschönt\nFacebook (2010): .28, kein signifikanter Bezug zum Ideal-Selbst → Profile zeigen eher, wie jemand ist."
+  },
+  {
+   "id": "ff31474e85",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was ist Wohlbefinden, und womit hängt es zusammen?",
+   "a": "Subjektive Seite der Gesundheit: Lebenszufriedenheit (Urteil) + Glücklichsein (Häufigkeit/Stärke positiver und negativer Gefühle)\nwestlich eng am Selbstwert (ca. .60), dazu erlebte Kontrolle, Extraversion, wenig Neurotizismus\nEinkommen in reichen Ländern nur ca. .10\nstark persönlichkeitsabhängig.",
+   "exam": true
+  },
+  {
+   "id": "8420a0761b",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Wie gut schätzen wir das Glück anderer ein (Diener & Diener, 1996)?",
+   "a": "Psychologiestudierende schätzten 61 % (USA gesamt) und 34 % (dauerhaft Psychiatrie) überwiegend glücklich\ntatsächlich 83 % und 57 %\n100 reichste US-Bürger nur minimal glücklicher\nLebensumstände zählen weniger als angenommen."
+  },
+  {
+   "id": "718615133d",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Was besagt das Regelkreismodell (Headey & Wearing, 1989), und was zeigen die Daten?",
+   "a": "Wohlbefinden schwankt um einen persönlichen Sollwert, strebt nach Ereignissen zurück\nPanel > 20.000 Personen (Diener et al., 2006): nach Heirat zurück, nach Scheidung, Verwitwung und Arbeitslosigkeit auch nach 5 Jahren nicht wieder das alte Niveau.",
+   "exam": true
+  },
+  {
+   "id": "9ecc5a9b75",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Welche drei Grundbedürfnisse nennt die Selbstbestimmungstheorie (Ryan & Deci, 2000)?",
+   "a": "Kompetenz, Autonomie, soziale Verbundenheit – angeboren\nwie Wasser und Nahrung braucht es alle drei, um zu gedeihen\nTagebuchstudien: Wohlbefinden schwankt mit der täglichen Befriedigung\nPraxis: bei wenig Antrieb zuerst das Umfeld ansehen.",
+   "exam": true
+  },
+  {
+   "id": "9a18502af6",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Zusammenhang: Wie hängen die vier Quellen, das Verhalten und der Selbstwert zusammen (Abb. 4.25)?",
+   "a": "Quellen, Verhalten und Selbstdarstellung wirken auf das Selbstwertgefühl, das wirkt zurück\nModell erklärt vieles, sagt aber praktisch nichts vorher, da Pfadstärken fehlen\nRückmeldung wird durchs Selbstbild gefiltert."
+  },
+  {
+   "id": "40106e97d1",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Zusammenhang: Wie wandert das Geschlechtsstereotyp aus VL 9 ins Selbstkonzept?",
+   "a": "Stereotyp prägt Erwartungen und Rückmeldungen anderer (soziales Spiegeln)\nSelbstwahrnehmung ist erwartungsgesteuert und schematisch\noffene Frage aus VL 9: spiegeln Big-Five-Selbstberichte nur das Stereotyp?"
+  },
+  {
+   "id": "90681544fa",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Fall: Jemand hat in Mathe eine Zwei, in Deutsch eine Eins und fühlt sich in Mathe schwach. Erkläre.",
+   "a": "Interner Vergleich zwischen Fächern (Marsh & Hau, 2004)\nBereiche werden gegeneinander übertrieben, Selbstwert Mathe–Deutsch kaum korreliert (.04)\nKreuzpfad: gute Deutschleistung senkt Mathe-Selbstwert (−.19).",
+   "exam": true
+  },
+  {
+   "id": "a153b8f414",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Fall: Eine Klassenbeste wechselt auf ein Elitegymnasium; ihr schulischer Selbstwert sinkt, obwohl ihre Leistung gleich bleibt. Erkläre.",
+   "a": "Big-Fish-Little-Pond-Effekt: Selbstwert hängt am sozialen Vergleich mit der Bezugsgruppe\nneue, leistungsstärkere Bezugsgruppe → relativ schlechter\nin 26 Kulturen belegt (Marsh & Hau, 2004).",
+   "exam": true
+  },
+  {
+   "id": "5a17f86fd1",
+   "topic": "VL 10 · Selbst, Selbstwert & Wohlbefinden",
+   "q": "Fall: Ein Mitarbeiter ist trotz gutem Gehalt antriebslos; er arbeitet streng kontrolliert, allein und mit unklarem Feedback. Was empfiehlt die Selbstbestimmungstheorie?",
+   "a": "Grundbedürfnisse prüfen: Autonomie (Kontrolle), Verbundenheit (allein), Kompetenz (kein Feedback)\nUmfeld ändern: Spielräume, Team, klare Rückmeldung\nEinkommen hängt nur gering mit Wohlbefinden zusammen."
+  },
+  {
+   "id": "8dc1b60a9f",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was sind Motive, und welche werden unterschieden?",
+   "a": "Stabile Unterschiede darin, wie stark uns bestimmte Situationen anspornen (Neyer & Asendorpf, 2024)\nklassische Trias seit Murray (1938): Leistung (Erfolg suchen), Macht (andere beeinflussen, kontrollieren), Anschluss (Kontakt suchen)\ndazu Intimität: Nähe und Vertrautheit (McAdams, 1980).",
+   "exam": true
+  },
+  {
+   "id": "6e083c9220",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was unterscheidet implizite und explizite Motive, und wie misst man sie?",
+   "a": "Implizit: über Bildgeschichten (TAT, Murray 1943 – eigene Themen werden projiziert)\nexplizit: Fragebogen, z. B. Unified Motive Scales (Schönbrodt & Gerstenberg, 2012)\nhängen kaum zusammen: r = .13 (Köllner & Schultheiss, 2014)\nMcClelland et al. (1989): implizit eher spontanes (operantes), explizit eher anreizgesteuertes (respondentes) Verhalten – nur teilweise bestätigt.",
+   "exam": true
+  },
+  {
+   "id": "f9c4c7d70e",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Welche Stärken und Schwächen hat der TAT?",
+   "a": "Schwäche: wenig zuverlässig – interne Konsistenz um .50, Retest .50–.60 (Brunstein & Heckhausen, 2018)\nStärke: sagt Verhalten ähnlich gut vorher wie Fragebögen (Spangler, 1992)."
+  },
+  {
+   "id": "d95c204664",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was passiert, wenn persönliche Ziele und Motive auseinanderlaufen?",
+   "a": "Persönliche Ziele: bewusste, wichtige, mittel- bis langfristige Vorhaben (Brunstein & Maier, 1996)\nBrunstein et al. (1995, 1998): passende Ziele → besseres Befinden; Fortschritt hebt die Stimmung nur bei motivpassenden Zielen\nÜbereinstimmung impliziter und expliziter Motive fördert Gesundheit und Wohlbefinden."
+  },
+  {
+   "id": "f07cc49ab8",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was besagt Atkinsons Risikowahlmodell (1957)?",
+   "a": "Erwartung × Wert: Leistungsmotivation = M × (1 − W) × W (W = Erfolgswahrscheinlichkeit)\nErfolgsmotivierte reizen mittelschwere Aufgaben (W ≈ 0,5) am stärksten\nMisserfolgsmotivierte meiden genau diese (wählen sehr leicht oder sehr schwer)\nBefundlage gemischt (Brunstein & Heckhausen, 2018).",
+   "exam": true
+  },
+  {
+   "id": "cc97621e18",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Welche Handlungsüberzeugungen unterscheiden Neyer & Asendorpf (2024)?",
+   "a": "Erwartungen: Erfolgschancen über-/unterschätzen (Erwartungsstil)\nHandlungskontrolle: handlungs- vs. lageorientiert (Kuhl, 1983)\nUrsachen: bei sich oder in den Umständen suchen (Attributionsstil)\nzusammen: Handlungsoptimismus – gilt je Lebensbereich."
+  },
+  {
+   "id": "012b24d519",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was unterscheidet Selbstwirksamkeit und Kontrollüberzeugung?",
+   "a": "Selbstwirksamkeit (Bandura, 1997): „Ich kann dieses Verhalten ausführen“\nKontrollüberzeugung (Rotter, 1954): Folgen selbst steuern (internal) oder ausgeliefert sein (external)\nals genereller Stil gedacht, Befunde sprechen für Bereichsspezifität.",
+   "exam": true
+  },
+  {
+   "id": "c256784f4d",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Wie attribuieren Erfolgs- und Misserfolgsmotivierte?",
+   "a": "Erfolgsmotivierte: Erfolg → eigene Fähigkeit; Misserfolg → Anstrengung, Pech, Aufgabe (Stiensmeier-Pelster & Heckhausen, 2018)\nMisserfolgsmotivierte umgekehrt (Misserfolg → mangelnde Fähigkeit) – schadet dem Selbstwert\nSchüchterne zeigen dasselbe selbstwertschädliche Muster im sozialen Bereich.",
+   "exam": true
+  },
+  {
+   "id": "d193dcea18",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was unterscheidet Mittelwertstabilität und Positionsstabilität (Mund et al., 2018)?",
+   "a": "Mittelwertstabilität: Durchschnitt der Gruppe bleibt gleich\nPositions- (Rangordnungs-)stabilität: Reihenfolge der Personen bleibt gleich\nmöglich: alle steigen gleich (Mittelwert ändert sich, Positionen bleiben) oder Positionen ändern sich bei gleichem Mittelwert.",
+   "exam": true
+  },
+  {
+   "id": "8516dffe01",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Wie verändern sich die Big Five im Mittel über das Leben?",
+   "a": "20 bis 40: Neurotizismus ↓, Gewissenhaftigkeit ↑, Verträglichkeit ↑ (Roberts et al., 2006; Bleidorn et al., 2022)\nExtraversion, Offenheit weniger eindeutig\nhohes Alter (Kandler et al., 2015, Anfang bis Mitte 70): Neurotizismus ↑, Gewissenhaftigkeit und Verträglichkeit ↓\n„Reifung“ problematisch, da erwünschtes Endziel unterstellt.",
+   "exam": true
+  },
+  {
+   "id": "9a85b8dd3b",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Wie stabil ist die Rangordnung der Persönlichkeit?",
+   "a": "Über mehrere Jahre meist r = .50 bis .70\nRoberts & DelVecchio (2000): frühe Kindheit ca. .35, steigt bis etwa 50 auf sehr hohes Niveau\nPrinzipien: Stabilität sinkt mit längerem Abstand, bei instabiler Umwelt und bei jüngeren Kindern; IQ am stabilsten.",
+   "exam": true
+  },
+  {
+   "id": "4a78627d7a",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was sagt die Persönlichkeit mit drei Jahren vorher (Caspi et al., 1996)?",
+   "a": "Dunedin: unterkontrollierte Dreijährige mit 21 öfter psychiatrisch und kriminell auffällig\naber > 90 % ohne Suizidversuch oder Gewalttat, Korrelationen < .20\nRoberts et al. (2007): Persönlichkeit sagt Lebenserwartung, Scheidung, Berufserfolg vergleichbar gut vorher wie IQ und sozioökonomischer Status."
+  },
+  {
+   "id": "454f781428",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was sind Selektions- und Sozialisationseffekte von Lebensereignissen?",
+   "a": "Lebensereignisse: stark erlebte Ereignisse außerhalb der gewohnten Umwelt\nSelektion (Persönlichkeit → Ereignis): Extraversion r = .24 mit positiven, Neurotizismus r = .23 mit negativen Ereignissen (Magnus et al., 1993)\nSozialisation (Ereignis → Persönlichkeit): belasteter Zwilling dauerhaft neurotischer (Riese et al., 2014)\nVerhältnis etwa 2:1 (Denissen et al., 2019).",
+   "exam": true
+  },
+  {
+   "id": "eb08a8a3da",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was zeigte die Studie zur ersten Partnerschaft (Neyer & Asendorpf, 2001)?",
+   "a": "489 Erwachsene, 18–30 J., zwei Messungen im Abstand von 4 Jahren\nBeginn einer Partnerschaft: Neurotizismus sinkt, Trennung erhöht ihn nicht wieder\nnatürliches Experiment, Kausalrichtung nicht sicher."
+  },
+  {
+   "id": "eb3fa36545",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Wie entsteht und wirkt Schüchternheit (Asendorpf; Caspi et al., 1988)?",
+   "a": "Temperament (Hemmungssystem) und Ablehnung verstärken sich gegenseitig (Asendorpf, 1989)\ngegenüber Fremden recht stabil, in der vertrauten Gruppe Risiko für den Selbstwert\nschüchterne Jungen (Jg. 1928/29): Heirat und stabile Karriere im Schnitt drei Jahre später."
+  },
+  {
+   "id": "69c67c81f5",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Was sagen Verhaltensgenetik und Umweltforschung zu den Big Five?",
+   "a": "Heritabilität ca. 40 % der Unterschiede, nicht 40 % „von mir“ (Vukasović & Bratko, 2015)\ngeteilte Familienumwelt meist < 10 %, nichtgeteilte meist > 30 % (Loehlin, 1992)\naktive Genom-Umwelt-Korrelation nimmt mit dem Alter zu.",
+   "exam": true
+  },
+  {
+   "id": "1a78ab5a79",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Kann man seine Persönlichkeit gezielt ändern?",
+   "a": "Psychotherapie: Neurotizismus bedeutsam ↓, Offenheit und Extraversion bescheiden ↑ (Roberts et al., 2017)\nVorsatz allein hilft kaum; Wenn-dann-Pläne halfen (Hudson & Roberts, 2014; Hudson & Fraley, 2015)\nHaehner et al. (2024): mit Intervention d = 0,22, Evidenz begrenzt\nEntwicklung weder zufällig noch festgelegt: mittelstark vorhersagbar."
+  },
+  {
+   "id": "75f7a20e72",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Zusammenhang: Wie hängen Motive, Erwartungen und Selbstwert (VL 10) zusammen?",
+   "a": "Atkinson: Motivation = Motiv × Erwartung × Wert\nAttributionsstil Misserfolgsmotivierter senkt den Selbstwert\nSelbstwirksamkeit und Kontrollüberzeugung bereichsspezifisch wie das hierarchische Selbstwertgefühl."
+  },
+  {
+   "id": "c3fc3a188b",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Zusammenhang: Warum widersprechen sich Mittelwertveränderung und hohe Rangordnungsstabilität nicht?",
+   "a": "Alle können sich gleichzeitig verändern (z. B. 20–40 gewissenhafter), während die Reihenfolge erhalten bleibt\nRangordnung festigt sich bis ca. 50\nLebensereignisse und Umwelt erklären individuelle Abweichungen."
+  },
+  {
+   "id": "f3fb40879e",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Fall: Lena wählt im Seminar immer entweder das leichteste oder ein unrealistisch schweres Referatsthema und erklärt schlechte Noten mit „Ich bin eben nicht begabt“. Erkläre.",
+   "a": "Atkinson: misserfolgsmotiviert → meidet mittelschwere Aufgaben (W ≈ 0,5)\nAttribution: Misserfolg auf mangelnde Fähigkeit (internal, stabil) → selbstwertschädlich\nAnsatz: mittelschwere Ziele, Anstrengungsattribution, Selbstwirksamkeit stärken.",
+   "exam": true
+  },
+  {
+   "id": "9aa7bab8d5",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Fall: Ein Kommilitone sagt: „Seit ich mit meiner Freundin zusammen bin, bin ich viel entspannter – Beziehungen machen also emotional stabiler.“ Beurteile.",
+   "a": "Passt zu Neyer & Asendorpf (2001): Neurotizismus sinkt mit erster Partnerschaft\naber Selektion möglich: emotional Stabilere gehen eher Beziehungen ein (Selektion ca. doppelt so häufig wie Sozialisation)\nnatürliches Experiment, Kausalrichtung unsicher.",
+   "exam": true
+  },
+  {
+   "id": "fc987c77ad",
+   "topic": "VL 11 · Motive, Erwartungen & Persönlichkeitsentwicklung",
+   "q": "Fall: Eine Studentin hat laut Fragebogen ein hohes Leistungsmotiv, im TAT schreibt sie aber kaum Leistungsthemen; sie fühlt sich trotz guter Noten unzufrieden. Erkläre.",
+   "a": "Explizites (Fragebogen) und implizites Motiv (TAT) hängen kaum zusammen (r = .13)\nZiele passen nicht zum impliziten Motiv → Fortschritt hebt die Stimmung nicht (Brunstein et al.)\nmotivkongruente Ziele suchen."
+  },
+  {
+   "id": "9b74e99cb2",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Wie ist der Stärkenbaum aufgebaut?",
+   "a": "Erde: drei Werthaltungen\nWurzeln: fünf Signaturstärken\nStamm: Belege, was man damit geschafft hat\nKrone: Leben in fünf Jahren und eine Stärke für diese Woche."
+  },
+  {
+   "id": "27622dc0c4",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Was ist eine Werthaltung, und wie grenzt sie sich von einer Einstellung ab?",
+   "a": "Maßstab, an dem eigenes und fremdes Verhalten gemessen wird (z. B. Freiheit oder Gleichheit?)\nEinstellung: bezogen auf ein bestimmtes Objekt; Werthaltung: auf breite Klassen\nWerthaltungen schließen immer bestimmte Motive ein (Neyer & Asendorpf, 2024).",
+   "exam": true
+  },
+  {
+   "id": "47a8ce5ac1",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Welche zehn Wertebereiche unterscheidet Schwartz (1992)?",
+   "a": "Macht, Leistung, Hedonismus, Stimulation, Selbstbestimmung, Universalismus, Wohlwollen, Konformität, Traditionalismus, Sicherheit\nin fast allen untersuchten Kulturen dieselben zehn Bereiche.",
+   "exam": true
+  },
+  {
+   "id": "3330f0fdfc",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Wie hängen Werte und Big Five zusammen (Parks-Leduc et al., 2015)?",
+   "a": "Offenheit: stärkste Zusammenhänge, mit Selbstbestimmung r = .52\nVerträglichkeit: höchster Einzelwert, mit Wohlwollen r = .61\nNeurotizismus: kein einziger Zusammenhang\nWerte ab Schulalter stabil messbar, robust gegenüber Interventionen.",
+   "exam": true
+  },
+  {
+   "id": "80f20a1141",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Was ist die VIA-Klassifikation (Seligman et al., 2005)?",
+   "a": "Values in Action: Klassifikation von Charakterstärken\n24 Stärken unter sechs Tugenden: Weisheit und Wissen, Mut, Menschlichkeit, Gerechtigkeit, Mäßigung, Transzendenz\nSignaturstärken: die ersten fünf der eigenen Rangliste\nkein Anspruch auf Universalität, aber in fast allen Kulturen anerkannt."
+  },
+  {
+   "id": "dc5e60b77a",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Welche Stärken sind weltweit am häufigsten, und welche hängen am stärksten mit Lebenszufriedenheit zusammen?",
+   "a": "40 Länder: am häufigsten Freundlichkeit, Fairness, Authentizität, Dankbarkeit, Urteilsvermögen\nam seltensten Vorsicht, Bescheidenheit, Selbstregulation\n„Stärken des Herzens“ (Enthusiasmus, Dankbarkeit, Hoffnung, Bindungsfähigkeit) enger mit Lebenszufriedenheit verbunden als Neugier und Liebe zum Lernen."
+  },
+  {
+   "id": "a7b42752c5",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Was zeigen Seligman et al. (2005) zu den Übungen „you at your best“ und „Stärken neu einsetzen“?",
+   "a": "„You at your best“: direkt danach allen besser, auch der Placebogruppe – danach kein Unterschied mehr\neine Woche täglich eine Signaturstärke neu einsetzen: glücklicher und weniger depressiv bis zu sechs Monate\nEinschränkung: Teilnehmende wollten glücklicher werden."
+  },
+  {
+   "id": "b348317943",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Was zeigte King (2001) zum Schreiben über das „best possible self“?",
+   "a": "81 Studierende, vier Tage je 20 Minuten schreiben\nWohlbefinden drei Wochen später höher bei Schreiben über Lebensziele\nweniger belastend als Schreiben über ein Trauma\nkleine Studie, muss laut Autorin repliziert werden."
+  },
+  {
+   "id": "5eb346e8e4",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Zusammenhang: Wie lesen die Paradigmen den Stärkenbaum?",
+   "a": "Psychodynamisch: unbewusste Konflikte, Abwehr, frühe Prägung – als Ganzes kaum prüfbar\nbehavioristisch: jede Stärke hat eine Lerngeschichte, innere Prozesse außen vor\nEigenschaft (Big Five, Costa & McCrae): Stärken als stabiles Profil im Vergleich, beschreibt statt erklärt\nBandura: Stärken am Vorbild abgeschaut (Beobachtungslernen).",
+   "exam": true
+  },
+  {
+   "id": "efad451b95",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Fall: Eine Freundin hat hohe Offenheit und hohen Neurotizismus. Welche Werthaltungen würdest du nach Parks-Leduc et al. (2015) eher erwarten?",
+   "a": "Offenheit → eher Selbstbestimmung (r = .52) und verwandte Werte\nNeurotizismus → kein Zusammenhang mit Werten, also keine Vorhersage\nKorrelationen beschreiben Gruppen, nicht die Einzelperson."
+  },
+  {
+   "id": "cbe6491e02",
+   "topic": "VL 12 · Selbsterfahrung: Werte, Stärken & Stärkenbaum",
+   "q": "Fall: Ein Coaching-Anbieter verspricht: „Eine Woche lang an Ihre besten Momente denken macht dauerhaft glücklicher.“ Beurteile mit den Befunden.",
+   "a": "Seligman et al. (2005): „you at your best“ wirkte nur kurzfristig, nicht besser als Placebo\ndauerhafter wirkte das neue Einsetzen von Signaturstärken (bis 6 Monate)\nGrenze: motivierte Teilnehmende, Selbstselektion."
   }
  ],
  "dozent": "Florian Ragalmuto, M.Sc.",

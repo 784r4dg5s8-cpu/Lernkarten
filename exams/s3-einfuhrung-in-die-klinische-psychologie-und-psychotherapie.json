@@ -3404,6 +3404,2042 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kp-v6-o1",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Bitte erläutern Sie die Diagnosen depressive Episode, manische Episode und hypomanische Episode anhand wesentlicher diagnostischer Kriterien nach ICD-10 und grenzen Sie diese gegeneinander ab.",
+      "loesung": "Depressive Episode (F32): mind. 2 Wochen, mind. 2 Kernsymptome (depressive Stimmung, Interessen-/Freudeverlust, Antriebsminderung) plus Zusatzsymptome // manische Episode (F30.1): gehobene, expansive oder gereizte Stimmung mind. 1 Woche, mind. 3 Symptome (4 bei nur gereizter Stimmung), schwere Störung der Lebensführung // hypomanische Episode (F30.0): abnorm gehobene/gereizte Stimmung an 4 aufeinanderfolgenden Tagen, mind. 3 Merkmale, Beeinträchtigung, aber keine schwere Störung der Lebensführung und keine psychotischen Symptome.",
+      "kriterien": [
+        {
+          "text": "Depressive Episode: Dauer mind. 2 Wochen und Kernsymptome",
+          "punkte": 2,
+          "stichworte": [
+            "2 wochen",
+            "zwei wochen",
+            "freude",
+            "interesse",
+            "antrieb",
+            "gedrückt",
+            "depressive stimmung"
+          ]
+        },
+        {
+          "text": "Manische Episode: mind. 1 Woche, gehobene/gereizte Stimmung, schwere Beeinträchtigung",
+          "punkte": 2,
+          "stichworte": [
+            "1 woche",
+            "eine woche",
+            "gehoben",
+            "gereizt",
+            "schwer"
+          ]
+        },
+        {
+          "text": "Hypomanie: 4 Tage, leichtere Beeinträchtigung, keine psychotischen Symptome",
+          "punkte": 2,
+          "stichworte": [
+            "4 tage",
+            "vier tage",
+            "leicht",
+            "keine psychot",
+            "kein wahn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v6-o2",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 6,
+      "frage": "Bitte beschreiben Sie zwei ätiologische Modelle der Depression und leiten Sie daraus jeweils eine Behandlungsempfehlung ab.",
+      "loesung": "Verstärker-Verlust-Modell (Lewinsohn): niedrige Rate positiver Verstärker → Depression, Rückzug senkt Verstärkerrate weiter → Aktivitätsaufbau/Verhaltensaktivierung // kognitives Modell (Beck): dysfunktionale Schemata, negative automatische Gedanken, kognitive Triade (Selbst, Umwelt, Zukunft) → kognitive Umstrukturierung // alternativ erlernte Hilflosigkeit (Attribution internal, global, stabil) → Kontrollerleben stärken, Reattribution; biologische Modelle → Pharmakotherapie.",
+      "kriterien": [
+        {
+          "text": "Erstes Modell korrekt beschrieben",
+          "punkte": 2,
+          "stichworte": [
+            "lewinsohn",
+            "verstärker",
+            "beck",
+            "hilflosigkeit",
+            "monoamin"
+          ]
+        },
+        {
+          "text": "Zweites Modell korrekt beschrieben",
+          "punkte": 2,
+          "stichworte": [
+            "kognitive triade",
+            "schemata",
+            "automatische gedanken",
+            "attribution",
+            "verstärker"
+          ]
+        },
+        {
+          "text": "Passende Behandlungsableitungen",
+          "punkte": 2,
+          "stichworte": [
+            "aktivität",
+            "verhaltensaktivierung",
+            "umstrukturierung",
+            "attribution",
+            "medikament",
+            "antidepress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v6-m1",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche der folgenden Störungen gehört nach ICD-10 zu den anhaltenden affektiven Störungen?",
+      "optionen": [
+        "Rezidivierende depressive Störung",
+        "Zyklothymia",
+        "Bipolar-II-Störung",
+        "Hypomanische Episode"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Anhaltende affektive Störungen (F34) sind Zyklothymia und Dysthymia: mind. 2 Jahre, unterhalb der Schwelle voller Episoden."
+    },
+    {
+      "id": "kp-v6-m2",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Behandlung empfiehlt die S3-Leitlinie bei einer schweren depressiven Episode?",
+      "optionen": [
+        "Aktiv-abwartende Begleitung über 14 Tage",
+        "Psychotherapie oder Pharmakotherapie",
+        "Psychotherapie und Pharmakotherapie kombiniert",
+        "Ausschließlich Elektrokrampftherapie"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Leicht: aktiv-abwartend; mittelgradig: Psychotherapie ODER Pharmakotherapie; schwer: Psychotherapie UND Pharmakotherapie (DGPPN et al., 2017)."
+    },
+    {
+      "id": "kp-v6-m3",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "mc",
+      "modus": "multi",
+      "punkte": 1,
+      "frage": "Welche Aussagen zur Epidemiologie affektiver Störungen treffen zu? (Mehrfachauswahl)",
+      "optionen": [
+        "Die Lebenszeitprävalenz der Depression liegt bei Frauen bei ca. 25 %, bei Männern bei ca. 12 %",
+        "Bipolare Störungen betreffen Frauen deutlich häufiger als Männer",
+        "Bei ca. 50 % der bipolar Erkrankten tritt zuerst eine depressive Episode auf",
+        "Eine depressive Episode dauert im Mittel etwa 5 Monate"
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "loesung": "Bei bipolaren Störungen gibt es keine Geschlechtsunterschiede; die übrigen Aussagen stimmen (Berking & Radkovsky, 2012; Hannig & Kowalsky, 2012)."
+    },
+    {
+      "id": "kp-v6-m4",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Was beschreibt die kognitive Triade nach Beck?",
+      "optionen": [
+        "Affektive, kognitive und somatische Symptome der Depression",
+        "Negative Sicht auf sich selbst, die Umwelt und die Zukunft",
+        "Attribution auf internale, globale und stabile Ursachen",
+        "Akuttherapie, Erhaltungsphase und Rezidivprophylaxe"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Kognitive Triade = negative Sicht auf Selbst, Umwelt und Zukunft; C beschreibt die reformulierte Hilflosigkeitstheorie."
+    },
+    {
+      "id": "kp-v6-f1",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Frau S. ist 32 Jahre alt, alleinerziehende Mutter von zwei Kindern (7 und 10) und arbeitet Teilzeit in einer Buchhandlung. In den letzten sechs Monaten hat sich ihr Zustand erheblich verschlechtert: Die Tochter ist häufig krank, gleichzeitig muss Frau S. Überstunden leisten. Sie fühlt sich oft traurig und überfordert und denkt „Ich bin eine schlechte Mutter“ und „Ich schaffe das alles nicht“. Sie hat das Interesse an früheren Freizeitaktivitäten verloren und zieht sich von Freunden zurück. Sie schläft schlecht, hat keinen Appetit und ungewollt fünf Kilogramm abgenommen. Sie fühlt sich hilflos, was ihre Niedergeschlagenheit weiter verstärkt.",
+      "teile": [
+        {
+          "frage": "a) Benennen Sie die Symptome aus der Fallvignette und stellen Sie eine Verdachtsdiagnose nach ICD-10.",
+          "loesung": "Kernsymptome: depressive Stimmung, Interessenverlust // Zusatzsymptome: Schuldgefühle/negativer Selbstwert, Schlafstörung, Appetitverlust mit Gewichtsabnahme, Hilflosigkeit // Dauer > 2 Wochen → depressive Episode (F32), Schweregrad nach Anzahl der Symptome (eher mittelgradig); Ausschluss (hypo)manischer Episoden in der Vorgeschichte.",
+          "kriterien": [
+            {
+              "text": "Kern- und Zusatzsymptome benannt",
+              "punkte": 2,
+              "stichworte": [
+                "traurig",
+                "interesse",
+                "schlaf",
+                "appetit",
+                "gewicht",
+                "schuld",
+                "rückzug"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose depressive Episode F32 mit Zeitkriterium",
+              "punkte": 2,
+              "stichworte": [
+                "f32",
+                "depressive episode",
+                "2 wochen",
+                "sechs monat"
+              ]
+            }
+          ],
+          "punkte": 4
+        },
+        {
+          "frage": "b) Erstellen Sie ein SORKC-Modell für die Situation von Frau S.",
+          "loesung": "S: Krankheit der Tochter, Überstunden // O: Erschöpfung, negative Schemata („schlechte Mutter“) // R: Traurigkeit, negative Gedanken, Rückzug, Schlaf-/Appetitstörung // K: regelmäßig in Belastungssituationen // C: kurzfristig Entlastung durch Rückzug (C–/), langfristig Verlust positiver Verstärker und Zunahme der Hilflosigkeit.",
+          "kriterien": [
+            {
+              "text": "S und O passend benannt",
+              "punkte": 1,
+              "stichworte": [
+                "krank",
+                "überstunden",
+                "stimulus",
+                "organismus",
+                "erschöpf"
+              ]
+            },
+            {
+              "text": "R auf mehreren Ebenen",
+              "punkte": 1,
+              "stichworte": [
+                "gedanke",
+                "rückzug",
+                "traurig",
+                "reaktion"
+              ]
+            },
+            {
+              "text": "Kurz- und langfristige Konsequenzen",
+              "punkte": 1,
+              "stichworte": [
+                "kurzfristig",
+                "langfristig",
+                "verstärker",
+                "konsequenz"
+              ]
+            }
+          ],
+          "punkte": 3
+        },
+        {
+          "frage": "c) Wie und an welcher Stelle würden Sie therapeutisch intervenieren?",
+          "loesung": "Verhaltensaktivierung: Tagesstruktur, angenehme Aktivitäten, soziale Kontakte (Verstärker aufbauen) // kognitive Umstrukturierung der Gedanken „Ich bin eine schlechte Mutter“ // Problemlösen und Entlastung im Alltag (Unterstützung organisieren) // Psychoedukation; bei mittelgradiger Depression Psychotherapie oder Pharmakotherapie.",
+          "kriterien": [
+            {
+              "text": "Verhaltensaktivierung/Aktivitätsaufbau",
+              "punkte": 1,
+              "stichworte": [
+                "aktivität",
+                "verhaltensaktivierung",
+                "verstärker",
+                "tagesstruktur"
+              ]
+            },
+            {
+              "text": "Kognitive Umstrukturierung",
+              "punkte": 1,
+              "stichworte": [
+                "kognitiv",
+                "umstruktur",
+                "gedanken"
+              ]
+            },
+            {
+              "text": "Weitere passende Intervention (Problemlösen, Unterstützung, Psychoedukation)",
+              "punkte": 1,
+              "stichworte": [
+                "problem",
+                "unterstützung",
+                "psychoedukation",
+                "entlast"
+              ]
+            }
+          ],
+          "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "kp-v7-o1",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Bitte stellen Sie die Unterschiede zwischen den Diagnosen in Kapitel F40 und F41 der ICD-10 heraus und nennen Sie jeweils die zugehörigen Störungen.",
+      "loesung": "F40 phobische Störungen: Angst an bestimmte Objekte/Situationen gebunden, Vermeidung – Agoraphobie (ohne/mit Panikstörung), soziale Phobie, spezifische Phobie // F41 andere Angststörungen: Angst nicht situationsgebunden – Panikstörung (spontane Attacken), generalisierte Angststörung (anhaltende Sorgen), Angst und depressive Störung gemischt.",
+      "kriterien": [
+        {
+          "text": "F40: situations-/objektgebundene Angst mit Vermeidung",
+          "punkte": 1,
+          "stichworte": [
+            "situation",
+            "objekt",
+            "gebunden",
+            "vermeid"
+          ]
+        },
+        {
+          "text": "F40-Störungen genannt",
+          "punkte": 2,
+          "stichworte": [
+            "agoraphobie",
+            "soziale phobie",
+            "spezifische phobie"
+          ]
+        },
+        {
+          "text": "F41: nicht situationsgebunden",
+          "punkte": 1,
+          "stichworte": [
+            "nicht situation",
+            "spontan",
+            "frei flottierend",
+            "unabhängig"
+          ]
+        },
+        {
+          "text": "F41-Störungen genannt",
+          "punkte": 2,
+          "stichworte": [
+            "panikstörung",
+            "generalisierte",
+            "gemischt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v7-o2",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 6,
+      "frage": "Bitte beschreiben Sie die Behandlung der Panikstörung mit Agoraphobie. Gehen Sie dabei auf den Bezug zum Störungsmodell ein und nehmen Sie Stellung zur medikamentösen Behandlung.",
+      "loesung": "Störungsmodell: Teufelskreis der Angst (Körperempfindung → katastrophierende Fehlinterpretation → Angst → mehr Körpersymptome), Vermeidung und Sicherheitsverhalten halten aufrecht // Psychoedukation: Teufelskreis per geleitetem Entdecken erarbeiten // kognitive Reattribution der Fehlinterpretationen, interne Reizkonfrontation (z. B. Hyperventilation) // Agoraphobie: Reizkonfrontation in vivo als Mittel der ersten Wahl // Medikamente: SSRI Mittel der Wahl, Benzodiazepine nur akut (Abhängigkeit), hohe Rückfallraten nach Absetzen.",
+      "kriterien": [
+        {
+          "text": "Störungsmodell (Teufelskreis, Vermeidung) erläutert",
+          "punkte": 2,
+          "stichworte": [
+            "teufelskreis",
+            "fehlinterpret",
+            "vermeid",
+            "sicherheitsverhalten"
+          ]
+        },
+        {
+          "text": "Psychoedukation und kognitive Reattribution",
+          "punkte": 1,
+          "stichworte": [
+            "psychoedukation",
+            "reattribu",
+            "kognitiv"
+          ]
+        },
+        {
+          "text": "Interne Konfrontation bzw. Konfrontation in vivo",
+          "punkte": 2,
+          "stichworte": [
+            "interozeptiv",
+            "intern",
+            "hyperventil",
+            "in vivo",
+            "konfrontation",
+            "exposition"
+          ]
+        },
+        {
+          "text": "Stellungnahme Medikation (SSRI, Benzodiazepine, Rückfall)",
+          "punkte": 1,
+          "stichworte": [
+            "ssri",
+            "benzodiazepin",
+            "rückfall",
+            "absetzen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v7-m1",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welches Kriterium unterscheidet die Panikstörung (F41.0) von der Agoraphobie (F40.0)?",
+      "optionen": [
+        "Bei der Panikstörung treten keine vegetativen Symptome auf",
+        "Panikattacken treten bei der Panikstörung spontan und nicht situationsgebunden auf",
+        "Die Panikstörung erfordert eine Dauer von mind. 6 Monaten",
+        "Bei der Agoraphobie fehlt die Einsicht in die Übertriebenheit der Angst"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Panikattacken der Panikstörung sind nicht auf bestimmte Situationen bezogen; die Agoraphobie ist an Situationen wie Menschenmengen oder Reisen gebunden."
+    },
+    {
+      "id": "kp-v7-m2",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Mindestdauer fordert die ICD-10 für die generalisierte Angststörung?",
+      "optionen": [
+        "2 Wochen",
+        "1 Monat",
+        "6 Monate",
+        "2 Jahre"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "GAS (F41.1): mind. 6 Monate vorherrschende Anspannung, Besorgnis und Befürchtungen bezüglich alltäglicher Ereignisse."
+    },
+    {
+      "id": "kp-v7-m3",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Was besagt der Preparedness-Ansatz nach Seligman (1971)?",
+      "optionen": [
+        "Ängste werden ausschließlich durch Modelllernen erworben",
+        "Menschen haben eine evolvierte Bereitschaft, Ängste vor entwicklungsgeschichtlich gefährlichen Reizen auszubilden",
+        "Vermeidung wird durch Angstreduktion negativ verstärkt",
+        "Ängste entstehen durch mangelnde Erfahrung von Bewältigung"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Preparedness: evolutionär relevante Reize (Schlangen, Höhen) werden leichter mit Furcht assoziiert als „neue“ (Steckdosen, Autos). C = 2. Faktor bei Mowrer, D = Erweiterung durch Poulton & Menzies."
+    },
+    {
+      "id": "kp-v7-m4",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Bei welcher Phobie wird Applied Tension eingesetzt?",
+      "optionen": [
+        "Soziale Phobie",
+        "Spinnenphobie",
+        "Blut-, Spritzen- und Verletzungsphobie",
+        "Agoraphobie"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Bei Blut-/Spritzenphobie sinkt der Blutdruck (Ohnmacht); gezieltes Anspannen der Skelettmuskulatur hebt ihn kurzfristig an."
+    },
+    {
+      "id": "kp-v7-f1",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Eine 35-jährige Patientin sucht wiederholt wegen Herzrasen, Schwindel, Übelkeit, Druck im Kopf, Magen- und Brustschmerzen verschiedene Notfallambulanzen auf. Auch beim Hausarzt kommt es zu häufigen notfallmäßigen Konsultationen. Wiederholte somatische und fachärztliche Abklärungen blieben ohne Befund. Die Beschwerden bestehen seit fünf bis sechs Jahren; zuletzt kam es zunehmend zu Arbeitsausfällen. Nach ihrer Befindlichkeit gefragt, berichtet die Patientin, dass sie sich häufig Sorgen mache um ihre Kinder, ihre Zukunft und vieles andere mehr.",
+      "teile": [
+        {
+          "frage": "a) Welche psychopathologischen Symptome sind erkennbar, und welche Verdachtsdiagnose stellen Sie?",
+          "loesung": "Körperliche Angstsymptome (Herzrasen, Schwindel, Übelkeit, Brustschmerz) ohne organischen Befund // anhaltende, vielfältige Sorgen (Kinder, Zukunft) über Jahre // Funktionseinschränkung (Arbeitsausfälle) // Verdacht: generalisierte Angststörung (F41.1): mind. 6 Monate Anspannung und Sorgen über Alltägliches plus mind. 4 Angstsymptome.",
+          "kriterien": [
+            {
+              "text": "Symptome benannt (körperliche Angstsymptome, Sorgen)",
+              "punkte": 2,
+              "stichworte": [
+                "herzrasen",
+                "schwindel",
+                "übelkeit",
+                "sorgen"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose GAS mit Begründung",
+              "punkte": 2,
+              "stichworte": [
+                "generalisierte",
+                "f41.1",
+                "6 monate",
+                "sorgen"
+              ]
+            }
+          ],
+          "punkte": 4
+        },
+        {
+          "frage": "b) Welche Differenzialdiagnosen kommen in Frage?",
+          "loesung": "Panikstörung (abrupte, spontane Attacken?) // somatoforme Störung bzw. Hypochondrie (Fokus auf körperliche Beschwerden/Krankheitsangst) // depressive Störung // organische Ursache (z. B. Hyperthyreose) ist abzuklären bzw. auszuschließen.",
+          "kriterien": [
+            {
+              "text": "Mind. zwei passende psychische Differenzialdiagnosen",
+              "punkte": 2,
+              "stichworte": [
+                "panik",
+                "somatoform",
+                "hypochond",
+                "depress"
+              ]
+            },
+            {
+              "text": "Organischen Ausschluss benannt",
+              "punkte": 1,
+              "stichworte": [
+                "organisch",
+                "hyperthyreose",
+                "körperlich ausschl",
+                "somatisch abgeklärt"
+              ]
+            }
+          ],
+          "punkte": 3
+        },
+        {
+          "frage": "c) Welchen ätiologischen Erklärungsansatz würden Sie heranziehen, und welche Behandlung leiten Sie ab?",
+          "loesung": "Kognitiv-behavioral (Filipek et al., 2012): verzerrte Informationsverarbeitung, Sorgen als dysfunktionale Bewältigung/Vermeidung aversiverer Zustände, Springen zwischen Themen mit Angstabfall verstärkt, Rückversicherung (Arztbesuche) hält aufrecht // Behandlung: Psychoedukation, kognitive Umstrukturierung (Realitäts-Check, Vor-/Nachteile des Sorgens), Sorgenexposition, Entspannungstraining.",
+          "kriterien": [
+            {
+              "text": "Kognitiv-behavioraler Ansatz mit Sorgen als Vermeidung",
+              "punkte": 2,
+              "stichworte": [
+                "sorgen",
+                "vermeid",
+                "verstärk",
+                "rückversicher",
+                "kognitiv"
+              ]
+            },
+            {
+              "text": "Passende Interventionen",
+              "punkte": 1,
+              "stichworte": [
+                "sorgenexposition",
+                "umstruktur",
+                "entspannung",
+                "psychoedukation"
+              ]
+            }
+          ],
+          "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "kp-v8-o1",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Bitte definieren Sie unter Zuhilfenahme der ICD-10, was unter einer Zwangsstörung verstanden wird, und unterscheiden Sie Zwangsgedanken von Zwangshandlungen.",
+      "loesung": "F42: Zwangsgedanken und/oder -handlungen an den meisten Tagen über mind. 2 Wochen; als eigene erlebt, wiederholt, als übertrieben/unsinnig erkannt, Widerstand (mind. gegen einen erfolglos), Ausführung nicht angenehm; deutliches Leiden oder Beeinträchtigung // Zwangsgedanken: sich aufdrängende Gedanken, Bilder, Impulse, die Angst und Anspannung auslösen // Zwangshandlungen: Rituale (Waschen, Kontrollieren, Ordnen), die kurzfristig Erleichterung bringen und eine befürchtete Gefahr abwenden sollen.",
+      "kriterien": [
+        {
+          "text": "Zeitkriterium mind. 2 Wochen",
+          "punkte": 1,
+          "stichworte": [
+            "2 wochen",
+            "zwei wochen"
+          ]
+        },
+        {
+          "text": "Merkmale: eigene Gedanken, Einsicht, Widerstand, nicht angenehm",
+          "punkte": 2,
+          "stichworte": [
+            "eigene",
+            "unsinnig",
+            "übertrieben",
+            "widerstand",
+            "ich-dyston"
+          ]
+        },
+        {
+          "text": "Leiden/Beeinträchtigung",
+          "punkte": 1,
+          "stichworte": [
+            "leiden",
+            "beeinträchtig"
+          ]
+        },
+        {
+          "text": "Abgrenzung Zwangsgedanken vs. -handlungen",
+          "punkte": 2,
+          "stichworte": [
+            "angst",
+            "anspannung",
+            "ritual",
+            "erleichterung",
+            "handlung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v8-o2",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "offen",
+      "stufe": "analyse",
+      "punkte": 6,
+      "frage": "Bitte beschreiben Sie die Behandlung von Zwangsstörungen. Gehen Sie dabei auf den Bezug zum Störungsmodell ein und nehmen Sie Stellung zur medikamentösen Behandlung.",
+      "loesung": "Störungsmodell (Mowrer; Salkovskis): katastrophisierende Bewertung von Intrusionen (Thought-Action-Fusion, Verantwortung), Zwangshandlungen senken Angst kurzfristig und werden negativ verstärkt, verhindern korrigierende Erfahrungen // Behandlung: KVT mit Exposition und Reaktionsverhinderung als erste Wahl (S3, Empfehlungsgrad A), Expositionshierarchie, Unsicherheitsakzeptanz, Verhaltensexperimente, kognitive Umstrukturierung, metakognitive Arbeit, Rückfallprophylaxe // Medikamente: SSRI, ggf. niedrig dosierte atypische Neuroleptika; Symptome steigen nach Absetzen wieder an.",
+      "kriterien": [
+        {
+          "text": "Bezug zum Störungsmodell (negative Verstärkung, Bewertung von Intrusionen)",
+          "punkte": 2,
+          "stichworte": [
+            "verstärk",
+            "salkovskis",
+            "mowrer",
+            "thought-action",
+            "bewertung"
+          ]
+        },
+        {
+          "text": "Exposition mit Reaktionsverhinderung als Kern",
+          "punkte": 2,
+          "stichworte": [
+            "reaktionsverhinderung",
+            "exposition",
+            "response prevention"
+          ]
+        },
+        {
+          "text": "Kognitive Elemente/Unsicherheitsakzeptanz",
+          "punkte": 1,
+          "stichworte": [
+            "kognitiv",
+            "unsicherheit",
+            "metakognit",
+            "verhaltensexperiment"
+          ]
+        },
+        {
+          "text": "Stellungnahme Medikation",
+          "punkte": 1,
+          "stichworte": [
+            "ssri",
+            "absetzen",
+            "neurolept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v8-m1",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welches Merkmal spricht für eine zwanghafte Persönlichkeitsstörung und gegen eine Zwangsstörung?",
+      "optionen": [
+        "Das Verhalten wird als ich-dyston erlebt",
+        "Es treten Intrusionen und Rituale auf",
+        "Das Verhalten wird als ich-synton erlebt („ich will das so“)",
+        "Die Handlungen sollen eine Katastrophe verhindern"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Zwanghafte PS: ich-synton, keine Intrusionen/Rituale, schleichender Beginn. A, B und D kennzeichnen die Zwangsstörung."
+    },
+    {
+      "id": "kp-v8-m2",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Wie hoch ist die Lebenszeitprävalenz der Zwangsstörung laut Vorlesung?",
+      "optionen": [
+        "0,1–0,5 %",
+        "2–3 %",
+        "10–12 %",
+        "ca. 25 %"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Lebenszeitprävalenz 2–3 %, Männer und Frauen etwa gleich häufig (Zetsche & Exner, 2012)."
+    },
+    {
+      "id": "kp-v8-m3",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Was ist laut Vorlesung das entscheidende Wirkprinzip der Expositionsbehandlung bei Zwängen?",
+      "optionen": [
+        "Die Konfrontation an sich",
+        "Das Unterlassen des Zwangsrituals (Reaktionsverhinderung)",
+        "Die Gabe von Benzodiazepinen",
+        "Das Unterdrücken der Zwangsgedanken"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Nicht die Exposition an sich, sondern das Unterlassen des Rituals ist entscheidend; Gedankenunterdrückung führt zum Rebound-Effekt."
+    },
+    {
+      "id": "kp-v8-m4",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Aussage beschreibt die Thought-Action-Fusion?",
+      "optionen": [
+        "Gedanken werden als von außen eingegeben erlebt",
+        "Etwas zu denken wird gleichgesetzt damit, es zu tun bzw. es wahrscheinlicher zu machen",
+        "Handlungen müssen sich „genau richtig“ anfühlen",
+        "Zwangshandlungen werden automatisch ohne Gedanken ausgeführt"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Thought-Action-Fusion ist eine typische kognitive Verzerrung bei Zwängen (Salkovskis); A wäre eine Ich-Störung bei Psychose, C das Not-just-right-Gefühl."
+    },
+    {
+      "id": "kp-v8-f1",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Herr P. (22 Jahre, Student) war schon immer ordentlich und etwas perfektionistisch. Kurz nach Studienbeginn entwickelte er die Angst, ihm könne ein entscheidender Fehler unterlaufen und er werde sein Studium nicht schaffen. Jede E-Mail an Dozierende liest er fünf- bis siebenmal, bevor er sie abschickt; danach fragt er seine Freundin mehrfach, ob es richtig war. Seit einem Brand in einem Nachbarwohnheim plagt ihn der Gedanke, er könne versehentlich die Wohnung in Brand setzen und seine Mitbewohner gefährden. Beim Verlassen der Wohnung kontrolliert er zwei- bis dreimal alle Stecker, den Herd und die Badlüftung und verpasst dadurch oft den Bus. Er weiß, dass sein Verhalten übertrieben ist, kann dem Drang aber nicht widerstehen. Inzwischen ist er erschöpft und geht abends nicht mehr mit Kommilitonen aus.",
+      "teile": [
+        {
+          "frage": "a) Benennen Sie die Symptome und stellen Sie eine Verdachtsdiagnose nach ICD-10 mit Begründung.",
+          "loesung": "Zwangsgedanken (Fehler, Brand, Verantwortung für andere) und Zwangshandlungen (Kontrollieren, wiederholtes Lesen, Rückversicherung) // Einsicht in Übertriebenheit, Widerstand erfolglos, Leiden und Beeinträchtigung (Zeitverlust, Rückzug) // Zwangsstörung, Zwangsgedanken und -handlungen gemischt (F42.2).",
+          "kriterien": [
+            {
+              "text": "Zwangsgedanken und Zwangshandlungen benannt",
+              "punkte": 2,
+              "stichworte": [
+                "gedanke",
+                "kontroll",
+                "brand",
+                "rückversicher",
+                "lesen"
+              ]
+            },
+            {
+              "text": "ICD-Merkmale (Einsicht, Widerstand, Beeinträchtigung)",
+              "punkte": 1,
+              "stichworte": [
+                "übertrieben",
+                "widerstand",
+                "einsicht",
+                "beeinträchtig"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose F42 (F42.2)",
+              "punkte": 1,
+              "stichworte": [
+                "f42",
+                "zwangsstörung"
+              ]
+            }
+          ],
+          "punkte": 4
+        },
+        {
+          "frage": "b) Grenzen Sie die Störung von einer zwanghaften Persönlichkeitsstörung ab.",
+          "loesung": "Herr P. erlebt die Zwänge ich-dyston (will es so nicht), hat Intrusionen und Rituale, plötzlicher Beginn nach Studienstart, Handlungen dienen der Abwendung einer Katastrophe // zwanghafte PS: ich-synton, keine Intrusionen/Rituale, schleichender Beginn seit der Kindheit; seine Ordentlichkeit allein wäre eher ein Persönlichkeitszug.",
+          "kriterien": [
+            {
+              "text": "Ich-dyston vs. ich-synton",
+              "punkte": 1,
+              "stichworte": [
+                "ich-dyston",
+                "ich-synton",
+                "dyston",
+                "synton"
+              ]
+            },
+            {
+              "text": "Weitere Abgrenzungsmerkmale (Intrusionen, Beginn, Katastrophe)",
+              "punkte": 1,
+              "stichworte": [
+                "intrusion",
+                "ritual",
+                "plötzlich",
+                "katastrophe",
+                "schleichend"
+              ]
+            },
+            {
+              "text": "Bezug zum Fall (Ordentlichkeit als Persönlichkeitszug, Zwänge ich-dyston)",
+              "punkte": 1,
+              "stichworte": [
+                "ordentlich",
+                "perfektion",
+                "persönlichkeitszug",
+                "herr p"
+              ]
+            }
+          ],
+          "punkte": 3
+        },
+        {
+          "frage": "c) Erstellen Sie ein SORKC-Modell für das Kontrollieren beim Verlassen der Wohnung und leiten Sie das zentrale Behandlungsprinzip ab.",
+          "loesung": "S: Verlassen der Wohnung // O: Perfektionismus, überhöhte Verantwortlichkeit, Erfahrung des Brandes // R: Gedanke „Ich könnte einen Brand verursachen“, Angst, Kontrollieren // K: fast immer // C: kurzfristig Angstreduktion (negative Verstärkung), langfristig Zeitverlust, Erschöpfung, keine Erfahrung, dass nichts passiert // Behandlung: Exposition mit Reaktionsverhinderung (Wohnung ohne Kontrolle verlassen), Unsicherheitsakzeptanz.",
+          "kriterien": [
+            {
+              "text": "S, O und R plausibel",
+              "punkte": 1,
+              "stichworte": [
+                "wohnung",
+                "perfektion",
+                "verantwort",
+                "angst"
+              ]
+            },
+            {
+              "text": "Kurzfristige negative Verstärkung und langfristige Folgen",
+              "punkte": 1,
+              "stichworte": [
+                "kurzfristig",
+                "negativ",
+                "verstärk",
+                "langfristig"
+              ]
+            },
+            {
+              "text": "Exposition mit Reaktionsverhinderung abgeleitet",
+              "punkte": 1,
+              "stichworte": [
+                "reaktionsverhinderung",
+                "exposition",
+                "ohne kontroll"
+              ]
+            }
+          ],
+          "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "kp-v9-o1",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Bitte erläutern Sie das Störungsbild der PTBS nach ICD-10 und das der komplexen PTBS nach ICD-11.",
+      "loesung": "PTBS (F43.1): Ereignis von außergewöhnlicher Bedrohung/katastrophalem Ausmaß // Wiedererleben (Intrusionen, Flashbacks, Albträume) // Vermeidung trauma-assoziierter Reize // Erinnerungslücken oder Übererregung (Schlafstörung, Reizbarkeit, Konzentration, Hypervigilanz, Schreckhaftigkeit) // Beginn innerhalb von 6 Monaten // komplexe PTBS (ICD-11): PTBS-Kriterien plus Probleme der Affektregulation, anhaltend negatives Selbstbild mit Scham/Schuld, Beziehungsschwierigkeiten.",
+      "kriterien": [
+        {
+          "text": "Traumakriterium",
+          "punkte": 1,
+          "stichworte": [
+            "außergewöhnlich",
+            "bedrohung",
+            "katastroph",
+            "trauma"
+          ]
+        },
+        {
+          "text": "Wiedererleben, Vermeidung, Übererregung/Amnesie",
+          "punkte": 2,
+          "stichworte": [
+            "intrusion",
+            "wiedererleb",
+            "flashback",
+            "vermeid",
+            "übererreg",
+            "hypervig"
+          ]
+        },
+        {
+          "text": "Zeitkriterium 6 Monate",
+          "punkte": 1,
+          "stichworte": [
+            "6 monate",
+            "sechs monate"
+          ]
+        },
+        {
+          "text": "Zusatzkriterien der komplexen PTBS",
+          "punkte": 2,
+          "stichworte": [
+            "affektregulation",
+            "selbstbild",
+            "scham",
+            "schuld",
+            "beziehung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v9-o2",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 6,
+      "frage": "Bitte beschreiben Sie das kognitiv-behaviorale Modell der PTBS (Ehlers & Clark) und leiten Sie daraus Interventionsmöglichkeiten ab.",
+      "loesung": "Kern: anhaltendes Gefühl aktueller Bedrohung, obwohl das Trauma vorbei ist // Komponenten: gestörtes Traumagedächtnis (willentlicher Abruf erschwert, Intrusionen), dysfunktionale Interpretationen des Traumas und seiner Folgen („Ich bin schuld“, „Ich komme nie darüber hinweg“), Sicherheits- und Vermeidungsverhalten, das Veränderung verhindert // Interventionen: Exposition in sensu zur Elaboration des Traumagedächtnisses (Hotspots aktualisieren), kognitive Umstrukturierung der Bewertungen, Abbau von Vermeidungs- und Sicherheitsverhalten (in vivo).",
+      "kriterien": [
+        {
+          "text": "Aktuelle Bedrohung trotz vergangenem Trauma",
+          "punkte": 1,
+          "stichworte": [
+            "bedrohung",
+            "aktuell"
+          ]
+        },
+        {
+          "text": "Drei Komponenten benannt",
+          "punkte": 3,
+          "stichworte": [
+            "gedächtnis",
+            "interpretation",
+            "bewertung",
+            "vermeid",
+            "sicherheitsverhalten"
+          ]
+        },
+        {
+          "text": "Passende Interventionen abgeleitet",
+          "punkte": 2,
+          "stichworte": [
+            "exposition",
+            "in sensu",
+            "umstruktur",
+            "hotspot",
+            "in vivo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v9-m1",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Aussage zur Anpassungsstörung (F43.2) ist korrekt?",
+      "optionen": [
+        "Sie setzt ein Ereignis von katastrophalem Ausmaß voraus",
+        "Die Symptome beginnen innerhalb eines Monats und halten nicht länger als 6 Monate an",
+        "Sie geht immer mit Flashbacks einher",
+        "Sie klingt definitionsgemäß innerhalb von Stunden ab"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Anpassungsstörung: Belastung durch entscheidende Lebensveränderung o. Ä., Beginn innerhalb 1 Monats, Dauer max. 6 Monate. D beschreibt die akute Belastungsreaktion."
+    },
+    {
+      "id": "kp-v9-m2",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welches Merkmal kennzeichnet Typ-II-Traumata?",
+      "optionen": [
+        "Einzelnes, unerwartetes Ereignis von kurzer Dauer",
+        "Klare, sehr lebendige Erinnerungen und gute Prognose",
+        "Serie verknüpfter oder lang andauernder, meist von Menschen verursachter Ereignisse",
+        "Ausschließlich Naturkatastrophen"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Typ II: z. B. wiederholte Misshandlung, Geiselhaft, Krieg → diffuse Erinnerungen, Dissoziation, komplexe PTBS. A und B beschreiben Typ I."
+    },
+    {
+      "id": "kp-v9-m3",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Wie viele der mit einem traumatischen Ereignis konfrontierten Personen entwickeln laut Vorlesung eine PTBS?",
+      "optionen": [
+        "ca. 1 %",
+        "ca. 25 %",
+        "ca. 75 %",
+        "nahezu alle"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "PTBS bei ca. 25 % aller Traumatisierten; je nach Trauma bis 50 % (sexuelle Gewalt) bzw. ca. 10 % (Verkehrsunfall) (Zöckler & Cal, 2012)."
+    },
+    {
+      "id": "kp-v9-m4",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Aussage zur Pharmakotherapie der PTBS trifft laut Vorlesung zu?",
+      "optionen": [
+        "Sie ist als alleinige Behandlung Mittel der ersten Wahl",
+        "SSRI können ergänzend helfen, sind allein aber nicht empfehlenswert",
+        "Benzodiazepine sind langfristig die wirksamste Behandlung",
+        "Medikamente verschlechtern die depressive Symptomatik"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "SSRI verbessern PTBS- und depressive Symptome, im Follow-up schneidet KVT aber besser ab – Medikamente nur ergänzend."
+    },
+    {
+      "id": "kp-v9-f1",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Herr S. (28 Jahre) wurde beim Überqueren einer Kreuzung mit dem Fahrrad von einem abbiegenden Auto erfasst. Als er das Auto kommen sah, dachte er: „Das war es, jetzt sterbe ich!“ Er erlitt mehrere Knochenbrüche und Prellungen. Schon in den ersten Tagen danach kamen ihm immer wieder ungewollt lebhafte Bilder des Unfalls vor Augen, er konnte schwer einschlafen und wurde nachts von Albträumen geweckt. Er vermeidet Gespräche über den Unfall, fährt nicht mehr Rad oder Auto und behält als Fußgänger ständig alle Autos im Blick. Er fürchtet, verrückt zu werden, zieht sich von Freunden zurück, hat Hobbys aufgegeben, kann sich bei der Arbeit kaum konzentrieren und fühlt sich zunehmend niedergeschlagen und antriebslos.",
+      "teile": [
+        {
+          "frage": "a) Ordnen Sie die Symptome den Symptomgruppen der PTBS zu und stellen Sie eine Verdachtsdiagnose.",
+          "loesung": "Wiedererleben: ungewollte Bilder, Albträume // Vermeidung: Gespräche, Rad-/Autofahren // Übererregung: Hypervigilanz, Schlaf- und Konzentrationsstörungen // emotionale Taubheit/Rückzug // Verdachtsdiagnose PTBS (F43.1) nach Typ-I-Trauma; komorbide depressive Symptome.",
+          "kriterien": [
+            {
+              "text": "Wiedererleben und Vermeidung zugeordnet",
+              "punkte": 2,
+              "stichworte": [
+                "bilder",
+                "albtr",
+                "intrusion",
+                "vermeid"
+              ]
+            },
+            {
+              "text": "Übererregung zugeordnet",
+              "punkte": 1,
+              "stichworte": [
+                "hypervig",
+                "schlaf",
+                "konzentration",
+                "übererreg"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose PTBS mit Begründung",
+              "punkte": 1,
+              "stichworte": [
+                "ptbs",
+                "f43.1",
+                "posttraumat"
+              ]
+            }
+          ],
+          "punkte": 4
+        },
+        {
+          "frage": "b) Handelt es sich um eine PTBS nach ICD-10 oder eine komplexe PTBS nach ICD-11? Begründen Sie.",
+          "loesung": "PTBS nach ICD-10: einzelnes, unerwartetes Ereignis (Typ I) // keine Hinweise auf anhaltende Affektregulationsprobleme, tief negatives Selbstbild mit Scham/Schuld oder grundlegende Beziehungsschwierigkeiten, wie sie die komplexe PTBS zusätzlich verlangt.",
+          "kriterien": [
+            {
+              "text": "Entscheidung PTBS mit Typ-I-Bezug",
+              "punkte": 1,
+              "stichworte": [
+                "typ i",
+                "typ-i",
+                "einzel",
+                "ptbs"
+              ]
+            },
+            {
+              "text": "Fehlende Zusatzkriterien der komplexen PTBS benannt",
+              "punkte": 2,
+              "stichworte": [
+                "affektregulation",
+                "selbstbild",
+                "beziehung",
+                "scham",
+                "schuld"
+              ]
+            }
+          ],
+          "punkte": 3
+        },
+        {
+          "frage": "c) Beschreiben Sie ein therapeutisches Vorgehen.",
+          "loesung": "Psychoedukation (normale Reaktion auf ein unnormales Ereignis, nicht verrückt) und ggf. Stabilisierung // Exposition in sensu mit Hotspot-Arbeit: korrigierende Information „Ich habe überlebt“ mit dem Traumagedächtnis verbinden // kognitive Umstrukturierung // Exposition in vivo (wieder Rad fahren, Kreuzungen) // ggf. SSRI ergänzend.",
+          "kriterien": [
+            {
+              "text": "Psychoedukation/Stabilisierung",
+              "punkte": 1,
+              "stichworte": [
+                "psychoedukation",
+                "normal",
+                "stabilis"
+              ]
+            },
+            {
+              "text": "Exposition in sensu bzw. Hotspot-Arbeit",
+              "punkte": 1,
+              "stichworte": [
+                "in sensu",
+                "hotspot",
+                "exposition",
+                "traumagedächtnis"
+              ]
+            },
+            {
+              "text": "Weitere Bausteine (kognitiv, in vivo, EMDR)",
+              "punkte": 1,
+              "stichworte": [
+                "kognitiv",
+                "in vivo",
+                "emdr",
+                "umstruktur"
+              ]
+            }
+          ],
+          "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "kp-v10-o1",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 4,
+      "frage": "Bitte erläutern Sie den Begriff „somatoforme Störungen“: Was ist das Gemeinsame dieser Gruppe von Diagnosen, und inwiefern unterscheiden sie sich voneinander?",
+      "loesung": "Gemeinsam: körperliche Beschwerden ohne ausreichende organische Ursache, Leid und Funktionsbeeinträchtigung über mind. 6 Monate, keine Simulation (Bleichhardt, 2012) // Unterschiede: F45.0 Somatisierungsstörung multiple, wechselnde Beschwerden über mind. 2 Jahre; F45.1 undifferenziert (unvollständiges Bild, mind. 6 Monate); F45.2 Hypochondrie (Überzeugung schwerer Krankheit, mind. 6 Monate, inkl. körperdysmorpher Störung); F45.3 autonome Funktionsstörung (vegetative Symptome eines Organsystems); F45.4 anhaltende Schmerzstörung.",
+      "kriterien": [
+        {
+          "text": "Körperliche Beschwerden ohne ausreichende organische Ursache",
+          "punkte": 1,
+          "stichworte": [
+            "organisch",
+            "körperlich",
+            "ursache"
+          ]
+        },
+        {
+          "text": "Leiden/Beeinträchtigung, keine Simulation",
+          "punkte": 1,
+          "stichworte": [
+            "simulation",
+            "leid",
+            "beeinträchtig",
+            "6 monate"
+          ]
+        },
+        {
+          "text": "Mind. drei Subtypen korrekt benannt",
+          "punkte": 1,
+          "stichworte": [
+            "somatisierung",
+            "hypochond",
+            "schmerz",
+            "autonom"
+          ]
+        },
+        {
+          "text": "Unterscheidung (z. B. Dauer, Art der Beschwerden) erläutert",
+          "punkte": 1,
+          "stichworte": [
+            "2 jahre",
+            "multipl",
+            "vegetativ",
+            "krankheitsüberzeugung",
+            "schmerz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v10-o2",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "offen",
+      "stufe": "verstehen",
+      "punkte": 4,
+      "frage": "Bitte erläutern Sie, wie es zu somatoformen Störungen kommen kann, und welche Rolle die Fear-Avoidance dabei spielt.",
+      "loesung": "Multifaktoriell: Genetik, neurobiologische Faktoren (Serotonin, Cortisol, stressinduzierte Hyperalgesie, Muskelanspannung), Neurotizismus/Alexithymie, Umwelt (niedriger SES, Lebensereignisse) // Somatosensorische Verstärkung: Hypervigilanz + Bewertung als schädlich → Aufmerksamkeit → stärkere Wahrnehmung → Teufelskreis // Fear-Avoidance: Schmerz + Katastrophisieren → Angst → Schon-/Vermeidungsverhalten → langfristig Schmerzverstärkung; alternativ Endurance-Response (Durchhalten, keine Erholung).",
+      "kriterien": [
+        {
+          "text": "Biologische/temperamentbezogene/Umwelt-Faktoren genannt",
+          "punkte": 1,
+          "stichworte": [
+            "genet",
+            "serotonin",
+            "cortisol",
+            "neurotizismus",
+            "alexithymie",
+            "stress"
+          ]
+        },
+        {
+          "text": "Modell der somatosensorischen Verstärkung erklärt",
+          "punkte": 1,
+          "stichworte": [
+            "hypervigilanz",
+            "aufmerksamkeit",
+            "verstärkung",
+            "bewert"
+          ]
+        },
+        {
+          "text": "Fear-Avoidance: Angst → Schonung/Vermeidung",
+          "punkte": 1,
+          "stichworte": [
+            "vermeid",
+            "schon",
+            "angst",
+            "katastroph"
+          ]
+        },
+        {
+          "text": "Folge: Aufrechterhaltung/Schmerzverstärkung bzw. Endurance",
+          "punkte": 1,
+          "stichworte": [
+            "verstärk",
+            "chronisch",
+            "endurance",
+            "durchhalt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v10-m1",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Mindestdauer fordert die ICD-10 für die Somatisierungsstörung (F45.0)?",
+      "optionen": [
+        "6 Monate",
+        "1 Jahr",
+        "2 Jahre",
+        "3 Monate"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Somatisierungsstörung: Vorgeschichte von mind. 2 Jahren; undifferenzierte Somatisierungsstörung, Hypochondrie und Schmerzstörung: mind. 6 Monate."
+    },
+    {
+      "id": "kp-v10-m2",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "mc",
+      "modus": "multi",
+      "punkte": 1,
+      "frage": "Welche Aussagen zur Epidemiologie somatoformer Störungen treffen zu (Bleichhardt, 2012)? (Mehrfachauswahl)",
+      "optionen": [
+        "12-Monats-Prävalenz ca. 11 %",
+        "Frauen sind etwa doppelt so häufig betroffen",
+        "Komorbidität mit Depression ist selten",
+        "Zusammenhang mit niedriger Bildung"
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "loesung": "12-Monats-Prävalenz 11 %, Lebenszeit 16 %, Frauen : Männer 2 : 1, Zusammenhang mit niedriger Schicht/Bildung; Komorbidität ist die Regel (Depression 74 %)."
+    },
+    {
+      "id": "kp-v10-m3",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Wie grenzt man eine somatoforme Störung von einer Panikstörung ab?",
+      "optionen": [
+        "Somatoforme Symptome sind bizarr und wahnhaft",
+        "Panik-Symptome dauern Minuten bis max. eine Stunde, somatoforme Beschwerden bestehen konstant",
+        "Somatoforme Symptome treten nur in depressiven Phasen auf",
+        "Gar nicht, beide Diagnosen schließen sich nie aus"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Panikattacken sind zeitlich begrenzt; B beschreibt Depression, A Schizophrenie."
+    },
+    {
+      "id": "kp-v10-m4",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welches Merkmal gehört zu den Warnhinweisen (Red Flags) im Verlauf somatoformer Störungen?",
+      "optionen": [
+        "Aktive Bewältigungsstrategien",
+        "Polysymptomatischer Verlauf",
+        "Blut im Stuhl oder B-Symptomatik",
+        "Schwierige Arzt-Patienten-Beziehung"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Red Flags: Selbstgefährdung, Gefährdung durch Behandlung, schwere Komorbidität, Warnsignale körperlicher Erkrankung; B und D sind Yellow Flags, A ein Green Flag."
+    },
+    {
+      "id": "kp-v10-f1",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Eine 47-jährige Patientin wird vom Allgemeinmediziner wegen chronischer Rückenschmerzen, die seit über drei Jahren bestehen, überwiesen; umfangreiche somatische Untersuchungen ergaben keine Erklärung. Neben dem Beruf belastet sie die zunehmende Pflege ihrer dementen Mutter. Diclofenac, Tramadol und viele Infiltrationen haben nicht geholfen. Sie ist subdepressiv, klagt außerdem über Schmerzen in den Extremitäten, Kopfschmerzen, Schlafstörungen, verstärktes Schwitzen und Verdauungsbeschwerden (nach Aigner et al., 2020).",
+      "teile": [
+        {
+          "frage": "a) Bitte stellen Sie eine Verdachtsdiagnose mit ICD-10-Code und nennen Sie relevante Differenzialdiagnosen.",
+          "punkte": 3,
+          "loesung": "Anhaltende somatoforme Schmerzstörung F45.4 (Schmerz > 6 Monate, nicht erklärbar, Hauptfokus) oder undifferenzierte Somatisierungsstörung F45.1 (multiple Beschwerden) // DD: depressive Episode abklären, weiter körperliche Ursachen ausschließen.",
+          "kriterien": [
+            {
+              "text": "F45.4 Schmerzstörung",
+              "punkte": 1,
+              "stichworte": [
+                "f45.4",
+                "schmerzstörung"
+              ]
+            },
+            {
+              "text": "Alternative F45.1 bzw. Somatisierung begründet",
+              "punkte": 1,
+              "stichworte": [
+                "f45.1",
+                "undifferenz",
+                "somatisier"
+              ]
+            },
+            {
+              "text": "Depression als DD",
+              "punkte": 1,
+              "stichworte": [
+                "depress"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "b) Welche Probleme erwarten Sie in der Therapie?",
+          "punkte": 2,
+          "loesung": "Überzeugung organischer Ursache, Wunsch nach weiterer Diagnostik, Stigmatisierungserleben („Ich bilde mir das ein“), passive Erwartung, Schonverhalten, Zielkonflikte/Funktionalität (z. B. Entlastung von Pflege).",
+          "kriterien": [
+            {
+              "text": "Organisches Krankheitskonzept/Wunsch nach Diagnostik",
+              "punkte": 1,
+              "stichworte": [
+                "organ",
+                "diagnostik",
+                "körperlich"
+              ]
+            },
+            {
+              "text": "Weiteres Problem (Stigma, Passivität, Vermeidung, Zielkonflikt)",
+              "punkte": 1,
+              "stichworte": [
+                "stigma",
+                "einbilden",
+                "passiv",
+                "vermeid",
+                "schon",
+                "zielkonflikt",
+                "funktional"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "c) Bitte entwickeln Sie stichwortartig einen Gesamtbehandlungsplan.",
+          "punkte": 5,
+          "loesung": "Eingangsphase: Beschwerden ernst nehmen, Befunde einholen, Kontakt zum Hausarzt, biopsychosoziales Modell vermitteln // Interventionen: Entspannung (PMR), Achtsamkeit, alternative Wahrnehmung, kognitive Umstrukturierung, schrittweiser Abbau von Schonverhalten // Belastung durch Pflege der Mutter angehen // multimodal: Physio-/Bewegungstherapie, Medikation (Opioid) überprüfen, Depression mitbehandeln, ggf. Angehörige einbeziehen.",
+          "kriterien": [
+            {
+              "text": "Beziehungsaufbau/Beschwerden ernst nehmen",
+              "punkte": 1,
+              "stichworte": [
+                "ernst",
+                "beziehung",
+                "validier"
+              ]
+            },
+            {
+              "text": "Biopsychosoziales/psychophysiologisches Modell",
+              "punkte": 1,
+              "stichworte": [
+                "biopsychosozial",
+                "psychophysiolog",
+                "modell"
+              ]
+            },
+            {
+              "text": "Kognitive/behaviorale Interventionen",
+              "punkte": 1,
+              "stichworte": [
+                "kognitiv",
+                "umstruktur",
+                "entspann",
+                "achtsam",
+                "schon"
+              ]
+            },
+            {
+              "text": "Psychosoziale Belastung (Pflege) adressiert",
+              "punkte": 1,
+              "stichworte": [
+                "mutter",
+                "pflege",
+                "belastung",
+                "stress"
+              ]
+            },
+            {
+              "text": "Multimodale/ergänzende Maßnahmen",
+              "punkte": 1,
+              "stichworte": [
+                "physio",
+                "bewegung",
+                "medikament",
+                "tramadol",
+                "opioid",
+                "hausarzt",
+                "angehörig"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v11-o1",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "offen",
+      "stufe": "verstehen",
+      "punkte": 4,
+      "frage": "Bitte stellen Sie die Diagnosen Anorexia nervosa und Bulimia nervosa dar und gehen Sie auf die wesentlichen Unterschiede und Gemeinsamkeiten ein.",
+      "loesung": "AN (F50.0): Gewicht mind. 15 % unter Normalgewicht, selbst herbeigeführt durch Vermeidung dickmachender Nahrung, Körperschemastörung/Angst vor Zunahme, endokrine Störung (Amenorrhö); restriktiver vs. aktiver Typ // BN (F50.2): Essanfälle mind. 2×/Woche über 3 Monate, Gier, gegensteuernde Maßnahmen (Erbrechen, Laxantien, Hungern), Angst vor Zunahme, meist Normalgewicht // Unterschied: Untergewicht bei AN; BN nicht bei Untergewicht und wenn AN-Kriterien A/B erfüllt // gemeinsam: negatives Körperbild, Figur- und Gewichtssorgen.",
+      "kriterien": [
+        {
+          "text": "AN-Kriterien (Untergewicht, selbst herbeigeführt, Körperbild, endokrin)",
+          "punkte": 1,
+          "stichworte": [
+            "untergewicht",
+            "15",
+            "amenorrh",
+            "endokrin"
+          ]
+        },
+        {
+          "text": "BN-Kriterien (Essanfälle 2×/Woche, Gegensteuern)",
+          "punkte": 1,
+          "stichworte": [
+            "essanf",
+            "erbrech",
+            "abführ",
+            "laxan",
+            "gegensteu"
+          ]
+        },
+        {
+          "text": "Unterschied über Gewicht/Ausschlussregel",
+          "punkte": 1,
+          "stichworte": [
+            "untergewicht",
+            "normalgewicht",
+            "ausschluss",
+            "nicht erfüllt"
+          ]
+        },
+        {
+          "text": "Gemeinsamkeit negatives Körperbild",
+          "punkte": 1,
+          "stichworte": [
+            "körperbild",
+            "figur",
+            "gewichtssorg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v11-o2",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "offen",
+      "stufe": "verstehen",
+      "punkte": 3,
+      "frage": "Bitte erläutern Sie, wie es zu Essstörungen kommen kann, und nennen Sie spezifische Risikofaktoren für AN und BN.",
+      "loesung": "Transdiagnostisch: genetische Hinweise, psychische Vulnerabilität (negative Affektivität/Selbstbewertung), familiäre Probleme, elterliche Psychopathologie, aversive Erfahrungen (Missbrauch) // spezifisch AN: Perfektionismus, Familienkonflikte, hohe elterliche Anforderungen (figurbetonte Hobbys) // spezifisch BN: figur-/gewichtsbezogene Kritik, familiäre Essprobleme, Adipositas in der Kindheit.",
+      "kriterien": [
+        {
+          "text": "Allgemeine/transdiagnostische Faktoren",
+          "punkte": 1,
+          "stichworte": [
+            "genet",
+            "vulnerab",
+            "famil",
+            "missbrauch",
+            "affektiv"
+          ]
+        },
+        {
+          "text": "Spezifisch AN",
+          "punkte": 1,
+          "stichworte": [
+            "perfektion",
+            "anforderung",
+            "konflikt"
+          ]
+        },
+        {
+          "text": "Spezifisch BN",
+          "punkte": 1,
+          "stichworte": [
+            "kritik",
+            "adipositas",
+            "essproblem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v11-m1",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Eine Frau wiegt 56 kg und ist 1,70 m groß. Welcher BMI ergibt sich?",
+      "optionen": [
+        "17,2 kg/m²",
+        "19,4 kg/m²",
+        "21,8 kg/m²",
+        "32,9 kg/m²"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "BMI = 56 / (1,7 × 1,7) = 19,38 kg/m² → Normalgewicht."
+    },
+    {
+      "id": "kp-v11-m2",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welches Merkmal unterscheidet die Binge-Eating-Disorder von der Bulimia nervosa?",
+      "optionen": [
+        "Kontrollverlust beim Essanfall",
+        "Fehlen regelmäßiger kompensatorischer Maßnahmen",
+        "Negatives Körperbild",
+        "Essanfälle mit großen Nahrungsmengen"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Bei BED folgen keine regelmäßigen Gegenmaßnahmen; A, C, D gelten für beide."
+    },
+    {
+      "id": "kp-v11-m3",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "mc",
+      "modus": "multi",
+      "punkte": 1,
+      "frage": "Welche Aussagen zur Epidemiologie treffen zu (Hilbert, 2012; Hilbert & Rohrbach, 2012)? (Mehrfachauswahl)",
+      "optionen": [
+        "AN: Erkrankungsgipfel mit etwa 14 Jahren",
+        "AN: Frauen : Männer etwa 10 : 1",
+        "BN: Frauen : Männer etwa 20 : 1",
+        "BN: Beginn meist mit 10 Jahren"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "loesung": "BN beginnt meist mit 18–19 Jahren, nach Diätphasen."
+    },
+    {
+      "id": "kp-v11-m4",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Was ist KEINE Indikation für eine stationäre Behandlung einer Essstörung?",
+      "optionen": [
+        "BMI < 16 bzw. kritischer Gewichtsverlust",
+        "Akute Suizidalität",
+        "Massiver Laxantienabusus",
+        "Erstmaliges Auftreten einer BN mit Normalgewicht ohne Komplikationen"
+      ],
+      "richtig": [
+        3
+      ],
+      "loesung": "BN wird üblicherweise ambulant behandelt; stationär bei Suizidalität, kritischem Gewicht, massivem Abusus, Versagen ambulanter Therapie, schwerer Komorbidität, Chronifizierung, Isolation."
+    },
+    {
+      "id": "kp-v11-f1",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Die 24-jährige Patientin berichtet von einer Essstörung seit dem 15. Lebensjahr. Derzeit habe sie ca. 3-mal pro Woche Essanfälle mit großen Mengen (z. B. 6 doppelte Brötchen, Pfannkuchen, eine 450-g-Packung Schokoriegel). Danach fühle sie sich „abartig“ und nehme bis zu 200 Abführtabletten. Zusätzlich treibe sie 1–2 Stunden Sport alle 2 Tage, vermeide fetthaltige Lebensmittel und esse nach 18 Uhr nichts mehr. Gewicht und Figur seien zentral für ihren Selbstwert. Niedrigstes Gewicht mit 18: BMI 15,4; aktuell BMI 25,3 nach 16 kg Zunahme in 2 Monaten. Kürzlich erhielt sie eine Absage für ihren „Traumjob“ und hat nun „Angst, immer wieder zu versagen“.",
+      "teile": [
+        {
+          "frage": "a) Welche psychopathologischen Symptome erkennen Sie, und welche Verdachtsdiagnose stellen Sie (mit ICD-10-Code)?",
+          "punkte": 4,
+          "loesung": "Essanfälle mit Kontrollverlust (3×/Woche), Purging (Laxantien), exzessiver Sport, restriktives Essen, Körperbildstörung, Selbstwert abhängig von Figur, Versagensangst // Bulimia nervosa F50.2: Essanfälle mind. 2×/Woche über 3 Monate, Gegensteuern, Angst vor Zunahme, kein Untergewicht.",
+          "kriterien": [
+            {
+              "text": "Essanfälle",
+              "punkte": 1,
+              "stichworte": [
+                "essanf"
+              ]
+            },
+            {
+              "text": "Kompensatorisches Verhalten (Laxantien, Sport, Restriktion)",
+              "punkte": 1,
+              "stichworte": [
+                "abführ",
+                "laxan",
+                "sport",
+                "gegensteu",
+                "kompens"
+              ]
+            },
+            {
+              "text": "Körperbild/Selbstwert an Figur gekoppelt",
+              "punkte": 1,
+              "stichworte": [
+                "körperbild",
+                "selbstwert",
+                "figur"
+              ]
+            },
+            {
+              "text": "Diagnose F50.2 Bulimia nervosa",
+              "punkte": 1,
+              "stichworte": [
+                "f50.2",
+                "bulimi"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "b) Welche Differenzialdiagnosen kommen in Frage, und wie grenzen Sie ab?",
+          "punkte": 2,
+          "loesung": "Anorexia nervosa aktiver Typ: ausgeschlossen, da kein Untergewicht (früher evtl. AN-Episode, BMI 15,4) // Binge-Eating-Disorder: ausgeschlossen wegen regelmäßiger Kompensation // zusätzlich depressive Symptomatik prüfen.",
+          "kriterien": [
+            {
+              "text": "AN über Gewicht abgegrenzt",
+              "punkte": 1,
+              "stichworte": [
+                "anorex",
+                "untergewicht",
+                "bmi"
+              ]
+            },
+            {
+              "text": "BED über Kompensation abgegrenzt bzw. Depression",
+              "punkte": 1,
+              "stichworte": [
+                "binge",
+                "bed",
+                "kompens",
+                "depress"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "c) Bitte führen Sie eine Verhaltensanalyse nach dem SORKC-Modell für einen Essanfall durch.",
+          "punkte": 4,
+          "loesung": "S: Absage Traumjob, Stress, Hunger nach Restriktion // O: negatives Körperbild, Perfektionismus/Versagensangst, gestörte Hunger-Sättigungs-Regulation // R: Essanfall, danach Abführmittel/Sport // K: regelmäßig // C: kurzfristig Spannungsreduktion und Erleichterung (negative Verstärkung), langfristig Scham, Gewichtszunahme, Bestätigung des negativen Selbstbildes → Aufrechterhaltung.",
+          "kriterien": [
+            {
+              "text": "S plausibel",
+              "punkte": 1,
+              "stichworte": [
+                "absage",
+                "stress",
+                "hunger",
+                "restrikt"
+              ]
+            },
+            {
+              "text": "O plausibel",
+              "punkte": 1,
+              "stichworte": [
+                "körperbild",
+                "perfektion",
+                "versag",
+                "selbstwert",
+                "organismus"
+              ]
+            },
+            {
+              "text": "R Essanfall und Kompensation",
+              "punkte": 1,
+              "stichworte": [
+                "essanf",
+                "abführ",
+                "kompens"
+              ]
+            },
+            {
+              "text": "C kurz- vs. langfristig",
+              "punkte": 1,
+              "stichworte": [
+                "kurzfrist",
+                "langfrist",
+                "verstärk",
+                "scham"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v12-o1",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "offen",
+      "stufe": "verstehen",
+      "punkte": 4,
+      "frage": "Bitte erläutern Sie den Begriff der Persönlichkeitsstörung in Anlehnung an die Klassifikationssysteme und grenzen Sie ihn gegen Persönlichkeitsstil und Persönlichkeitsänderung ab. Definieren Sie außerdem „Ich-Syntonie“.",
+      "loesung": "PS: überdauerndes Muster von Erleben und Verhalten, deutlich abweichend von soziokulturellen Erwartungen, tiefgreifend und unflexibel, Beginn Adoleszenz/frühes Erwachsenenalter, stabil, mit Leiden/Beeinträchtigung; nicht durch andere Störung oder organisch erklärbar // Stil: Unterschied in Ausprägung, Rigidität und Konsequenzen // Änderung: PS besteht seit Kindheit/Adoleszenz // Ich-synton: Verhalten und Gedanken passen zum Selbstbild und werden als normal erlebt (vs. ich-dyston).",
+      "kriterien": [
+        {
+          "text": "Definition mit überdauernd/unflexibel/abweichend",
+          "punkte": 1,
+          "stichworte": [
+            "überdauernd",
+            "unflexibel",
+            "tiefgreifend",
+            "abweich"
+          ]
+        },
+        {
+          "text": "Leiden/Beeinträchtigung, Beginn Adoleszenz",
+          "punkte": 1,
+          "stichworte": [
+            "leid",
+            "beeinträcht",
+            "adoleszenz",
+            "jugend"
+          ]
+        },
+        {
+          "text": "Abgrenzung Stil und Änderung",
+          "punkte": 1,
+          "stichworte": [
+            "stil",
+            "rigid",
+            "ausprägung",
+            "änderung",
+            "kindheit"
+          ]
+        },
+        {
+          "text": "Ich-Syntonie korrekt definiert",
+          "punkte": 1,
+          "stichworte": [
+            "selbstbild",
+            "synton",
+            "normal",
+            "zugehörig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v12-o2",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "offen",
+      "stufe": "verstehen",
+      "punkte": 4,
+      "frage": "Bitte erklären Sie, wie es nach Sachse zu Persönlichkeitsstörungen kommt.",
+      "loesung": "Modell der doppelten Handlungsregulation: PS als Beziehungs-/Interaktionsstörungen // Motivebene: authentische Beziehungsmotive (Anerkennung, Wichtigkeit, Autonomie) // durch wiederholt unbefriedigte Motive entstehen negative Schemata über sich, andere, Beziehungen // Widerspruch Motiv–Schema → Dilemma → Lösung auf der Spielebene durch manipulative Strategien (z. B. weinen für Aufmerksamkeit) // kurzfristig wirksam, langfristig wenden sich andere ab → Strategien verstärkt, Schemata bestätigt.",
+      "kriterien": [
+        {
+          "text": "Motivebene/Beziehungsmotive",
+          "punkte": 1,
+          "stichworte": [
+            "motiv",
+            "anerkennung",
+            "autonomie",
+            "wichtig"
+          ]
+        },
+        {
+          "text": "Schemata aus biografischen Erfahrungen",
+          "punkte": 1,
+          "stichworte": [
+            "schema",
+            "wertlos",
+            "biograf"
+          ]
+        },
+        {
+          "text": "Spielebene/manipulative Strategien",
+          "punkte": 1,
+          "stichworte": [
+            "spielebene",
+            "manipulat",
+            "strategie"
+          ]
+        },
+        {
+          "text": "Kurzfristig wirksam, langfristig Bestätigung der Schemata",
+          "punkte": 1,
+          "stichworte": [
+            "kurzfrist",
+            "langfrist",
+            "bestätig",
+            "verstärk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v12-m1",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Persönlichkeitsstörungen gehören nach DSM-5 zu Cluster C?",
+      "optionen": [
+        "Paranoide, schizoide, schizotype PS",
+        "Antisoziale, Borderline-, histrionische, narzisstische PS",
+        "Selbstunsichere (ängstlich-vermeidende), dependente, zwanghafte PS",
+        "Borderline-, dependente, zwanghafte PS"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Cluster C = ängstlich; A = sonderbar/exzentrisch, B = dramatisch/emotional."
+    },
+    {
+      "id": "kp-v12-m2",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "mc",
+      "modus": "multi",
+      "punkte": 1,
+      "frage": "Welche Aussagen zur Epidemiologie von Persönlichkeitsstörungen treffen zu (Cal, 2012)? (Mehrfachauswahl)",
+      "optionen": [
+        "Prävalenz in der Normalbevölkerung ca. 5–15 %",
+        "Bei 60 % der Betroffenen liegt mehr als eine PS vor",
+        "Borderline-PS hat besonders geringe Remissionsraten",
+        "Die tatsächliche Stabilität liegt nur bei ca. 40 %"
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "loesung": "Geringe Remission bei schizotypischer PS, hohe bei Borderline-PS."
+    },
+    {
+      "id": "kp-v12-m3",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Welche Therapiekomponenten gehören zur DBT nach Linehan?",
+      "optionen": [
+        "Einzeltherapie, Skillstraining, Telefoncoaching, Supervision",
+        "Arbeit an der Übertragung und Integration abgespaltener Anteile",
+        "Nicht-wissende Haltung und affektfokussiertes Fragen",
+        "Limited Reparenting und Imaginationsübungen"
+      ],
+      "richtig": [
+        0
+      ],
+      "loesung": "B = TFP (Kernberg), C = MBT (Bateman & Fonagy), D = Schematherapie (Young)."
+    },
+    {
+      "id": "kp-v12-m4",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Was hat in der KVT-Behandlungshierarchie bei Persönlichkeitsstörungen oberste Priorität (Cal, 2012)?",
+      "optionen": [
+        "Probleme der Lebensgestaltung",
+        "Störungen des emotionalen Erlebens",
+        "Akute Suizidalität oder Fremdgefährdung",
+        "Häufiges Nichterscheinen zur Therapie"
+      ],
+      "richtig": [
+        2
+      ],
+      "loesung": "Reihenfolge: Suizidalität/Fremdgefährdung → Gefährdung der Therapie → Verhaltenskontrolle → emotionales Erleben → Lebensgestaltung."
+    },
+    {
+      "id": "kp-v12-f1",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "fall",
+      "punkte": 10,
+      "material": "Nach einem Suizidversuch und mehrwöchigem Aufenthalt in der geschlossenen Psychiatrie erscheint die 18-jährige L. verschämt zum Erstgespräch einer ambulanten Psychotherapie. Sie berichtet von durchgängig gedrückter Stimmung und abends plötzlichen, grundlosen Stimmungseinbrüchen mit Ein- und Durchschlafstörungen. Ihre starke Anspannung versucht sie über Essanfälle mit Erbrechen oder Selbstverletzung (Schneiden mit Messern, Scherben, Rasierklingen, Vereisen mit Deo-Spray) zu reduzieren. Seit der frühen Pubertät verspüre sie zunehmend innere Leere und Selbsthass. Enge Beziehungen erlebe sie als bedrohlich, mit ihren Freundinnen gebe es ein ständiges Auf und Ab. Frühere Diagnosen: schwere depressive Episode, Bulimia nervosa.",
+      "teile": [
+        {
+          "frage": "a) Welche psychopathologischen Symptome sind erkennbar?",
+          "punkte": 3,
+          "loesung": "Affektive Instabilität/Stimmungseinbrüche, hohe Anspannung // Selbstverletzung, Suizidversuch // Essanfälle mit Erbrechen // innere Leere, Selbsthass // instabile Beziehungen // Schlafstörungen.",
+          "kriterien": [
+            {
+              "text": "Affektive Instabilität/Anspannung",
+              "punkte": 1,
+              "stichworte": [
+                "stimmung",
+                "anspann",
+                "instabil"
+              ]
+            },
+            {
+              "text": "Selbstverletzung/Suizidalität",
+              "punkte": 1,
+              "stichworte": [
+                "selbstverletz",
+                "suizid",
+                "schneid"
+              ]
+            },
+            {
+              "text": "Leere/Selbsthass/instabile Beziehungen",
+              "punkte": 1,
+              "stichworte": [
+                "leere",
+                "selbsthass",
+                "beziehung"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "b) Welche Verdachtsdiagnose(n) kommen in Frage?",
+          "punkte": 3,
+          "loesung": "Emotional instabile (Borderline-)Persönlichkeitsstörung: Instabilität von Emotionen, Impulskontrolle, Beziehungen, Selbstbild; Beginn in der Pubertät, mit 18 diagnostizierbar // komorbid schwere depressive Episode und Bulimia nervosa.",
+          "kriterien": [
+            {
+              "text": "Borderline-PS",
+              "punkte": 2,
+              "stichworte": [
+                "borderline",
+                "emotional instabil",
+                "bps"
+              ]
+            },
+            {
+              "text": "Komorbidität Depression/Bulimie",
+              "punkte": 1,
+              "stichworte": [
+                "depress",
+                "bulimi"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "c) Welches Therapieverfahren empfehlen Sie und warum?",
+          "punkte": 4,
+          "loesung": "DBT nach Linehan: speziell für BPS entwickelt, gut evidenzbasiert // Ziel Emotionsregulation; Dialektik aus Akzeptanz (Validierung) und Veränderung (Skills) // Skills statt Selbstverletzung zur Spannungsreduktion // Komponenten: Einzeltherapie, Skillstraining, Telefoncoaching, Supervision // oberste Priorität: Suizidalität.",
+          "kriterien": [
+            {
+              "text": "DBT genannt",
+              "punkte": 1,
+              "stichworte": [
+                "dbt",
+                "dialektisch"
+              ]
+            },
+            {
+              "text": "Begründung: für BPS entwickelt/evidenzbasiert",
+              "punkte": 1,
+              "stichworte": [
+                "entwickelt",
+                "evidenz",
+                "borderline"
+              ]
+            },
+            {
+              "text": "Skills/Emotionsregulation, Akzeptanz und Veränderung",
+              "punkte": 1,
+              "stichworte": [
+                "skill",
+                "emotionsregul",
+                "validier",
+                "akzeptanz"
+              ]
+            },
+            {
+              "text": "Suizidalität als oberste Priorität oder Therapiekomponenten",
+              "punkte": 1,
+              "stichworte": [
+                "suizid",
+                "priorität",
+                "telefon",
+                "einzel"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
