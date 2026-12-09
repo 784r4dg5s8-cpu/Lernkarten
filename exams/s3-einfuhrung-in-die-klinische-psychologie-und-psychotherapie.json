@@ -2788,6 +2788,75 @@
       "loesung": "Reizexpositionstraining: alkoholspezifische Reize erkennen und Craving in kritischen Situationen bewältigen (Kiefer & Mann, 2007)."
     },
     {
+      "id": "kp-v4-w1",
+      "vl": 4,
+      "thema": "VL 4 · Abhängigkeiten & Süchte (psychotrope Substanzen)",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Psychotrope Substanzen): a) Welche Symptome treten häufig bei einer Alkoholintoxikation und -entzugssymptomatik auf? b) Gibt es bei der Alkoholabhängigkeit geschlechtsspezifische Unterschiede? c) Beschreiben Sie ein ätiologisches Modell zur Entstehung von Suchterkrankungen.",
+      "loesung": "a) Intoxikation (F10.0, akuter Rausch): enthemmende/stimulierende, dann dämpfende Wirkung, Distanzlosigkeit, aggressive Entgleisungen, Gefühlsschwankungen, Konzentrations-/Gedächtnisstörungen, bis Unfallgefahr // Entzug (F10.3/F10.4): Zittern, Schweißausbrüche, Unruhe, Krampfanfälle, im Extremfall Delirium tremens (F10.4) bzw. Alkoholhalluzinose // b) Alkoholabhängigkeit häufigste Störung bei Männern, zweithäufigste bei Frauen (nach Angst); Männer mit problematischeren Konsummustern; Grenzwerte riskanten Konsums niedriger für Frauen (20/30 g vs. 30/40 g); im Alter mehr abstinente Frauen // c) z. B. biopsychosoziales Modell (Lindenmeyer & Behrendt, 2020): Wirkung enthemmend/beruhigend, drei Teufelskreise – intrapsychisch, neurobiologisch (Toleranz, Suchtgedächtnis, Cue reactivity), psychosozial – oder Rückfallmodell nach Marlatt & Gordon (1985).",
+      "kriterien": [
+        {
+          "text": "a) Intoxikationssymptome (mind. 2)",
+          "punkte": 1,
+          "stichworte": [
+            "enthemm",
+            "distanzlos",
+            "aggress",
+            "rausch",
+            "dämpf",
+            "konzentration"
+          ]
+        },
+        {
+          "text": "a) Entzugssymptome (Zittern, Schwitzen, Krampfanfälle, Delir)",
+          "punkte": 1,
+          "stichworte": [
+            "zittern",
+            "schwitz",
+            "schweiß",
+            "krampf",
+            "delir"
+          ]
+        },
+        {
+          "text": "b) Geschlechtsunterschied: Männer häufiger/problematischer, niedrigere Grenzwerte für Frauen",
+          "punkte": 1,
+          "stichworte": [
+            "männer",
+            "frauen",
+            "häufigste",
+            "20 g",
+            "grenzwert"
+          ]
+        },
+        {
+          "text": "c) Ätiologisches Modell benannt (biopsychosozial/Teufelskreise o. Marlatt & Gordon)",
+          "punkte": 1,
+          "stichworte": [
+            "biopsychosozial",
+            "teufelskreis",
+            "lindenmeyer",
+            "marlatt",
+            "rückfallmodell"
+          ]
+        },
+        {
+          "text": "c) Modell erläutert (mind. zwei Komponenten)",
+          "punkte": 1,
+          "stichworte": [
+            "neurobiolog",
+            "intrapsychisch",
+            "psychosozial",
+            "toleranz",
+            "suchtgedächtnis",
+            "abstinenzverletzung"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kp-v5-o1",
       "vl": 5,
       "thema": "VL 5 · Schizophrenie & andere psychotische Störungen",
@@ -3406,6 +3475,287 @@
       ]
     },
     {
+      "id": "kp-v5-m9",
+      "vl": 5,
+      "thema": "VL 5 · Schizophrenie & andere psychotische Störungen",
+      "typ": "mc",
+      "modus": "multi",
+      "punkte": 1,
+      "frage": "Welche der folgenden Hypothesen spielt/spielen bei der ätiologischen Erklärung von Schizophrenie und verwandten Störungen keine Rolle? (Beispielaufgabe der Dozentin, Mehrfachauswahl)",
+      "optionen": [
+        "Serotoninhypothese",
+        "Benzodiazepinhypothese",
+        "Dopaminhypothese",
+        "Cortisolhypothese"
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "loesung": "Keine Rolle: Benzodiazepinhypothese (Benzodiazepine sind Akutmedikation bei Angst, keine Ätiologie-Hypothese) und Cortisolhypothese (HHN-Achse/erhöhtes Cortisol ist ein Depressionsmodell, VL 6). Dopaminhypothese ist das zentrale biologische Modell der Schizophrenie (VL 5). Hinweis: Die Serotoninhypothese steht nicht auf den VL-Folien, wird in der Fachliteratur aber als Schizophrenie-Hypothese diskutiert – eine offizielle Lösung der Dozentin gibt es nicht."
+    },
+    {
+      "id": "kp-v5-f2",
+      "vl": 5,
+      "thema": "VL 5 · Schizophrenie & andere psychotische Störungen",
+      "typ": "fall",
+      "punkte": 20,
+      "material": "Beispielaufgabe der Dozentin: Herr K., ein 22-jähriger Student, wurde von seiner Mutter in die psychiatrische Ambulanz begleitet. Seit etwa sechs Monaten hat er sich zunehmend von Freunden und der Familie zurückgezogen. Zunächst schien er nur weniger Interesse an sozialen Aktivitäten zu zeigen, aber bald fiel auf, dass er kaum noch mit anderen Menschen sprach und sich in seinem Zimmer einschloss. Herr K. begann, seinen Vorlesungen fernzubleiben, weil er glaubte, dass seine Kommilitonen sich über ihn lustig machen. Er berichtet, Stimmen zu hören, die ihn beschimpfen und ihm sagen, dass er nutzlos sei. Zudem fühlt er sich von seinen Nachbarn beobachtet und glaubt, dass diese durch elektronische Geräte seine Gedanken lesen und kontrollieren könnten. Die Mutter beschreibt, dass ihr Sohn oft tagelang dasselbe trägt, kaum isst und seine Körperhygiene vernachlässigt. Er wirkt apathisch und zeigt keine Freude an Dingen, die ihm früher Spaß gemacht haben.",
+      "teile": [
+        {
+          "frage": "1. Diagnosestellung: Bitte nennen Sie die psychopathologischen Symptome, die Ihnen hier auffallen, und geben Sie auf Basis dessen eine (oder falls nötig mehrere) ICD-10-Verdachtsdiagnose(n) an.",
+          "punkte": 6,
+          "loesung": "Positivsymptome: akustische Halluzinationen (beschimpfende/abwertende Stimmen), Verfolgungs-/Beziehungswahn (Kommilitonen machen sich lustig, Nachbarn beobachten), Ich-Störungen bzw. Kontroll-/Beeinflussungswahn (Gedanken werden gelesen und kontrolliert) // Negativsymptome: sozialer Rückzug, Apathie, Anhedonie, Sprachverarmung, Vernachlässigung von Hygiene und Ernährung // Dauer > 1 Monat (6 Monate), Leistungsknick (Vorlesungen) // Verdachtsdiagnose: paranoide Schizophrenie F20.0 // Differenzialdiagnosen abklären: depressive Episode mit psychotischen Symptomen, schizoaffektive Störung F25, substanzinduzierte Psychose, organische Ursache.",
+          "kriterien": [
+            {
+              "text": "Positivsymptome benannt (Stimmen, Verfolgungs-/Beziehungswahn)",
+              "punkte": 2,
+              "stichworte": [
+                "stimmen",
+                "halluzination",
+                "wahn",
+                "verfolgung",
+                "beobachtet"
+              ]
+            },
+            {
+              "text": "Ich-Störung/Kontrollwahn (Gedanken lesen/kontrollieren)",
+              "punkte": 1,
+              "stichworte": [
+                "gedanken",
+                "kontroll",
+                "ich-stör",
+                "beeinfluss",
+                "gedankenentzug",
+                "gedankenausbreitung"
+              ]
+            },
+            {
+              "text": "Negativsymptome benannt (Rückzug, Apathie, Anhedonie, Verwahrlosung)",
+              "punkte": 1,
+              "stichworte": [
+                "rückzug",
+                "apathi",
+                "anhedonie",
+                "negativ",
+                "hygiene",
+                "freudlos"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose F20.0 paranoide Schizophrenie (Zeitkriterium > 1 Monat)",
+              "punkte": 1,
+              "stichworte": [
+                "f20.0",
+                "paranoid",
+                "f20",
+                "schizophrenie"
+              ]
+            },
+            {
+              "text": "Mind. eine sinnvolle Differenzialdiagnose",
+              "punkte": 1,
+              "stichworte": [
+                "f25",
+                "schizoaffektiv",
+                "psychotische depression",
+                "substanz",
+                "organisch",
+                "differenzial"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "2. Ätiologische Einordnung: Bitte erstellen Sie für den Fall stichwortartig eine SORKC-Analyse und ziehen Sie dabei ein passendes ätiologisches Modell heran.",
+          "punkte": 7,
+          "loesung": "SORKC (Beispiel): S: Vorlesung/Kommilitonen, Geräusche oder Blicke der Nachbarn // O: Vulnerabilität (Genetik, Hirnstruktur, neuropsychologische Defizite), Stress durch Studium, kognitive Verzerrungen (voreilige Schlüsse, externale Attribution) // R: kognitiv „Die lachen über mich / lesen meine Gedanken“, emotional Angst/Misstrauen, physiologisch Anspannung, motorisch Rückzug, Fernbleiben, Einschließen // K: Entlastung tritt unmittelbar und regelmäßig nach Rückzug ein // C: kurzfristig weniger Angst (negative Verstärkung); langfristig Isolation, keine korrigierenden Erfahrungen, Wahn verfestigt sich, Studium gefährdet // Modell: Vulnerabilitäts-Stress-Modell (Vulnerabilität + Stress überschreitet Schwelle) und Dopaminhypothese (Überaktivität dopaminerger Bahnen) als biologischer Faktor.",
+          "kriterien": [
+            {
+              "text": "S benannt (Auslöser: Vorlesung, Kommilitonen, Nachbarn)",
+              "punkte": 1,
+              "stichworte": [
+                "s:",
+                "stimulus",
+                "vorlesung",
+                "kommiliton",
+                "nachbar"
+              ]
+            },
+            {
+              "text": "O benannt (Vulnerabilität, Stress, kognitive Verzerrungen)",
+              "punkte": 1,
+              "stichworte": [
+                "o:",
+                "organismus",
+                "vulnerab",
+                "genet",
+                "voreilig",
+                "attribution"
+              ]
+            },
+            {
+              "text": "R auf mehreren Ebenen (kognitiv, emotional, motorisch)",
+              "punkte": 1,
+              "stichworte": [
+                "r:",
+                "reaktion",
+                "kognitiv",
+                "angst",
+                "rückzug",
+                "einschließ"
+              ]
+            },
+            {
+              "text": "K und C: kurzfristige Entlastung vs. langfristige Isolation/Wahnverfestigung",
+              "punkte": 2,
+              "stichworte": [
+                "c:",
+                "konsequenz",
+                "kurzfristig",
+                "langfristig",
+                "negative verstärkung",
+                "isolation",
+                "kontingenz"
+              ]
+            },
+            {
+              "text": "Passendes Modell: Vulnerabilitäts-Stress-Modell und/oder Dopaminhypothese",
+              "punkte": 2,
+              "stichworte": [
+                "vulnerabilitäts-stress",
+                "vulnerabilität",
+                "stress",
+                "dopamin"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "3. Therapeutisches Vorgehen: Bitte entwickeln und begründen Sie auf Basis der SORKC-Analyse einen Gesamtbehandlungsplan und stellen Sie diesen stichwortartig dar.",
+          "punkte": 7,
+          "loesung": "Akutphase: therapeutische Beziehung, Aufklärung, Symptomlinderung, Selbst-/Fremdgefährdung abklären // Antipsychotika (wirken v. a. auf Positivsymptome; vorab Labor; Wirksamkeit nach 6–12 Wochen prüfen; nach 1. Phase 1–2 Jahre) // Psychoedukation (mit Mutter/Angehörigen), KVT (Aktivitätenplanung gegen Rückzug, Selbstwert), Metakognitives Training gegen voreilige Schlüsse, Familientherapie mit Krisenplan, Training sozialer Fertigkeiten, kognitive Remediation (Negativsymptome) // postakut/Remission: Rückfall- und Suizidprophylaxe, Frühwarnzeichen, Wiedereinstieg ins Studium, ggf. Soziotherapie // Begründung: Medikation setzt an der Vulnerabilität (O) an, KVT/MKT an den Kognitionen (R kognitiv), Aktivierung/soziale Fertigkeiten an Rückzug und Konsequenzen (C).",
+          "kriterien": [
+            {
+              "text": "Antipsychotische Medikation mit Begründung (Positivsymptome, Rückfallschutz)",
+              "punkte": 2,
+              "stichworte": [
+                "antipsychoti",
+                "neuroleptik",
+                "medikament",
+                "d2"
+              ]
+            },
+            {
+              "text": "Psychoedukation inkl. Angehörige / Familieninterventionen, Krisenplan",
+              "punkte": 2,
+              "stichworte": [
+                "psychoedukation",
+                "angehörig",
+                "familie",
+                "mutter",
+                "krisenplan"
+              ]
+            },
+            {
+              "text": "KVT/Metakognitives Training/soziale Fertigkeiten gegen Wahn bzw. Negativsymptome",
+              "punkte": 2,
+              "stichworte": [
+                "kvt",
+                "kognitive verhaltenstherapie",
+                "metakogniti",
+                "soziale fertigkeit",
+                "aktivität",
+                "remediation"
+              ]
+            },
+            {
+              "text": "Phasenbezug bzw. Rückfallprophylaxe/Reintegration (Studium, Soziotherapie)",
+              "punkte": 1,
+              "stichworte": [
+                "rückfall",
+                "frühwarn",
+                "studium",
+                "soziotherapie",
+                "phase",
+                "remission"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v5-w1",
+      "vl": 5,
+      "thema": "VL 5 · Schizophrenie & andere psychotische Störungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Wiederholungsfragen der Dozentin (Schizophrenie): a) Welche Positiv- und Negativsymptome treten bei Schizophrenie auf? b) Nennen Sie mindestens drei Differenzialdiagnosen, die bei psychotischen Symptomen berücksichtigt werden müssen. c) Welche psychotherapeutischen und medikamentösen Behandlungsansätze gelten als evidenzbasiert?",
+      "loesung": "a) Positiv: Wahn, Wahnwahrnehmung, Halluzinationen (v. a. Stimmen), Ich-Störungen (Gedankeneingebung, -entzug, -ausbreitung), Zerfahrenheit // Negativ: Affektverflachung, Antriebsmangel, sozialer Rückzug, Sprachverarmung, Anhedonie // b) z. B. andere Schizophrenie-Unterformen (F20.0 paranoid, F20.1 hebephren, F20.5 Residuum), schizoaffektive Störung F25, anhaltende wahnhafte Störung F22, akute vorübergehende psychotische Störung F23, Demenz (F03), depressive Episode mit psychotischen Symptomen, substanzinduzierte psychotische Störung (F1x.5) // c) medikamentös: Antipsychotika (v. a. gegen Positivsymptome, Rückfallprophylaxe) // psychotherapeutisch: Psychoedukation (mit Angehörigen), KVT, Metakognitives Training, Familientherapie mit Krisenplan, Training sozialer Fertigkeiten, kognitive Remediation; ergänzend Soziotherapie.",
+      "kriterien": [
+        {
+          "text": "a) Positivsymptome (mind. 2)",
+          "punkte": 1,
+          "stichworte": [
+            "wahn",
+            "halluzin",
+            "stimmen",
+            "ich-stör",
+            "gedankeneingebung"
+          ]
+        },
+        {
+          "text": "a) Negativsymptome (mind. 2)",
+          "punkte": 1,
+          "stichworte": [
+            "affektverflach",
+            "antrieb",
+            "rückzug",
+            "sprachverarm",
+            "anhedonie"
+          ]
+        },
+        {
+          "text": "b) Mind. drei Differenzialdiagnosen",
+          "punkte": 2,
+          "stichworte": [
+            "f25",
+            "schizoaffektiv",
+            "f22",
+            "wahnhaft",
+            "f23",
+            "demenz",
+            "depressi",
+            "substanz",
+            "f20.5",
+            "hebephren"
+          ]
+        },
+        {
+          "text": "c) Antipsychotika",
+          "punkte": 1,
+          "stichworte": [
+            "antipsychoti",
+            "neuroleptik"
+          ]
+        },
+        {
+          "text": "c) Mind. zwei psychotherapeutische Ansätze",
+          "punkte": 1,
+          "stichworte": [
+            "psychoedukation",
+            "kvt",
+            "metakogniti",
+            "familie",
+            "soziale fertigkeit",
+            "remediation"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kp-v6-o1",
       "vl": 6,
       "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
@@ -3691,6 +4041,92 @@
       ]
     },
     {
+      "id": "kp-v6-m5",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "mc",
+      "modus": "single",
+      "punkte": 1,
+      "frage": "Was ist ein typisches Kernsymptom einer depressiven Episode? (Beispielaufgabe der Dozentin)",
+      "optionen": [
+        "Größenwahn",
+        "Anhedonie",
+        "Furcht vor sozialen Situationen",
+        "Insomnie"
+      ],
+      "richtig": [
+        1
+      ],
+      "loesung": "Kernsymptome: gedrückte Stimmung, Interessenverlust/Freudlosigkeit (Anhedonie), Antriebsminderung. Insomnie ist ein Zusatzsymptom, Größenwahn gehört zur Manie, Furcht vor sozialen Situationen zur sozialen Phobie."
+    },
+    {
+      "id": "kp-v6-w1",
+      "vl": 6,
+      "thema": "VL 6 · Affektive Störungen (Depression & bipolare Störungen)",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Affektive Störungen): a) Welche typischen Phasen gibt es bei einer bipolaren Störung? b) Wie unterscheidet sich die Prävalenz von Depression zwischen Männern und Frauen? c) Welche Rolle spielen neurobiologische und psychosoziale Faktoren in der Ätiologie affektiver Störungen?",
+      "loesung": "a) Manische Episode (gehobene/gereizte Stimmung, Antriebssteigerung, vermindertes Schlafbedürfnis, Größenideen, ggf. psychotisch), hypomanische Episode (leichter, einige Tage, keine psychotischen Symptome), depressive Episode; dazwischen (oft unvollständige) Remission; bei 50 % zuerst depressive Episode // b) Lebenszeitprävalenz Frauen ca. 25 %, Männer ca. 12 % – Frauen etwa doppelt so häufig (bipolar: keine Geschlechtsunterschiede) // c) multifaktoriell: neurobiologisch – Genetik (eineiige Zwillinge 50 %), Monoaminmangelhypothese, HHN-Achsen-Dysregulation (erhöhtes Cortisol), Neuroplastizität // psychosozial – Verlust von Verstärkern (Lewinsohn), erlernte Hilflosigkeit/Attributionsstil, kognitive Verzerrungen (Beck), Auslöser wie Verluste, chronischer Stress, Konflikte, Isolation.",
+      "kriterien": [
+        {
+          "text": "a) Manie/Hypomanie und Depression als Phasen",
+          "punkte": 1,
+          "stichworte": [
+            "manie",
+            "manisch",
+            "hypoman",
+            "depressiv"
+          ]
+        },
+        {
+          "text": "a) Verlauf/Wechsel bzw. Remission beschrieben",
+          "punkte": 1,
+          "stichworte": [
+            "remission",
+            "wechsel",
+            "intervall",
+            "zuerst depress"
+          ]
+        },
+        {
+          "text": "b) Frauen etwa doppelt so häufig (ca. 25 % vs. 12 %)",
+          "punkte": 1,
+          "stichworte": [
+            "doppelt",
+            "25",
+            "12",
+            "frauen häufiger"
+          ]
+        },
+        {
+          "text": "c) Neurobiologische Faktoren (mind. 2)",
+          "punkte": 1,
+          "stichworte": [
+            "genet",
+            "monoamin",
+            "serotonin",
+            "cortisol",
+            "hhn",
+            "neuroplastiz"
+          ]
+        },
+        {
+          "text": "c) Psychosoziale Faktoren (mind. 2)",
+          "punkte": 1,
+          "stichworte": [
+            "lewinsohn",
+            "verstärker",
+            "hilflosigkeit",
+            "beck",
+            "stress",
+            "verlust",
+            "attribution"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kp-v7-o1",
       "vl": 7,
       "thema": "VL 7 · Angststörungen",
@@ -3958,6 +4394,237 @@
             }
           ],
           "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "kp-v7-f2",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "fall",
+      "punkte": 20,
+      "material": "Beispielaufgabe der Dozentin (Fallbeispiel 1): Frau L., eine 37-jährige Buchhalterin, berichtet in der Sprechstunde, dass sie seit etwa zwei Jahren unter ständigen Sorgen leidet. Sie beschreibt, dass sie sich oft Gedanken über Szenarien macht, in denen sie ihre Arbeit verliert, obwohl es dafür keinen Anlass gibt. Zusätzlich sorgt sie sich täglich um die Gesundheit ihrer Eltern, obwohl diese regelmäßig ärztlich untersucht werden und keine ernsthaften Erkrankungen vorliegen. Frau L. berichtet, dass sie abends im Bett oft stundenlang wach liegt und über ihre Sorgen grübelt. Sie fühlt sich tagsüber erschöpft, gereizt und berichtet über Konzentrationsprobleme, was ihre Arbeitsleistung beeinträchtigt. Körperlich klagt sie über Muskelverspannungen, insbesondere im Schulter- und Nackenbereich.",
+      "teile": [
+        {
+          "frage": "1. Diagnosestellung: Bitte nennen Sie die psychopathologischen Symptome, die Ihnen hier auffallen, und geben Sie auf Basis dessen eine (oder falls nötig mehrere) ICD-10-Verdachtsdiagnose(n) an.",
+          "punkte": 6,
+          "loesung": "Symptome: anhaltende, übermäßige Sorgen über Alltägliches (Arbeitsplatz, Gesundheit der Eltern) ohne realen Anlass, Grübeln, Ein-/Durchschlafstörung, Erschöpfung, Reizbarkeit, Konzentrationsprobleme, Muskelverspannung, Leistungsbeeinträchtigung // Dauer 2 Jahre (> 6 Monate) // Verdachtsdiagnose: generalisierte Angststörung F41.1 (mind. 6 Monate Anspannung/Sorgen, mind. 4 Angstsymptome) // abzugrenzen: Panikstörung, Phobie, Zwang, Hypochondrie, depressive Episode, organische Ursache (z. B. Hyperthyreose) bzw. Substanzen.",
+          "kriterien": [
+            {
+              "text": "Sorgen über alltägliche Themen ohne Anlass / Grübeln",
+              "punkte": 2,
+              "stichworte": [
+                "sorge",
+                "grübel",
+                "arbeit",
+                "eltern",
+                "alltäglich"
+              ]
+            },
+            {
+              "text": "Körperliche/psychische Begleitsymptome (Schlaf, Verspannung, Reizbarkeit, Konzentration, Erschöpfung)",
+              "punkte": 2,
+              "stichworte": [
+                "schlaf",
+                "verspann",
+                "gereizt",
+                "reizbar",
+                "konzentration",
+                "erschöpf"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose GAS F41.1 mit Zeitkriterium ≥ 6 Monate",
+              "punkte": 1,
+              "stichworte": [
+                "f41.1",
+                "generalisierte angst",
+                "gas",
+                "6 monate",
+                "sechs monate"
+              ]
+            },
+            {
+              "text": "Mind. eine Abgrenzung (Panik, Depression, Hypochondrie, organisch)",
+              "punkte": 1,
+              "stichworte": [
+                "panik",
+                "depress",
+                "hypochond",
+                "hyperthyreose",
+                "organisch",
+                "differenzial"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "2. Ätiologische Einordnung: Bitte erstellen Sie für den Fall stichwortartig eine SORKC-Analyse und ziehen Sie dabei ein passendes ätiologisches Modell heran.",
+          "punkte": 7,
+          "loesung": "S: Gedanken an Arbeit/Eltern, abends im Bett, Arztberichte der Eltern // O: genetischer Anteil (ca. 30 %), Sympathikus-Parasympathikus-Dysregulation (eingeschränkte Herzratenvariabilität), selektive, verzerrte Wahrnehmung von Bedrohung, ggf. Perfektionismus // R: kognitiv „Ich könnte den Job verlieren / meine Eltern könnten krank sein“, emotional Angst, Anspannung, physiologisch Muskelverspannung, Unruhe, motorisch Grübeln im Bett, ggf. Rückversicherung // K: Entlastung beim Springen zwischen Sorgenthemen tritt sofort und regelmäßig ein // C: kurzfristig Angstabfall, Gefühl von Kontrolle/Vorbereitung (negative Verstärkung), Rückversicherung bringt Zuwendung; langfristig Schlafmangel, Erschöpfung, Leistungsabfall, Sorgen bleiben // Modell: kognitiv-behaviorales Modell der GAS (Filipek et al., 2012) – Sorgen als dysfunktionale Bewältigung zur Vermeidung aversiverer Zustände (Vorstellungsbilder, körperliche Erregung).",
+          "kriterien": [
+            {
+              "text": "S und O sinnvoll belegt (Auslöser, Vulnerabilität/Genetik, verzerrte Wahrnehmung)",
+              "punkte": 2,
+              "stichworte": [
+                "s:",
+                "o:",
+                "genet",
+                "vulnerab",
+                "wahrnehmung",
+                "auslöser"
+              ]
+            },
+            {
+              "text": "R auf mehreren Ebenen (kognitiv, emotional, physiologisch, motorisch)",
+              "punkte": 1,
+              "stichworte": [
+                "r:",
+                "kognitiv",
+                "physiolog",
+                "verspann",
+                "grübel"
+              ]
+            },
+            {
+              "text": "C: kurzfristige Entlastung/negative Verstärkung vs. langfristige Folgen",
+              "punkte": 2,
+              "stichworte": [
+                "c:",
+                "kurzfristig",
+                "langfristig",
+                "negative verstärkung",
+                "entlast"
+              ]
+            },
+            {
+              "text": "Modell: Sorgen als Vermeidung (kognitiv-behaviorales GAS-Modell)",
+              "punkte": 2,
+              "stichworte": [
+                "vermeidung",
+                "kognitiv-behavior",
+                "sorgen als",
+                "dysfunktionale bewältigung",
+                "filipek"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "3. Therapeutisches Vorgehen: Bitte entwickeln und begründen Sie auf Basis der SORKC-Analyse einen Gesamtbehandlungsplan und stellen Sie diesen stichwortartig dar.",
+          "punkte": 7,
+          "loesung": "Psychoedukation: Störungsmodell (Sorgen als Vermeidung) gemeinsam erarbeiten // Sorgentagebuch, Auslöser erkennen; Entspannungstraining (z. B. PMR) gegen Verspannung // kognitive Umstrukturierung: Realitäts-Check, Entkatastrophisieren, Vor-/Nachteile des Sorgens, Achtsamkeit // Sorgenexposition in sensu (schlimmstes Szenario zu Ende denken statt zu springen) und in vivo, Abbau von Rückversicherung // ggf. Medikation (SSRI; Benzodiazepine nur kurz) – wirkt, Effekt lässt nach Absetzen nach // Rückfallprophylaxe // Begründung: Exposition setzt an der Vermeidungsfunktion (C) an, Umstrukturierung an R kognitiv, Entspannung an R physiologisch.",
+          "kriterien": [
+            {
+              "text": "Psychoedukation/Störungsmodell",
+              "punkte": 1,
+              "stichworte": [
+                "psychoedukation",
+                "störungsmodell",
+                "modell"
+              ]
+            },
+            {
+              "text": "Entspannung/Sorgentagebuch",
+              "punkte": 1,
+              "stichworte": [
+                "entspann",
+                "pmr",
+                "sorgentagebuch",
+                "tagebuch"
+              ]
+            },
+            {
+              "text": "Kognitive Umstrukturierung (Realitäts-Check, Entkatastrophisieren)",
+              "punkte": 2,
+              "stichworte": [
+                "umstrukturier",
+                "entkatastroph",
+                "realitäts",
+                "kognitiv"
+              ]
+            },
+            {
+              "text": "Sorgenexposition / Abbau von Rückversicherung mit Begründung",
+              "punkte": 2,
+              "stichworte": [
+                "exposition",
+                "konfrontation",
+                "rückversicher",
+                "in sensu"
+              ]
+            },
+            {
+              "text": "Medikation als Option mit Einschränkung (SSRI, Benzos nur kurz)",
+              "punkte": 1,
+              "stichworte": [
+                "ssri",
+                "medikament",
+                "benzodiazepin",
+                "pharmako"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v7-w1",
+      "vl": 7,
+      "thema": "VL 7 · Angststörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 6,
+      "frage": "Wiederholungsfragen der Dozentin (Angststörungen): a) Welche Kriterien müssen erfüllt sein, um eine generalisierte Angststörung zu diagnostizieren? b) Nennen Sie drei spezifische Symptome, die bei einer Panikattacke auftreten können. c) Welche psychotherapeutischen Ansätze gelten als wirksam bei Angststörungen?",
+      "loesung": "a) GAS F41.1: mind. 6 Monate vorherrschende Anspannung, Besorgnis und Befürchtungen bezüglich alltäglicher Ereignisse; mind. 4 Angstsymptome (mind. 1 vegetatives); nicht Panikstörung, Phobie, Zwang, Hypochondrie; nicht organisch/substanzbedingt // b) z. B. Herzklopfen/Herzrasen, Schwitzen, Zittern, Mundtrockenheit, Atemnot, Beklemmung, Thoraxschmerz, Übelkeit, Schwindel, Derealisation/Depersonalisation, Angst vor Kontrollverlust oder zu sterben // c) KVT: Psychoedukation und Störungsmodell, Exposition/Reizkonfrontation (in vivo, interozeptiv, Sorgenexposition) mit Abbau von Vermeidung und Sicherheitsverhalten, kognitive Umstrukturierung/Reattribution; Entspannungsverfahren (GAS); Medikamente (SSRI) ergänzend.",
+      "kriterien": [
+        {
+          "text": "a) Zeitkriterium 6 Monate + Sorgen über Alltägliches",
+          "punkte": 1,
+          "stichworte": [
+            "6 monate",
+            "sechs monate",
+            "alltäglich",
+            "besorgnis"
+          ]
+        },
+        {
+          "text": "a) Mind. 4 Angstsymptome bzw. Ausschlusskriterien",
+          "punkte": 1,
+          "stichworte": [
+            "4 angst",
+            "vier",
+            "ausschluss",
+            "organisch",
+            "panikstörung"
+          ]
+        },
+        {
+          "text": "b) Drei Paniksymptome",
+          "punkte": 2,
+          "stichworte": [
+            "herz",
+            "schwitz",
+            "zittern",
+            "atemnot",
+            "schwindel",
+            "sterben",
+            "kontrollverlust",
+            "beklemmung",
+            "übelkeit"
+          ]
+        },
+        {
+          "text": "c) Exposition/Konfrontation und kognitive Verfahren (KVT)",
+          "punkte": 2,
+          "stichworte": [
+            "exposition",
+            "konfrontation",
+            "kvt",
+            "kognitiv",
+            "reattribution",
+            "umstrukturier"
+          ]
         }
       ]
     },
@@ -4259,6 +4926,252 @@
       ]
     },
     {
+      "id": "kp-v8-m5",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "mc",
+      "modus": "multi",
+      "punkte": 1,
+      "frage": "Welche Aussage(n) bezüglich Zwangsstörungen ist/sind korrekt? (Beispielaufgabe der Dozentin, Mehrfachauswahl)",
+      "optionen": [
+        "Zwangsgedanken werden als angenehm erlebt.",
+        "Zwangshandlungen werden zur Reduktion von Unruhe ausgeführt.",
+        "Die Symptome treten ausschließlich in sozialen Situationen auf.",
+        "Die Symptome werden als eigen, unsinnig und übertrieben erkannt."
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "loesung": "B: Zwangshandlungen bringen kurzfristig Erleichterung von Angst/Anspannung (negative Verstärkung). D: ICD-10 – als eigene Gedanken/Handlungen erlebt und zumindest teilweise als übertrieben/unsinnig erkannt. A falsch (unangenehm, lösen Angst aus), C falsch (nicht an soziale Situationen gebunden)."
+    },
+    {
+      "id": "kp-v8-f2",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "fall",
+      "punkte": 20,
+      "material": "Beispielaufgabe der Dozentin (Fallbeispiel 2): Herr B., ein 28-jähriger Grundschullehrer, sucht wegen zunehmender Belastung durch Reinigungsrituale therapeutische Hilfe. Seit etwa zwei Jahren verspürt er eine intensive Angst davor, sich oder andere durch Keime zu gefährden. Diese Angst hat sich nach einer Grippewelle, bei der mehrere Schüler erkrankten, entwickelt. Herr B. beschreibt, dass er täglich mehrere Stunden damit verbringt, Türklinken, Möbel und persönliche Gegenstände zu desinfizieren. Er erklärt, dass er immer wieder aufdringliche Gedanken hat, wie „Vielleicht habe ich nicht gründlich genug gereinigt“, die ihn stark belasten. Um die Angst zu reduzieren, wiederholt er die Reinigung mehrfach. Dies beeinträchtigt nicht nur seine Arbeit, sondern auch seine Freizeit, da er kaum noch soziale Kontakte pflegt und Treffen mit Freunden aus Angst vor Verschmutzung vermeidet. Herr B. weiß, dass seine Sorgen übertrieben sind, fühlt sich jedoch außerstande, die Rituale zu stoppen.",
+      "teile": [
+        {
+          "frage": "1. Diagnosestellung: Bitte nennen Sie die psychopathologischen Symptome, die Ihnen hier auffallen, und geben Sie auf Basis dessen eine (oder falls nötig mehrere) ICD-10-Verdachtsdiagnose(n) an.",
+          "punkte": 6,
+          "loesung": "Zwangsgedanken: aufdringliche Kontaminations-/Zweifelsgedanken („nicht gründlich genug gereinigt“), Angst, sich/andere durch Keime zu gefährden // Zwangshandlungen: stundenlanges Desinfizieren, Wiederholen der Reinigung // Einsicht (übertrieben), erfolgloser Widerstand, Leiden, Zeitaufwand, Beeinträchtigung in Arbeit und Freizeit, Vermeidung sozialer Kontakte // Verdachtsdiagnose: Zwangsstörung, Zwangsgedanken und -handlungen gemischt F42.2 (Kriterium: an den meisten Tagen über mind. 2 Wochen) // abzugrenzen: Angststörung (spezifische Phobie), Hypochondrie, depressive Episode.",
+          "kriterien": [
+            {
+              "text": "Zwangsgedanken benannt (Kontamination, Zweifel)",
+              "punkte": 1,
+              "stichworte": [
+                "zwangsgedank",
+                "kontamin",
+                "keime",
+                "zweifel",
+                "aufdringlich",
+                "intrusi"
+              ]
+            },
+            {
+              "text": "Zwangshandlungen benannt (Desinfizieren, Wiederholen)",
+              "punkte": 1,
+              "stichworte": [
+                "zwangshandl",
+                "desinfiz",
+                "reinig",
+                "wasch",
+                "ritual"
+              ]
+            },
+            {
+              "text": "Einsicht/Widerstand, Leiden und Beeinträchtigung/Vermeidung",
+              "punkte": 2,
+              "stichworte": [
+                "übertrieben",
+                "einsicht",
+                "widerstand",
+                "beeinträchtig",
+                "vermeid",
+                "zeitaufwand"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose F42.2 (bzw. F42 mit Begründung)",
+              "punkte": 2,
+              "stichworte": [
+                "f42.2",
+                "f42",
+                "zwangsstörung",
+                "gemischt"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "2. Ätiologische Einordnung: Bitte erstellen Sie für den Fall stichwortartig eine SORKC-Analyse und ziehen Sie dabei ein passendes ätiologisches Modell heran.",
+          "punkte": 7,
+          "loesung": "S: Türklinken, Möbel, Kontakt mit Schülern/Freunden, Gedanke an Keime // O: Lerngeschichte (Grippewelle als Auslöser/Schwellensituation), überhöhtes Verantwortungsgefühl, Intoleranz gegenüber Unsicherheit, ggf. genetische/serotonerge Vulnerabilität // R: kognitiv „Vielleicht habe ich nicht gründlich genug gereinigt – ich gefährde die Kinder“, emotional Angst, Anspannung, physiologisch Unruhe, motorisch Desinfizieren, Wiederholen, Vermeiden von Treffen // K: Erleichterung folgt unmittelbar und regelmäßig // C: kurzfristig Angstreduktion (negative Verstärkung); langfristig Zeitverlust, sozialer Rückzug, keine Erfahrung, dass die Katastrophe auch ohne Ritual ausbleibt → Zwang wird stabiler // Modell: Zwei-Faktoren-Theorie (Mowrer, 1947): klassisch konditionierte Angst + operante Aufrechterhaltung; ergänzt um kognitiv-behaviorales Modell (Salkovskis, 1985): katastrophisierende Bewertung von Intrusionen, überhöhte Verantwortung, Neutralisieren.",
+          "kriterien": [
+            {
+              "text": "S und O sinnvoll belegt (Auslöser, Grippewelle, Verantwortung)",
+              "punkte": 2,
+              "stichworte": [
+                "s:",
+                "o:",
+                "grippe",
+                "verantwort",
+                "türklink",
+                "keime"
+              ]
+            },
+            {
+              "text": "R auf mehreren Ebenen",
+              "punkte": 1,
+              "stichworte": [
+                "r:",
+                "kognitiv",
+                "angst",
+                "desinfiz",
+                "reinig"
+              ]
+            },
+            {
+              "text": "C: kurzfristige Angstreduktion (negative Verstärkung) vs. langfristige Aufrechterhaltung",
+              "punkte": 2,
+              "stichworte": [
+                "c:",
+                "negative verstärkung",
+                "kurzfristig",
+                "langfristig",
+                "aufrechterh"
+              ]
+            },
+            {
+              "text": "Modell: Mowrer und/oder Salkovskis",
+              "punkte": 2,
+              "stichworte": [
+                "mowrer",
+                "zwei-faktoren",
+                "salkovskis",
+                "verantwortung",
+                "thought-action"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "3. Therapeutisches Vorgehen: Bitte entwickeln und begründen Sie auf Basis der SORKC-Analyse einen Gesamtbehandlungsplan und stellen Sie diesen stichwortartig dar.",
+          "punkte": 7,
+          "loesung": "Problemanalyse und Psychoedukation (Teufelskreis aus Zwangsgedanke, Angst und Ritual) // Expositionshierarchie (z. B. Türklinke anfassen → Unterricht ohne Nachdesinfizieren) // Exposition mit Reaktionsverhinderung als Mittel der ersten Wahl (S3, Empfehlungsgrad A): Angst sinkt auch ohne Ritual (Habituation), Katastrophe bleibt aus // kognitive/metakognitive Arbeit: Verantwortung, Thought-Action-Fusion, Unsicherheitsakzeptanz // Verhaltensexperimente, Wiederaufnahme sozialer Kontakte // ggf. SSRI ergänzend // Rückfallprophylaxe // Begründung: Reaktionsverhinderung unterbricht die negative Verstärkung (C), kognitive Arbeit setzt an der Bewertung (R kognitiv/O) an.",
+          "kriterien": [
+            {
+              "text": "Psychoedukation/Störungsmodell",
+              "punkte": 1,
+              "stichworte": [
+                "psychoedukation",
+                "teufelskreis",
+                "störungsmodell"
+              ]
+            },
+            {
+              "text": "Exposition mit Reaktionsverhinderung (Mittel der Wahl) mit Begründung",
+              "punkte": 3,
+              "stichworte": [
+                "exposition",
+                "reaktionsverhinderung",
+                "erp",
+                "habituation"
+              ]
+            },
+            {
+              "text": "Kognitive/metakognitive Arbeit bzw. Unsicherheitsakzeptanz",
+              "punkte": 2,
+              "stichworte": [
+                "kognitiv",
+                "metakogniti",
+                "unsicherheit",
+                "verantwortung",
+                "umstrukturier"
+              ]
+            },
+            {
+              "text": "Ergänzend SSRI / Rückfallprophylaxe / soziale Reaktivierung",
+              "punkte": 1,
+              "stichworte": [
+                "ssri",
+                "rückfall",
+                "medikament",
+                "sozial"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v8-w1",
+      "vl": 8,
+      "thema": "VL 8 · Zwangsstörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Zwangsstörungen): a) Wie unterscheiden sich Zwangsgedanken von Zwangshandlungen? b) Nennen Sie zwei typische Beispiele für Zwangshandlungen. c) Welche Form der Psychotherapie ist bei Zwangsstörungen besonders effektiv, und wie wirkt sie?",
+      "loesung": "a) Zwangsgedanken: sich aufdrängende Gedanken, Vorstellungen, Impulse (z. B. Schuld, Schmutz, Aggression) → lösen Angst, Anspannung und Handlungsdruck aus // Zwangshandlungen: Rituale, die kurzfristig Erleichterung bringen (negative Verstärkung) // b) Waschen/Reinigen, Kontrollieren (Herd, Stecker, Tür), Ordnen/Symmetrie, Zählen bzw. gedankliches „Korrigieren“ // c) KVT mit Exposition und Reaktionsverhinderung (S3, Empfehlungsgrad A): Konfrontation mit dem auslösenden Reiz ohne Ritual → Angst sinkt durch Habituation, korrigierende Erfahrung, dass die befürchtete Katastrophe ausbleibt; ergänzt durch kognitive/metakognitive Arbeit und Unsicherheitsakzeptanz.",
+      "kriterien": [
+        {
+          "text": "a) Zwangsgedanken: aufdrängend, angstauslösend",
+          "punkte": 1,
+          "stichworte": [
+            "aufdräng",
+            "gedanken",
+            "impulse",
+            "angst",
+            "intrusi"
+          ]
+        },
+        {
+          "text": "a) Zwangshandlungen: Rituale zur kurzfristigen Entlastung",
+          "punkte": 1,
+          "stichworte": [
+            "ritual",
+            "erleichter",
+            "entlast",
+            "neutralis"
+          ]
+        },
+        {
+          "text": "b) Zwei Beispiele für Zwangshandlungen",
+          "punkte": 1,
+          "stichworte": [
+            "wasch",
+            "kontroll",
+            "reinig",
+            "ordn",
+            "zähl",
+            "symmetrie"
+          ]
+        },
+        {
+          "text": "c) Exposition mit Reaktionsverhinderung",
+          "punkte": 1,
+          "stichworte": [
+            "exposition",
+            "reaktionsverhinderung",
+            "erp"
+          ]
+        },
+        {
+          "text": "c) Wirkweise: Habituation / korrigierende Erfahrung ohne Ritual",
+          "punkte": 1,
+          "stichworte": [
+            "habituation",
+            "korrigier",
+            "ohne ritual",
+            "angst sinkt",
+            "katastrophe"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kp-v9-o1",
       "vl": 9,
       "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
@@ -4536,6 +5449,62 @@
             }
           ],
           "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "kp-v9-w1",
+      "vl": 9,
+      "thema": "VL 9 · Traumafolgestörungen & Anpassungsstörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Traumafolgestörungen): a) Nennen Sie zwei Beispiele für potenziell traumatische Ereignisse, die eine PTBS auslösen können. b) Welche Risikofaktoren erhöhen die Wahrscheinlichkeit, eine PTBS zu entwickeln? c) Welche psychotherapeutischen Verfahren gelten als Goldstandard in der Behandlung der PTBS?",
+      "loesung": "a) Typ I: Verkehrsunfall, Überfall, Naturkatastrophe, Vergewaltigung im Erwachsenenalter; Typ II: wiederholte Misshandlung/Missbrauch in der Kindheit, Geiselhaft, Partnerschaftsgewalt, Krieg // b) weibliches Geschlecht, niedriger Bildungsstand, früher Beginn der Traumatisierung, Schwere des Traumas, fehlende soziale Unterstützung, eigene oder familiäre psychiatrische Vorgeschichte // c) traumafokussierte Psychotherapie: KVT mit Exposition in sensu/in vivo und kognitiver Umstrukturierung (z. B. nach dem Modell von Ehlers & Clark), EMDR; vorab Psychoedukation und Stabilisierung; Pharmakotherapie (SSRI) nur ergänzend.",
+      "kriterien": [
+        {
+          "text": "a) Zwei traumatische Ereignisse",
+          "punkte": 1,
+          "stichworte": [
+            "unfall",
+            "überfall",
+            "gewalt",
+            "missbrauch",
+            "vergewaltig",
+            "krieg",
+            "naturkatastrophe",
+            "geisel"
+          ]
+        },
+        {
+          "text": "b) Mind. drei Risikofaktoren",
+          "punkte": 2,
+          "stichworte": [
+            "weiblich",
+            "bildung",
+            "früh",
+            "schwere",
+            "soziale unterstützung",
+            "vorgeschichte"
+          ]
+        },
+        {
+          "text": "c) Traumafokussierte KVT mit Exposition/kognitiver Umstrukturierung",
+          "punkte": 1,
+          "stichworte": [
+            "exposition",
+            "kvt",
+            "kognitiv",
+            "umstrukturier",
+            "traumafokus"
+          ]
+        },
+        {
+          "text": "c) EMDR",
+          "punkte": 1,
+          "stichworte": [
+            "emdr"
+          ]
         }
       ]
     },
@@ -4853,6 +5822,73 @@
       ]
     },
     {
+      "id": "kp-v10-w1",
+      "vl": 10,
+      "thema": "VL 10 · Somatoforme Störungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Somatoforme Störungen): a) Was unterscheidet somatische Belastungsstörungen (Somatisierung) von einer Hypochondrie? b) Welche Rolle spielen psychosoziale Belastungen bei der Entstehung somatoformer Störungen? c) Welche psychotherapeutischen Ansätze gelten als besonders hilfreich bei somatoformen Störungen?",
+      "loesung": "a) Somatisierung (F45.0; DSM-5: somatische Belastungsstörung): Leiden an multiplen, wechselnden körperlichen Symptomen ohne ausreichende organische Erklärung (ICD-10: mind. 2 Jahre, mind. 6 Symptome aus 2 Gruppen) // Hypochondrie (F45.2): anhaltende Überzeugung/Angst, an höchstens zwei schweren Krankheiten zu leiden (mind. 6 Monate) – im Fokus steht die Krankheitsangst, nicht die Beschwerden // beide: Weigerung, unauffällige Befunde zu akzeptieren // b) Zusammenspiel biologischer, kognitiver, emotionaler und verhaltensbezogener Faktoren (Bleichhardt, 2012): belastende Lebensereignisse, niedriger SES/Bildung, Stress (stressinduzierte Hyperalgesie, Muskelanspannung), Verschlimmerung unter Belastung; Aufmerksamkeit auf den Körper (somatosensorische Verstärkung) // c) KVT (d = 0.50, Hypochondrie d = 0.90): Beziehungsaufbau, Befunde einholen, biopsychosoziales Modell vermitteln, Entspannung (PMR), Achtsamkeit, Aufmerksamkeitslenkung, kognitive Umstrukturierung, Bewältigung psychosozialer Belastungen, schrittweiser Abbau von Schon-/Checking-/Krankheitsverhalten. (Hinweis: Den DSM-5-Begriff erklären die Folien nicht eigens; die Antwort stützt sich auf die ICD-10-Kriterien.)",
+      "kriterien": [
+        {
+          "text": "a) Somatisierung: Fokus auf multiple körperliche Beschwerden",
+          "punkte": 1,
+          "stichworte": [
+            "multiple",
+            "beschwerden",
+            "symptome",
+            "f45.0",
+            "körperlich"
+          ]
+        },
+        {
+          "text": "a) Hypochondrie: Krankheitsangst/Überzeugung schwerer Krankheit",
+          "punkte": 1,
+          "stichworte": [
+            "krankheitsangst",
+            "überzeugung",
+            "schwere krank",
+            "f45.2"
+          ]
+        },
+        {
+          "text": "b) Psychosoziale Belastungen als Auslöser/Verstärker im multifaktoriellen Modell",
+          "punkte": 1,
+          "stichworte": [
+            "lebensereignis",
+            "belastung",
+            "stress",
+            "ses",
+            "multifaktor",
+            "biopsychosozial"
+          ]
+        },
+        {
+          "text": "c) KVT mit biopsychosozialem Erklärungsmodell",
+          "punkte": 1,
+          "stichworte": [
+            "kvt",
+            "biopsychosozial",
+            "erklärungsmodell",
+            "psychophysiolog"
+          ]
+        },
+        {
+          "text": "c) Konkrete Strategien (Entspannung, Umstrukturierung, Abbau von Krankheitsverhalten)",
+          "punkte": 1,
+          "stichworte": [
+            "entspann",
+            "pmr",
+            "umstrukturier",
+            "checking",
+            "krankheitsverhalten",
+            "achtsam"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kp-v11-o1",
       "vl": 11,
       "thema": "VL 11 · Essstörungen",
@@ -5149,6 +6185,239 @@
       ]
     },
     {
+      "id": "kp-v11-f2",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "fall",
+      "punkte": 20,
+      "material": "Beispielaufgabe der Dozentin (Fallbeispiel 3): L., eine 17-jährige Schülerin, wurde von ihren Eltern in die Klinik gebracht, nachdem sie in den letzten sechs Monaten stark abgenommen hat. L. erklärt, dass sie ihre Ernährung umgestellt hat, um „gesund und fit“ zu bleiben. Sie verzichtet auf jegliche Süßigkeiten und fetthaltige Lebensmittel und treibt täglich mindestens zwei Stunden Sport. Ihre Eltern berichten, dass sie extrem gereizt reagiert, wenn man sie auf ihr Essverhalten anspricht. L. wirkt blass und schwach, vermeidet Augenkontakt und betont, dass sie sich in ihrem Körper „noch zu dick“ fühlt, obwohl sie bei einer Größe von 165 cm nur noch 39 kg wiegt. Ihre letzte Menstruation hatte sie vor mehr als sechs Monaten. Im Gespräch wird deutlich, dass L. einen Großteil ihrer Gedanken auf das Thema Essen und Gewicht konzentriert und soziale Aktivitäten meidet, um Esssituationen zu entgehen.",
+      "teile": [
+        {
+          "frage": "1. Diagnosestellung: Bitte nennen Sie die psychopathologischen Symptome, die Ihnen hier auffallen, und geben Sie auf Basis dessen eine (oder falls nötig mehrere) ICD-10-Verdachtsdiagnose(n) an.",
+          "punkte": 6,
+          "loesung": "Symptome: starker, selbst herbeigeführter Gewichtsverlust; BMI = 39 / 1,65² ≈ 14,3 (deutliches Untergewicht) // Vermeidung „dickmachender“ Nahrung, exzessiver Sport // Körperschemastörung („noch zu dick“), Furcht vor Gewichtszunahme // Amenorrhö > 6 Monate (endokrine Störung) // gedankliche Einengung auf Essen/Gewicht, Reizbarkeit, sozialer Rückzug/Vermeidung von Esssituationen, körperliche Schwäche // Verdachtsdiagnose: Anorexia nervosa F50.0, restriktiver Typ F50.00 (keine Essanfälle/kein Erbrechen berichtet) // abzuklären: aktiver Typ (Purging erfragen), körperliche Ursachen, Komorbidität (Depression).",
+          "kriterien": [
+            {
+              "text": "Untergewicht/BMI berechnet bzw. Gewichtsverlust > 15 %",
+              "punkte": 1,
+              "stichworte": [
+                "bmi",
+                "14",
+                "untergewicht",
+                "gewichtsverlust"
+              ]
+            },
+            {
+              "text": "Selbst herbeigeführt: Restriktion, Vermeidung fetthaltiger Nahrung, Sport",
+              "punkte": 1,
+              "stichworte": [
+                "restrik",
+                "süßigkeit",
+                "fett",
+                "sport",
+                "vermeid"
+              ]
+            },
+            {
+              "text": "Körperschemastörung / Angst vor Gewichtszunahme",
+              "punkte": 1,
+              "stichworte": [
+                "zu dick",
+                "körperschema",
+                "körperbild",
+                "gewichtszunahme"
+              ]
+            },
+            {
+              "text": "Amenorrhö als endokrines Kriterium",
+              "punkte": 1,
+              "stichworte": [
+                "amenorrh",
+                "menstruation",
+                "endokrin",
+                "regel"
+              ]
+            },
+            {
+              "text": "Verdachtsdiagnose Anorexia nervosa F50.0 (restriktiver Typ F50.00)",
+              "punkte": 2,
+              "stichworte": [
+                "f50.0",
+                "anorexia",
+                "anorexie",
+                "f50.00",
+                "restriktiv"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "2. Ätiologische Einordnung: Bitte erstellen Sie für den Fall stichwortartig eine SORKC-Analyse und ziehen Sie dabei ein passendes ätiologisches Modell heran.",
+          "punkte": 7,
+          "loesung": "S: Mahlzeiten/Esssituationen, Ansprechen durch Eltern, Blick in den Spiegel // O: Perfektionismus, geringer Selbstwert, Leistungsorientierung, ggf. hohe elterliche Anforderungen/Familienkonflikte, Adoleszenz als vulnerable Phase, genetische Hinweise // R: kognitiv „Ich bin noch zu dick“, „Nur dünn bin ich etwas wert“, emotional Angst vor Zunahme, Gereiztheit, physiologisch Hunger, Schwäche, Amenorrhö, motorisch Restriktion, 2 h Sport täglich, Meiden von Esssituationen // K: Gefühl der Kontrolle folgt unmittelbar und regelmäßig auf Restriktion // C: kurzfristig Kontrollgefühl, Stolz/Anerkennung, Angstreduktion (positive und negative Verstärkung); langfristig lebensbedrohliches Untergewicht, Hormon-/Elektrolytstörungen, Isolation, Familienkonflikte // Modell: Aufrechterhaltungsmodell der Anorexie – negatives Körperbild → Restriktion → Kontrollgefühl/Anerkennung verstärken; negative Schemata; multifaktorielle Entstehung (Risikofaktoren Perfektionismus, Familie, figurbetonte Hobbys).",
+          "kriterien": [
+            {
+              "text": "S und O sinnvoll belegt (Esssituationen; Perfektionismus, Selbstwert, Familie)",
+              "punkte": 2,
+              "stichworte": [
+                "s:",
+                "o:",
+                "perfektion",
+                "selbstwert",
+                "familie",
+                "esssituation"
+              ]
+            },
+            {
+              "text": "R auf mehreren Ebenen",
+              "punkte": 1,
+              "stichworte": [
+                "r:",
+                "zu dick",
+                "restrik",
+                "sport",
+                "angst"
+              ]
+            },
+            {
+              "text": "C: Kontrollgefühl/Verstärkung kurzfristig vs. körperliche/soziale Folgen langfristig",
+              "punkte": 2,
+              "stichworte": [
+                "c:",
+                "kontrolle",
+                "verstärk",
+                "kurzfristig",
+                "langfristig"
+              ]
+            },
+            {
+              "text": "Modell: Aufrechterhaltung der AN (Körperbild, Restriktion, Kontrollgefühl, Schemata)",
+              "punkte": 2,
+              "stichworte": [
+                "körperbild",
+                "kontrollgefühl",
+                "aufrechterh",
+                "schema",
+                "multifaktoriell"
+              ]
+            }
+          ]
+        },
+        {
+          "frage": "3. Therapeutisches Vorgehen: Bitte entwickeln und begründen Sie auf Basis der SORKC-Analyse einen Gesamtbehandlungsplan und stellen Sie diesen stichwortartig dar.",
+          "punkte": 7,
+          "loesung": "Medizinische Abklärung; bei BMI < 16 bzw. kritischem Gewichtsverlust stationäre Behandlung indiziert // vier Säulen: 1 Information, Ernährungstherapie und Gewichtsrestauration, 2 Psychotherapie, 3 Einbezug der Familie, 4 Behandlung weiterer Störungen // empathisch statt vorwurfsvoll, Motivational Interviewing, Psychoedukation und Störungsmodell // als Jugendliche: familienbasierte Therapie (Eltern als Unterstützer, Schuldsorgen entkräften) // später: Perfektionismus, Selbstwert, Affektregulation bearbeiten; Körperbild; Exposition gegenüber Esssituationen; Rückfallprophylaxe // Begründung: Gewichtsrestauration setzt an den lebensbedrohlichen Folgen (C) an, MI an der fehlenden Krankheitseinsicht (ich-synton „gesund und fit“), Familie an O und den Konflikten.",
+          "kriterien": [
+            {
+              "text": "Stationäre Indikation (BMI < 16) / medizinische Sicherung, Gewichtsrestauration",
+              "punkte": 2,
+              "stichworte": [
+                "stationär",
+                "bmi < 16",
+                "bmi unter 16",
+                "gewichtsrestauration",
+                "gewichtszunahme",
+                "ernährung"
+              ]
+            },
+            {
+              "text": "Familienbasierte Therapie bei Jugendlichen",
+              "punkte": 2,
+              "stichworte": [
+                "famili",
+                "eltern"
+              ]
+            },
+            {
+              "text": "Motivation/Psychoedukation (MI)",
+              "punkte": 1,
+              "stichworte": [
+                "motivation",
+                "psychoedukation",
+                "motivational interviewing"
+              ]
+            },
+            {
+              "text": "Psychotherapie mit Bezug zu Perfektionismus/Selbstwert/Körperbild bzw. vier Säulen",
+              "punkte": 2,
+              "stichworte": [
+                "kvt",
+                "perfektion",
+                "selbstwert",
+                "körperbild",
+                "vier säulen",
+                "psychotherapie"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v11-w1",
+      "vl": 11,
+      "thema": "VL 11 · Essstörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Essstörungen): a) Nennen Sie die diagnostischen Hauptkriterien für die Anorexia nervosa nach ICD-10. b) Wie unterscheidet sich die Prävalenz zwischen Anorexie und Bulimie in der Allgemeinbevölkerung sowie hinsichtlich des Geschlechts? c) Welche Rolle spielt die Familientherapie in der Behandlung von Essstörungen?",
+      "loesung": "a) A Gewichtsverlust mind. 15 % unter Normalgewicht (bei Kindern fehlende Zunahme) // B selbst herbeigeführt durch Vermeidung „dickmachender“ Nahrung // C Körperschemastörung, Furcht vor Gewichtszunahme // D endokrine Störung (Amenorrhö; bei Männern Libido-/Potenzverlust) // E Bulimie-Kriterien A und B nicht erfüllt // b) beide Lebenszeitprävalenz ca. 1 %; AN: Punktprävalenz 0,2–0,8 % (Mädchen/Frauen 14–20 J.), Frauen:Männer 10:1, Beginn 10–19 J.; BN: Punktprävalenz 1–2 % (Frauen 16–35 J.), Frauen:Männer 20:1, Beginn 18–19 J. // c) eine der vier Säulen (Einbezug von Partner:in/Familie); bei Kindern und Jugendlichen mit Anorexie ist familienbasierte Therapie Mittel der Wahl – Eltern als Unterstützer, Schuldsorgen aktiv entkräften, familiäre Konflikte bearbeiten; bei Erwachsenen eher KVT.",
+      "kriterien": [
+        {
+          "text": "a) Untergewicht (≥ 15 %) selbst herbeigeführt",
+          "punkte": 1,
+          "stichworte": [
+            "15 %",
+            "untergewicht",
+            "gewichtsverlust",
+            "selbst herbeigeführt"
+          ]
+        },
+        {
+          "text": "a) Körperschemastörung und endokrine Störung/Amenorrhö",
+          "punkte": 1,
+          "stichworte": [
+            "körperschema",
+            "zu dick",
+            "amenorrh",
+            "endokrin"
+          ]
+        },
+        {
+          "text": "b) Prävalenz ca. 1 % bzw. BN-Punktprävalenz höher",
+          "punkte": 1,
+          "stichworte": [
+            "1 %",
+            "punktprävalenz",
+            "0,2",
+            "1–2"
+          ]
+        },
+        {
+          "text": "b) Geschlechterverhältnis AN 10:1, BN 20:1",
+          "punkte": 1,
+          "stichworte": [
+            "10:1",
+            "10 : 1",
+            "20:1",
+            "20 : 1",
+            "frauen"
+          ]
+        },
+        {
+          "text": "c) Familienbasierte Therapie bei Jugendlichen als Mittel der Wahl / vier Säulen",
+          "punkte": 1,
+          "stichworte": [
+            "familienbasiert",
+            "jugendlich",
+            "eltern",
+            "vier säulen",
+            "mittel der wahl"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kp-v12-o1",
       "vl": 12,
       "thema": "VL 12 · Persönlichkeitsstörungen",
@@ -5437,6 +6706,65 @@
                 "einzel"
               ]
             }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-v12-w1",
+      "vl": 12,
+      "thema": "VL 12 · Persönlichkeitsstörungen",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wiederholungsfragen der Dozentin (Persönlichkeitsstörungen): a) Welche allgemeinen Kriterien müssen für die Diagnose einer Persönlichkeitsstörung erfüllt sein? b) Nennen Sie drei Merkmale der Borderline-Persönlichkeitsstörung. c) Welche Psychotherapien gelten als besonders wirksam bei Persönlichkeitsstörungen, insbesondere Borderline?",
+      "loesung": "a) Überdauerndes Muster von innerem Erleben und Verhalten, das merklich von soziokulturellen Erwartungen abweicht (Kognition, Affektivität, Beziehungsgestaltung, Impulskontrolle) // unflexibel und tiefgreifend in vielen Situationen // klinisch bedeutsames Leiden oder Beeinträchtigung // stabil und lang andauernd, Beginn in Adoleszenz/frühem Erwachsenenalter // nicht durch andere psychische Störung, Substanz oder Krankheit erklärbar // b) Instabilität von Emotionsregulation/Affekt, Impulsivität, instabile Beziehungen (Idealisierung/Entwertung), instabiles Selbstbild, Angst vor dem Verlassenwerden, Selbstverletzung, Suizidalität, innere Leere, Dissoziation // c) Psychotherapie ist Methode der Wahl; spezifisch: DBT nach Linehan (für BPS entwickelt: Validierung + Skills, Einzeltherapie, Skillstraining, Telefoncoaching), MBT (Bateman & Fonagy), TFP (Kernberg), Schematherapie (Young); Pharmakotherapie nur unterstützend.",
+      "kriterien": [
+        {
+          "text": "a) Abweichendes, überdauerndes Muster in mind. zwei Bereichen",
+          "punkte": 1,
+          "stichworte": [
+            "überdauernd",
+            "abweich",
+            "kognition",
+            "affektiv",
+            "impulskontrolle"
+          ]
+        },
+        {
+          "text": "a) Unflexibel/tiefgreifend, Leiden, stabil seit Adoleszenz",
+          "punkte": 1,
+          "stichworte": [
+            "unflexibel",
+            "tiefgreifend",
+            "leiden",
+            "adoleszenz",
+            "stabil"
+          ]
+        },
+        {
+          "text": "b) Drei Borderline-Merkmale",
+          "punkte": 2,
+          "stichworte": [
+            "instabil",
+            "impuls",
+            "selbstverletz",
+            "verlassen",
+            "leere",
+            "suizid",
+            "idealis",
+            "dissoziation"
+          ]
+        },
+        {
+          "text": "c) DBT (Linehan) und mind. ein weiteres Verfahren",
+          "punkte": 1,
+          "stichworte": [
+            "dbt",
+            "linehan",
+            "mbt",
+            "tfp",
+            "schematherapie"
           ]
         }
       ]

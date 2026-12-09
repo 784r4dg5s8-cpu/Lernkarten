@@ -2040,6 +2040,123 @@
    "q": "Fall: Eine 18-Jährige kommt nach Suizidversuch und Psychiatrieaufenthalt: gedrückte Stimmung, abendliche plötzliche Stimmungseinbrüche, Spannungsabbau durch Essanfälle mit Erbrechen und Selbstverletzung (Schneiden, Vereisen), innere Leere, Selbsthass, Auf und Ab in Freundschaften. Diagnosen und Therapieempfehlung?",
    "a": "Symptome: affektive Instabilität, Anspannung, Selbstverletzung, Suizidversuch, Essanfälle mit Erbrechen, Leere, Selbsthass, instabile Beziehungen, Beginn frühe Pubertät\nVerdacht: emotional instabile (Borderline-)PS; komorbid schwere depressive Episode, Bulimia nervosa\nTherapie: DBT – für BPS entwickelt, gut evidenzbasiert; Skills zur Spannungsregulation statt Selbstverletzung, Validierung + Veränderung, Einzel, Skillsgruppe, Telefoncoaching; oberste Priorität Suizidalität",
    "exam": true
+  },
+  {
+   "id": "1a60c5afe9",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Wie ist die Klinisch-Klausur aufgebaut, und was prüft Frau Zanker?",
+   "a": "Klausur 90 Minuten / 90 Punkte\nje ⅓ offene Fragen, ⅓ Multiple Choice, ⅓ Bearbeitung einer Fallvignette\nZanker-Teil (60 P) bezieht sich nur auf ihre Veranstaltungen: VL 4–12 (psychotrope Substanzen bis Persönlichkeitsstörungen)\nje Störungsbild: diagnostische Kriterien, Epidemiologie, Diagnostik, ätiologische Modelle, Interventionen\nVorbereitung: Folien, Literatur, Lernkontrollfragen",
+   "exam": true
+  },
+  {
+   "id": "678f56ff90",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Wie lautet die Aufgabenstellung der Fallvignette in der Klausur (Zanker)?",
+   "a": "1 Diagnosestellung: psychopathologische Symptome nennen + ICD-10-Verdachtsdiagnose(n)\n2 Ätiologische Einordnung: stichwortartige SORKC-Analyse + passendes ätiologisches Modell\n3 Therapeutisches Vorgehen: auf Basis der SORKC-Analyse einen Gesamtbehandlungsplan entwickeln und begründen",
+   "exam": true
+  },
+  {
+   "id": "65dc1cca85",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Was ist eine SORKC-Analyse (Mikroanalyse), und wofür steht jeder Buchstabe?",
+   "a": "Ziel: strukturelle und funktionale Beschreibung und Erklärung konkreter Verhaltensepisoden\nS Stimulus: externe und interne Auslöser (Situation, Stress, Gedanken)\nO Organismus: biopsychosoziale, personenbezogene Einflussfaktoren (z. B. Gene, Schemata)\nR Reaktion: nicht nur beobachtbares Verhalten\nK Kontingenz: wie häufig/regelmäßig folgt die Konsequenz\nC Konsequenz: Verstärkung oder Bestrafung, kurz- und langfristig",
+   "exam": true
+  },
+  {
+   "id": "0753ba0d93",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Was gehört bei der SORKC-Analyse zu S und O (Kanfer et al., 2006)?",
+   "a": "S: genaue Situationsbeschreibung – welche Situationen lösen das Problemverhalten aus, welche nicht, gibt es weitere belastende Situationen, wann trat es erstmals auf (z. B. Agoraphobie: Zug allein vs. mit anderen)\nO ursprünglich: biologisch-psychologische Variablen (Krankheit, Medikamente, Behinderung, körperliche Zustände)\nerweiterte O-Variable (Kanfer et al., 2006): Dispositionen und Vulnerabilitäten aus der Entwicklung (genetisch, biologisch, psychosozial, Lerngeschichte), Schemata, Einstellungen, Überzeugungen, Kompetenzen und Defizite"
+  },
+  {
+   "id": "e3044d200f",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Was gehört bei der SORKC-Analyse zu R, K und C?",
+   "a": "R auf vier Ebenen: motorisch (beobachtbar, verbal), emotional (Erleben, Fühlen), kognitiv (Gedanken, Bilder), physiologisch (Körperreaktionen)\nK: Kontiguität = zeitlich-räumliche Nähe (unmittelbar vs. nach Tagen); Kontingenz = Regelmäßigkeit und Vorhersagbarkeit (nach jedem Verhalten oder nur ab und zu?)\nC: Folgen der Reaktion, die das Symptom verstärken oder aufrechterhalten – kurzfristig und langfristig (Fragen: Welche Folgen hat das für Sie? Wie verhält sich Ihre Umwelt?)"
+  },
+  {
+   "id": "530c86b676",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Welche Symptome treten häufig bei Alkoholintoxikation und Alkoholentzug auf?",
+   "a": "Intoxikation (F10.0, akuter Rausch): enthemmende/stimulierende, dann dämpfende Wirkung, Distanzlosigkeit, aggressive Entgleisungen, Gefühlsschwankungen, Konzentrations- und Gedächtnisstörungen, Unfallgefahr\nEntzug (F10.3): Zittern, Schweißausbrüche, Unruhe, Krampfanfälle\nschwerste Form: Entzugssyndrom mit Delir (F10.4, Delirium tremens); außerdem Alkoholhalluzinose",
+   "exam": true
+  },
+  {
+   "id": "808d155dfb",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Welche Differenzialdiagnosen muss man bei psychotischen Symptomen berücksichtigen?",
+   "a": "Andere Schizophrenie-Unterformen (paranoid F20.0, hebephren F20.1, Residuum F20.5)\nschizoaffektive Störung F25\nanhaltende wahnhafte Störung F22\nakute vorübergehende psychotische Störung F23\nDemenz (F03) bzw. organische Ursache\ndepressive Episode mit psychotischen Symptomen\nsubstanzinduzierte psychotische Störung (F1x.5)",
+   "exam": true
+  },
+  {
+   "id": "2779aedbf8",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Welche typischen Phasen gibt es bei einer bipolaren Störung?",
+   "a": "Manische Episode: gehobene oder gereizte Stimmung, Antriebssteigerung, vermindertes Schlafbedürfnis, Größenideen, ggf. psychotische Symptome\nhypomanische Episode: leichter, einige Tage, Lebensführung beeinträchtigt, aber nicht schwer gestört, keine psychotischen Symptome\ndepressive Episode\ndazwischen Remission, bei der Hälfte unvollständig\nbei 50 % ist die erste Episode depressiv",
+   "exam": true
+  },
+  {
+   "id": "3185116e37",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Zusammenhang: Welche Rolle spielen neurobiologische und psychosoziale Faktoren bei affektiven Störungen?",
+   "a": "Multifaktoriell, Faktoren greifen ineinander\nneurobiologisch: Genetik (eineiige Zwillinge 50 %), Monoaminmangel (Noradrenalin, Serotonin, Dopamin), HHN-Achse/erhöhtes Cortisol, Neuroplastizität\npsychosozial: Verstärkerverlust (Lewinsohn), erlernte Hilflosigkeit/Attribution, negative Kognitionen (Beck), Auslöser wie Verluste, chronischer Stress, Konflikte, Isolation\ndaraus folgen Pharmakotherapie und Psychotherapie als Bausteine",
+   "exam": true
+  },
+  {
+   "id": "5c293d3344",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Welche psychotherapeutischen Verfahren gelten als Goldstandard bei PTBS?",
+   "a": "Traumafokussierte Psychotherapie: KVT mit Exposition in sensu und in vivo und kognitiver Umstrukturierung (Schuld, Scham, Denkfehler; Modell nach Ehlers & Clark)\nEMDR\nvorher Psychoedukation und Stabilisierung\nPharmakotherapie (SSRI) nur ergänzend, allein nicht empfehlenswert",
+   "exam": true
+  },
+  {
+   "id": "fd5575db95",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Was unterscheidet Somatisierung (somatische Belastungsstörung) von einer Hypochondrie?",
+   "a": "Somatisierung (F45.0): Leiden an multiplen, wechselnden körperlichen Symptomen ohne ausreichende organische Erklärung – Fokus auf den Beschwerden\nHypochondrie (F45.2): anhaltende Überzeugung bzw. Angst, an einer (höchstens zwei) schweren Krankheit zu leiden – Fokus auf der Krankheitsangst\ngemeinsam: Weigerung, unauffällige Befunde zu akzeptieren\nFolien nur nach ICD-10; DSM-5-Begriff nicht eigens erklärt",
+   "exam": true
+  },
+  {
+   "id": "4fa5b2e936",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Welche Rolle spielt die Familientherapie bei Essstörungen?",
+   "a": "Eine der vier Säulen der Essstörungstherapie (Einbezug von Partner:in/Familie)\nbei Kindern und Jugendlichen mit Anorexie familienbasierte Therapie Mittel der Wahl – Eltern als wichtige Unterstützer\nSchuldsorgen der Eltern aktiv entkräften (Entstehung multifaktoriell)\nfamiliäre Risikofaktoren (Konflikte, hohe Anforderungen, Überprotektion) bearbeiten\nbei Erwachsenen eher KVT",
+   "exam": true
+  },
+  {
+   "id": "635178010d",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Welche allgemeinen Kriterien müssen für die Diagnose einer Persönlichkeitsstörung erfüllt sein?",
+   "a": "Überdauerndes Muster von Erleben und Verhalten, das deutlich von soziokulturellen Erwartungen abweicht, in mind. zwei Bereichen (Kognition, Affektivität, Beziehungsgestaltung, Impulskontrolle)\nunflexibel und tiefgreifend in vielen persönlichen und sozialen Situationen\nklinisch bedeutsames Leiden oder Beeinträchtigung\nstabil und lang andauernd, Beginn in Adoleszenz/frühem Erwachsenenalter\nnicht durch andere psychische Störung, Substanz oder körperliche Krankheit erklärbar",
+   "exam": true
+  },
+  {
+   "id": "2d2407ce7b",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Fall: (Beispielaufgabe Zanker) Herr K. (22, Student) zieht sich seit 6 Monaten zurück, bleibt Vorlesungen fern, weil Kommilitonen sich über ihn lustig machten, hört beschimpfende Stimmen, glaubt, Nachbarn lesen und kontrollieren per Elektronik seine Gedanken; er vernachlässigt Hygiene, isst kaum, wirkt apathisch und freudlos. Diagnose, SORKC/Modell, Behandlungsplan?",
+   "a": "Positiv: Stimmen, Verfolgungs-/Beziehungswahn, Kontrollwahn/Ich-Störung\nnegativ: Rückzug, Apathie, Anhedonie, Verwahrlosung\nVerdacht: paranoide Schizophrenie F20.0 (> 1 Monat)\nSORKC: S Vorlesung/Nachbarn, O Vulnerabilität + Stress + voreilige Schlüsse, R Misstrauen, Angst, Rückzug, C kurzfristig Entlastung, langfristig Isolation und Wahnverfestigung\nModell: Vulnerabilitäts-Stress, Dopaminhypothese\nPlan: Antipsychotika, Psychoedukation mit Mutter, KVT/Metakognitives Training, soziale Fertigkeiten, Krisenplan, Rückfallprophylaxe",
+   "exam": true
+  },
+  {
+   "id": "94e5dba250",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Fall: (Beispielaufgabe Zanker) Frau L. (37, Buchhalterin) sorgt sich seit zwei Jahren ständig grundlos um ihren Job und die Gesundheit ihrer Eltern, grübelt abends stundenlang, ist erschöpft, gereizt, unkonzentriert und hat Verspannungen im Nacken. Diagnose, SORKC/Modell, Behandlungsplan?",
+   "a": "Generalisierte Angststörung F41.1 (Sorgen über Alltägliches > 6 Monate, Anspannung, Schlaf-, Konzentrationsprobleme, Verspannung)\nSORKC: S Gedanken an Job/Eltern, abends im Bett; O Vulnerabilität, verzerrte Bedrohungswahrnehmung; R Sorgen, Angst, Verspannung, Grübeln; C kurzfristig Angstabfall beim Themenwechsel (negative Verstärkung), langfristig Erschöpfung\nModell: Sorgen als Vermeidung aversiverer Zustände\nPlan: Psychoedukation, Sorgentagebuch, Entspannung, kognitive Umstrukturierung, Sorgenexposition, ggf. SSRI",
+   "exam": true
+  },
+  {
+   "id": "80f74fb231",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Fall: (Beispielaufgabe Zanker) Herr B. (28, Grundschullehrer) hat seit einer Grippewelle in der Klasse Angst, sich/andere mit Keimen zu gefährden, desinfiziert täglich stundenlang, wiederholt Reinigungen nach dem Gedanken „Vielleicht nicht gründlich genug“, meidet Freunde; er weiß, dass es übertrieben ist. Diagnose, SORKC/Modell, Behandlungsplan?",
+   "a": "Zwangsstörung, Zwangsgedanken und -handlungen gemischt F42.2 (Kontaminationsgedanken, Reinigungsrituale, Einsicht, Widerstand erfolglos, Beeinträchtigung)\nSORKC: S Türklinken/Schüler; O Grippewelle, überhöhte Verantwortung; R Zweifel, Angst, Desinfizieren; C kurzfristig Angstreduktion (negative Verstärkung), langfristig Aufrechterhaltung und Rückzug\nModell: Mowrer (Zwei-Faktoren), Salkovskis\nPlan: Psychoedukation, Expositionshierarchie, Exposition mit Reaktionsverhinderung, kognitive Arbeit/Unsicherheitsakzeptanz, ggf. SSRI",
+   "exam": true
+  },
+  {
+   "id": "d26f02bc5a",
+   "topic": "Wiederholung · Prüfungsinfos & Beispielaufgaben (Zanker)",
+   "q": "Fall: (Beispielaufgabe Zanker) L. (17) hat in sechs Monaten stark abgenommen (165 cm, 39 kg), meidet Süßes und Fett, macht täglich 2 h Sport, fühlt sich „noch zu dick“, Menstruation bleibt seit über 6 Monaten aus; sie ist gereizt bei Nachfragen und meidet Esssituationen. Diagnose, SORKC/Modell, Behandlungsplan?",
+   "a": "BMI ≈ 14,3\nAnorexia nervosa F50.0, restriktiver Typ F50.00 (selbst herbeigeführtes Untergewicht, Körperschemastörung, Amenorrhö)\nSORKC: S Mahlzeiten/Ansprechen; O Perfektionismus, Selbstwert, Adoleszenz, Familie; R „zu dick“, Angst vor Zunahme, Restriktion, Sport; C kurzfristig Kontrollgefühl/Anerkennung, langfristig lebensbedrohliche Folgen\nModell: Aufrechterhaltung über Körperbild, Restriktion, Kontrollgefühl\nPlan: BMI < 16 → stationär, Gewichtsrestauration, Motivation (MI), familienbasierte Therapie, vier Säulen",
+   "exam": true
   }
  ],
  "dozent": "Julianna Gehrig, M. Sc. (VL 1–3, 13) · Cosima Zanker, M. Sc. (VL 4–12)",

@@ -1073,6 +1073,133 @@
       ]
     },
     {
+      "id": "tt-v2-13",
+      "vl": 2,
+      "thema": "VL 2 · Modellannahmen, diagnostischer Prozess & Verfahrensarten",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 6,
+      "frage": "In welchen Rollen ist ein*e Diagnostiker*in tätig, wenn er*sie die Frage klären soll, ob eine Lese-Rechtschreib-Schwäche bei einem Kind vorliegt? Nennen und erklären Sie die Rollen.",
+      "loesung": "Verstehende*r: versteht, worum es geht – klärt die Fragestellung (liegt eine LRS vor?) und das zu erfassende Konstrukt (Lese- und Rechtschreibleistung) // Expert*in: verfügt über Wissen zu qualitativ hochwertigen, geeigneten Verfahren (Objektivität, Reliabilität, Validität), wählt z. B. einen standardisierten Lese-Rechtschreib-Test aus und bildet das Konstrukt in einem empirischen Wert ab // Präsentierende*r: übermittelt das Ergebnis verständlich an Eltern/Lehrkraft // alle drei Rollen zusammen = Prozess- und Ergebnisverantwortung.",
+      "kriterien": [
+        {
+          "text": "Rolle Verstehende*r genannt",
+          "punkte": 1,
+          "stichworte": [
+            "verstehend"
+          ]
+        },
+        {
+          "text": "…erklärt: Fragestellung und Konstrukt (LRS) klären",
+          "punkte": 1,
+          "stichworte": [
+            "fragestellung",
+            "konstrukt"
+          ]
+        },
+        {
+          "text": "Rolle Expert*in genannt",
+          "punkte": 1,
+          "stichworte": [
+            "expert"
+          ]
+        },
+        {
+          "text": "…erklärt: geeignete Verfahren mit geprüfter Güte auswählen und Konstrukt messen",
+          "punkte": 1,
+          "stichworte": [
+            "verfahren",
+            "test",
+            "objektiv",
+            "reliab",
+            "valid"
+          ]
+        },
+        {
+          "text": "Rolle Präsentierende*r genannt",
+          "punkte": 1,
+          "stichworte": [
+            "präsent"
+          ]
+        },
+        {
+          "text": "…erklärt: Ergebnis verständlich an Eltern/Lehrkraft übermitteln",
+          "punkte": 1,
+          "stichworte": [
+            "ergebnis",
+            "übermitt",
+            "rückmeld",
+            "eltern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v2-14",
+      "vl": 2,
+      "thema": "VL 2 · Modellannahmen, diagnostischer Prozess & Verfahrensarten",
+      "typ": "offen",
+      "stufe": "anwendung",
+      "punkte": 12,
+      "frage": "Diagnostiker*innen gehen systematisch vor. Erklären Sie den diagnostischen Prozess an einem selbst gewählten Beispiel.",
+      "loesung": "Diagnostischer Prozess nach Ziegler & Bühner (2012), z. B. am Beispiel „Liegt bei meinem Kind eine Hochbegabung vor?“: // 1. Fragestellung klären // 2. Hypothesen/Teilfragen bilden und Entscheidungskriterien vorab festlegen (z. B. IQ > 130 zur Altersnorm?) // 3. Operationalisierung: passende Verfahren auswählen (z. B. IQ-Test, Schulnoten) // 4. Durchführung nach Untersuchungsplan // 5. Auswertung (Normvergleich) // 6. Integration: Hypothesen anhand der Entscheidungskriterien annehmen oder ablehnen, ggf. weitere Untersuchung; Ergebnis rückmelden.",
+      "kriterien": [
+        {
+          "text": "Beispiel gewählt und Fragestellung formuliert",
+          "punkte": 2,
+          "stichworte": [
+            "fragestellung",
+            "beispiel"
+          ]
+        },
+        {
+          "text": "Hypothesen/Teilfragen gebildet",
+          "punkte": 2,
+          "stichworte": [
+            "hypothes",
+            "teilfrage"
+          ]
+        },
+        {
+          "text": "Entscheidungskriterien vorab festgelegt (z. B. Normwert)",
+          "punkte": 2,
+          "stichworte": [
+            "entscheidungskrit",
+            "kriterium",
+            "norm"
+          ]
+        },
+        {
+          "text": "Operationalisierung: konkrete, passende Verfahren gewählt",
+          "punkte": 2,
+          "stichworte": [
+            "operational",
+            "verfahren",
+            "test"
+          ]
+        },
+        {
+          "text": "Durchführung (Untersuchungsplan) und Auswertung",
+          "punkte": 2,
+          "stichworte": [
+            "durchführ",
+            "untersuchungsplan",
+            "auswert"
+          ]
+        },
+        {
+          "text": "Integration: Hypothesen annehmen/ablehnen, ggf. weitere Untersuchung",
+          "punkte": 2,
+          "stichworte": [
+            "integration",
+            "annehm",
+            "ablehn",
+            "weitere"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tt-v3-01",
       "vl": 3,
       "thema": "VL 3 · Gütekriterien I: Klassische Testtheorie, Objektivität, Reliabilität, Validität",
@@ -1476,6 +1603,81 @@
       ]
     },
     {
+      "id": "tt-v4-04",
+      "vl": 4,
+      "thema": "VL 4 · Gütekriterien in der Anwendung: PERMA-Profiler",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 10,
+      "frage": "Wir haben unterschiedliche Verfahren im Unterricht behandelt – Stellen Sie den PERMA Profiler und die von den Autoren gewählte Validierungsstrategie vor.",
+      "loesung": "Grundlage: PERMA-Modell (Seligman, 2011) – P Positive Emotionen, E Engagement, R Relations, M Meaning, A Accomplishment // Original: Butler & Kern (2016), validiert an 11.905 Personen; deutsche Version: Wammerl et al. (2019), N = 854 // Aufbau: 23 Items, 11-stufige Skala (0–10); je 3 Items für P, E, R, M, A sowie negative Emotionen und Gesundheit, 1 Item Einsamkeit, 1 Item Gesamtwohlbefinden // Auswertung: Mittelwert je Faktor, Interpretation über feste Wertebereiche (≥ 9 sehr hoch … < 5 „Dahinvegetieren“) // Validierungsstrategie: konfirmatorische Faktorenanalyse – Modell mit fünf korrelierten Faktoren passt am besten (gegen drei Konkurrenzmodelle) → faktorielle Validität // konvergente Validität: PWBS r = .45 bis .77 // negativ mit DASS (Depression, Angst, Stress) r = −.58 bis −.70 // erste Hinweise auf Messinvarianz über Geschlecht und Nationalität // Reliabilität ergänzend: Gesamtskala α = .92, Engagement α = .68.",
+      "kriterien": [
+        {
+          "text": "PERMA-Modell mit den fünf Säulen (Seligman, 2011)",
+          "punkte": 2,
+          "stichworte": [
+            "positive emotion",
+            "engagement",
+            "relation",
+            "meaning",
+            "accomplishment",
+            "seligman"
+          ]
+        },
+        {
+          "text": "Aufbau: 23 Items, 11-stufige Skala, Zusatzskalen",
+          "punkte": 2,
+          "stichworte": [
+            "23",
+            "0–10",
+            "0-10",
+            "11-stufig",
+            "negative emotion",
+            "gesundheit"
+          ]
+        },
+        {
+          "text": "Auswertung/Interpretation über Mittelwerte und feste Wertebereiche",
+          "punkte": 1,
+          "stichworte": [
+            "mittelwert",
+            "wertebereich",
+            "interpretation"
+          ]
+        },
+        {
+          "text": "Stichproben: Butler & Kern (2016) bzw. Wammerl et al. (2019), N = 854",
+          "punkte": 1,
+          "stichworte": [
+            "butler",
+            "wammerl",
+            "854",
+            "11.905"
+          ]
+        },
+        {
+          "text": "Validierung: konfirmatorische Faktorenanalyse mit fünf korrelierten Faktoren",
+          "punkte": 2,
+          "stichworte": [
+            "faktorenanalyse",
+            "cfa",
+            "fünf",
+            "faktoriell"
+          ]
+        },
+        {
+          "text": "Konvergent mit PWBS, negativ mit DASS (Konstruktvalidität)",
+          "punkte": 2,
+          "stichworte": [
+            "pwbs",
+            "dass",
+            "konvergent",
+            "korrel"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tt-v5-01",
       "vl": 5,
       "thema": "VL 5 · Testkonstruktion im Überblick",
@@ -1627,6 +1829,61 @@
             "trennschar",
             "eng",
             "hinweis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-v5-04",
+      "vl": 5,
+      "thema": "VL 5 · Testkonstruktion im Überblick",
+      "typ": "offen",
+      "stufe": "wissen",
+      "punkte": 5,
+      "frage": "Wie gehen Sie vor, wenn Sie ein neues testdiagnostisches Verfahren entwickeln wollen? Nennen Sie alle Prozessschritte.",
+      "loesung": "Testentwicklung nach Moosbrugger & Kelava (2020): // 1. Spezifikation des interessierenden Merkmals (Testart, Geltungsbereich/Zielgruppe, Testlänge und -zeit, Testadministration, struktureller Aufbau) // 2. Itemkonstruktion: Konstruktdefinition, Itemgenerierung (Aufgabenstamm, Antwortformat, Konstruktionsstrategie, Itempool) // 3. empirische Erprobung in einer Pilotstudie // 4. Testanalyse und Revision der Items // 5. erneute Erprobung und Normierung an einer Eichstichprobe.",
+      "kriterien": [
+        {
+          "text": "Spezifikation des Merkmals",
+          "punkte": 1,
+          "stichworte": [
+            "spezifikation",
+            "merkmal"
+          ]
+        },
+        {
+          "text": "Itemkonstruktion (Konstruktdefinition, Itemgenerierung)",
+          "punkte": 1,
+          "stichworte": [
+            "itemkonstruktion",
+            "itemgenerier",
+            "konstruktdefinition"
+          ]
+        },
+        {
+          "text": "Empirische Erprobung in Pilotstudie",
+          "punkte": 1,
+          "stichworte": [
+            "pilot",
+            "erprobung"
+          ]
+        },
+        {
+          "text": "Testanalyse und Revision",
+          "punkte": 1,
+          "stichworte": [
+            "testanalyse",
+            "itemanalyse",
+            "revision"
+          ]
+        },
+        {
+          "text": "Erneute Erprobung und Normierung (Eichstichprobe)",
+          "punkte": 1,
+          "stichworte": [
+            "normierung",
+            "eichstichprobe",
+            "norm"
           ]
         }
       ]

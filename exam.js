@@ -1,5 +1,5 @@
 // Probeklausuren: Zusammenstellung nach dem Klausuraufbau der Dozierenden, Timer, Abgabe, Bewertung.
-import { GENERATORS, fmt } from "./stats.js?v=202612091037";
+import { GENERATORS, fmt } from "./stats.js?v=202612091049";
 
 let C; // Kontext aus app.js: { $app, esc, icon, store, toast, setNav, deckById }
 export function initExam(ctx) { C = ctx; }
@@ -16,11 +16,17 @@ const BP = {
   "s2-allgemeine-psychologie-ii": { min: 120, pts: 120 },
   "s2-sozialpsychologie": { min: 120, pts: 120 },
   "s2-inferenzstatistik": { min: 90, gen: 4 },
-  "s3-einfuhrung-in-die-klinische-psychologie-und-psychotherapie": { min: 30, pts: 30, hinweis: "Probeklausur für den Anteil von Frau Gehrig (30 von 90 Punkten).", parts: [
-    { label: "Teil A · Offene Fragen", pts: 10, filter: (a) => a.typ === "offen" },
-    { label: "Teil B · Multiple Choice", pts: 10, filter: (a) => a.typ === "mc" },
-    { label: "Teil C · Fallvignette", pts: 10, filter: (a) => a.typ === "fall" }] },
-  "s3-grundlagen-der-testtheorie-und-psychologischen-diagnostik": { min: 120, pts: 120, proVL: 15 },
+  "s3-einfuhrung-in-die-klinische-psychologie-und-psychotherapie": { min: 90, pts: 90, hinweis: "Aufbau wie die echte Klausur: 90 Min/90 Punkte, je ⅓ offene Fragen, Multiple Choice und Fallvignette. Frau Gehrig (VL 1–3, Suizidalität) 30 Punkte, Frau Zanker (VL 4–12) 60 Punkte.", parts: [
+    { label: "Gehrig · Offene Fragen", pts: 10, filter: (a) => a.typ === "offen" && (a.vl <= 3 || a.vl >= 13) },
+    { label: "Gehrig · Multiple Choice", pts: 10, filter: (a) => a.typ === "mc" && (a.vl <= 3 || a.vl >= 13) },
+    { label: "Gehrig · Fallvignette", pts: 10, filter: (a) => a.typ === "fall" && (a.vl <= 3 || a.vl >= 13) },
+    { label: "Zanker · Offene Fragen", pts: 20, filter: (a) => a.typ === "offen" && a.vl >= 4 && a.vl <= 12 },
+    { label: "Zanker · Multiple Choice", pts: 20, filter: (a) => a.typ === "mc" && a.vl >= 4 && a.vl <= 12 },
+    { label: "Zanker · Fallvignette (Diagnose · SORKC · Behandlungsplan)", pts: 20, filter: (a) => a.typ === "fall" && a.vl >= 4 && a.vl <= 12 }] },
+  "s3-grundlagen-der-testtheorie-und-psychologischen-diagnostik": { min: 120, pts: 120, share: { wissen: 1, anwendung: 1, analyse: 1 }, hinweis: "Aufbau nach den klausurähnlichen Aufgaben der Dozentin: Wissen, Anwendung, Transfer – Schwerpunkt Anwendung und Transfer. 1 Punkt ≈ 1 Minute.", parts: [
+    { label: "Teil A · Wissensfragen", pts: 30, filter: (a) => a.stufe === "wissen" },
+    { label: "Teil B · Anwendungsfragen", pts: 70, filter: (a) => a.stufe === "anwendung" },
+    { label: "Teil C · Transferfragen", pts: 20, filter: (a) => a.stufe === "analyse" }] },
   "s3-personlichkeits-und-differentielle-psychologie": { min: 120, pts: 120, proVL: 15 },
   "s3-entwicklungspsychologie": { min: 90, pts: 90, proVL: 15 },
 };
@@ -46,12 +52,12 @@ async function loadPool(id) {
 }
 
 // zieht Aufgaben bis ~target Punkte: verteilt über Vorlesungen, bevorzugt zuletzt nicht gezogene, mischt Stufen
-function pickTasks(pool, target, recent) {
+function pickTasks(pool, target, recent, shareOverride) {
   const fresh = shuffle(pool.filter((a) => !recent.has(a.id))), old = shuffle(pool.filter((a) => recent.has(a.id)));
   const cand = [...fresh, ...old];
   const vls = [...new Set(pool.map((a) => a.vl))];
   const budget = target / Math.max(1, vls.length);
-  const share = { wissen: 0.4, anwendung: 0.35, analyse: 0.25 };
+  const share = shareOverride || { wissen: 0.4, anwendung: 0.35, analyse: 0.25 };
   const spentVL = {}, spentSt = {}, chosen = [];
   let total = 0, progress = true;
   while (progress && total < target) {
@@ -84,7 +90,7 @@ async function buildExam(d) {
     const nVL = new Set(pool.map((a) => a.vl)).size;
     pts = Math.min(bp.pts, bp.proVL * nVL); min = Math.round(bp.min * pts / bp.pts);
   }
-  if (bp.parts) for (const p of bp.parts) sections.push({ label: p.label, tasks: pickTasks(pool.filter(p.filter), p.pts, recent) });
+  if (bp.parts) for (const p of bp.parts) sections.push({ label: p.label, tasks: pickTasks(pool.filter(p.filter), p.pts, recent, bp.share) });
   else if (!bp.gen) sections.push({ label: "", tasks: pickTasks(pool, pts, recent) });
   // MC-Optionen mischen
   for (const s of sections) s.tasks = s.tasks.map((t) => t.typ === "mc" ? { ...t, order: shuffle(t.optionen.map((_, i) => i)) } : t);
